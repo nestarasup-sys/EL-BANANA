@@ -1,5 +1,5 @@
 # Handoff R004
-Estado submitted | review pending | Issue #15 aberta | branch research/R004-living-shots-choreography. Base 97e5cd73a0b068cc7e40ef7d318f305ac2c4fa41. PR a registrar após abertura; sem fechamento de issue ou merge.
+Estado submitted | review pending | Issue #15 aberta | branch research/R004-living-shots-choreography. Base 97e5cd73a0b068cc7e40ef7d318f305ac2c4fa41. PR de revisão: https://github.com/nestarasup-sys/EL-BANANA/pull/17. Commit do dossiê: f2370ba663837a6fd80145bb36b4112223dee414; este handoff registra a PR em commit posterior. Sem fechamento de issue ou merge.
 ## Achados e evidências
 37 registros, 31 documented, 4 inferred, 2 unknown. Separar timeline, DAG causal, parent tree, read graph e paint order. Stateless time, CTM/TRS, source-over/mask, topological order, indexed random como referências, não engine. Atenção contextual, contraprovas a onsets e object files ≠ software ID. R002/R003 preservadas.
 ## Gramática, câmera, contrato
