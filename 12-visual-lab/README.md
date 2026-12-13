@@ -13,3 +13,5 @@ Não confundir plano de experimentos com resultados. CI atual valida contratos; 
 R002 aceita: [protocolos propostos LAB-001/003/006 e interface 007](../agents/research-agent/missions/R002-animation-principles/results/LAB_PROTOCOLS.md). Não executar antes de missão V correspondente; V002 não autoriza estudos artísticos.
 
 R003 aceita: [protocolos propostos LAB-002/005/008](../agents/research-agent/missions/R003-cinematography-pacing/results/QA_AND_LAB_PROTOCOLS.md). V002 permite apenas B01 condicionado aos gates; estudos artísticos permanecem planejados.
+
+R004 aceita: [refinamentos LAB-002/006/007](../agents/research-agent/missions/R004-living-shots-choreography/results/QA_AND_LAB_PROTOCOLS.md) e caso de 600f, sem render; fonte pendente. V002 continua limitada a B01 após preflight.

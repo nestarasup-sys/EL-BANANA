@@ -4,12 +4,16 @@
   "agent": "research-agent",
   "gate": "G1",
   "issue": 15,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
   "smokeTestsAllowed": false,
   "deliveryBranch": "research/R004-living-shots-choreography",
   "deliverableDirectory": "results",
-  "approvedBy": null
+  "approvedBy": "orquestrador geral",
+  "reviewDate": "2026-12-13",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 17,
+  "reviewedHead": "f24727c1236e5001edeaafa2b0538c833029cedb"
 }

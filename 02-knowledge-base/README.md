@@ -17,3 +17,5 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [R003 — Gramática de ritmo e 34 técnicas de montagem](pacing-R003.md), com ressalvas; caso conceitual e protocolos não executados.
 
 - [V001 — Infraestrutura e fixtures experimentais](lab-V001.md), aceite parcial, sem benchmark.
+
+- [R004 — Living Shots, câmera e coreografia](living-shots-R004.md), com ressalvas; contrato v0.3 candidato, não aprovado.

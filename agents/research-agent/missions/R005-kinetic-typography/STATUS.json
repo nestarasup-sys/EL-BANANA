@@ -1,0 +1,15 @@
+{
+  "missionId": "R005",
+  "title": "Tipografia cinética avançada e legibilidade temporal",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 19,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false,
+  "deliveryBranch": "research/R005-kinetic-typography",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}

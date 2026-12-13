@@ -5,3 +5,6 @@ Rubrica adicional: clareza de foco, legibilidade no tempo, evolução interna, c
 
 ## Pesquisa R003
 [Gramática de direção de ritmo](../02-knowledge-base/pacing-R003.md). CUT/KEEP/TRANSFORM/PAUSE são decisões candidatas. Validar em preview; sem quota de cortes, foco planejado não comprova olhar.
+
+## Pesquisa R004
+[Coreografia e câmera](../02-knowledge-base/living-shots-R004.md). Separar DAG temporal, árvore espacial, grafo de leitura e pintura. Contrato v0.3 é candidato, v0.2 permanece autoridade. Testar visibilidade e foco em preview.

@@ -1,0 +1,23 @@
+# R005 — Tipografia cinética avançada e legibilidade temporal
+Orquestrador Geral → Research Agent | Gate G1 | ready | [Issue #19](https://github.com/nestarasup-sys/EL-BANANA/issues/19)
+
+## Objetivo
+Transformar tipografia profissional e motion typography em gramática operacional code-only, permitindo que palavras atuem como protagonista, camada secundária ou elemento integrado a Living Shots. Priorizar comunicação e direção artística, não mero texto animado por preset. Investigar fonte, shaping, layout, legibilidade, expressão e integração temporal, neutros de engine.
+
+## Leitura obrigatória
+AGENTS global/local, RESEARCH_PROTOCOL e fila; 00-vision/dynamic-direction.md, 05-architecture/dynamic-systems.md, 06-specifications/dynamic-timeline.md, creative-controls.md e qa.md; 08-design-system/motion-language.md e attention-continuity.md; índices e revisões R001–R004, especialmente gramática R002, pacing R003 e LivingShotSpec/manifesto R004; 12-visual-lab/PROTOCOL.md e LAB-001, B02 de V001 e relatório de licenças V001. R004 e B02 têm fonte pendente; V002 não inclui texto. Não altere trabalho do Lab.
+
+## Frentes
+1. Tipografia: hierarquia, contraste, escala, grid, alinhamento, espaçamento, linha, baseline, kerning, composição e relação figura/fundo. Investigar títulos, frases, palavras, letras, texto em trajetória e text-as-image; distinguir decoração de informação.
+2. Texto Unicode e shaping: NFC/NFD, grapheme clusters vs code points vs glyphs, ligaduras, diacríticos, kerning, bidi/direção, fallback, font metrics, glyph runs, variável fvar/GPOS/GSUB e layout determinístico. Aprofundar PT-BR (acentos, cedilha, palavras longas, quebras, hifenização e números); não presumir que cluster equivale a glifo. Comparar SVG/Canvas/HTML e bibliotecas shaping como hipóteses, não escolher engine.
+3. Gramática de movimento: máscaras, reveals, entradas, stagger, tracking, peso, escala, morph, texto em curva, montagem, recortes, composição cinética, contraste de movimento e repouso. Aplicar R002/R003/R004: função por frame, canais, foco, duração, causa, câmera e handoff. Não distorcer informação, não impor movimento contínuo.
+4. Legibilidade temporal: janela plenamente visível, oclusão, tamanho/contraste, velocidade, estabilidade, concorrência, áudio e contexto/público/dispositivo. Distinguir legenda, texto editorial e glifo decorativo. Não transplantar taxas universais de leitura, WCAG web ou heurísticas de legendagem como certificação de vídeo; investigar evidência e limites.
+5. Fontes e licença: comparar pelo menos duas famílias candidatas de fontes com licença verificável, cobertura PT-BR, versões, fonte oficial, termos de uso/incorporação/redistribuição e riscos de fallback. Não baixar/distribuir fontes nem declarar hash não medido. Indicar seleção condicional para B02 e R004, alternativas e procedimento de fixação real de versão/hash pelo Lab após autorização. Não contratar serviços.
+6. Contrato candidato TypographicLayerSpec: strings, layout/glyph run, font assets, spans, masks, path, geometry, timeline, focus, actions, readingWindow, data constraints, QA, erros e mapeamento v0.2/v0.3 candidato. Não mudar schemas aceitos.
+7. LAB-001: desenvolver protocolo para 20 variações autorais com controles e ablações, incluindo texto dominante e texto dentro de plano híbrido; integrar B02 e R004 sem alterar seus arquivos. Propor métricas e rubrica, não executar.
+
+## Caso obrigatório
+Caso autoral 15s/450f/30fps, um plano contínuo híbrido com PT-BR, frases/palavras, camadas de texto e elementos 2D/motion, foco e janela legível planejados, fonte pendente ou candidata explicitamente marcada, movimentos simultâneos e pausa. Entregar manifesto JSON conceitual, beats/ações/eventos e dois controles (estático e outra coreografia/reveal) com conteúdo e duração iguais. Incluir exemplos NFC/NFD, ligadura, texto em trajetória, fonte variável e negativos de glifo/oclusão/reading window, em estudos complementares se não couberem naturalmente no caso. Não forçar todas as técnicas em um plano. Não alegar legibilidade medida.
+
+## Método e limites
+Fontes primárias: Unicode, OpenType, documentação de renderer e shaping, estudos de leitura e percepção, autores/publicações profissionais, licenças/fontes oficiais. Verificar versão/data/localizadores, limitações, contraprovas; EVD-R005-XXX, separar documented/inferred/unknown. Não reproduzir fonte/arte ou páginas protegidas, não instalar, renderizar, executar engine, benchmark ou estudo humano. Sem alterar CI, ADR, schemas, V002 ou R006. Branch research/R005-kinetic-typography; escrever somente results/ e STATUS.json da missão, PR referenciando #19 sem fechar. Nenhuma decisão definitiva de engine.
