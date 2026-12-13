@@ -1,0 +1,16 @@
+diff --git a/12-visual-lab/infrastructure/V003/b01_cli_preview.py b/12-visual-lab/infrastructure/V003/b01_cli_preview.py
+--- a/12-visual-lab/infrastructure/V003/b01_cli_preview.py
++++ b/12-visual-lab/infrastructure/V003/b01_cli_preview.py
+@@ -28,6 +28,11 @@ def main(out):
+     if not out.is_dir() or out.is_symlink() or list(out.iterdir()):
+         raise ValueError("output must be empty regular directory")
+-    package = run(["dpkg-query", "-W", "-f=${Package} ${Version}", "ffmpeg"]).decode()
++    try:
++        package = run(["dpkg-query", "-W", "-f=${Package} ${Version}", "ffmpeg"]).decode().strip()
++    except subprocess.CalledProcessError:
++        raise SystemExit(
++            "BLOCKED: required preinstalled dpkg package ffmpeg is unavailable; no installation attempted"
++        ) from None
+     for p in (FF, FP):
+         if not Path(p).is_file() or "ffmpeg" not in run(["dpkg-query", "-S", p]).decode():
+             raise RuntimeError("distribution binary unavailable")

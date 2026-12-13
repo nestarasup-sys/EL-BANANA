@@ -2,12 +2,21 @@
   "missionId": "V003",
   "title": "Render reproduzível em ambiente efêmero e determinismo B01",
   "issue": 21,
-  "status": "ready",
+  "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "lab/V003-reproducible-render",
   "fullBenchmarkAllowed": false,
   "productionImplementationAllowed": false,
   "engineInstallAllowed": false,
   "approvedWorkflow": ".github/workflows/lab-b01-preview.yml",
-  "approvedBy": null
+  "approvedBy": null,
+  "results": {
+    "workflowRunId": 49148959272,
+    "workflowConclusion": "failure_preflight_ffmpeg_dpkg_query",
+    "render": "not_run",
+    "artifact": "none",
+    "stateHashesCompared": "5/5_match_v002_manifest",
+    "visualQa": "unknown",
+    "reviewablePatch": "12-visual-lab/infrastructure/V003/proposals/0001-explicit-ffmpeg-preflight-block.patch"
+  }
 }

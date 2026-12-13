@@ -1,0 +1,60 @@
+{
+  "mission": "V003",
+  "status": "blocked_preflight_no_render",
+  "workflow": ".github/workflows/lab-b01-preview.yml",
+  "workflowRun": {
+    "id": 49148959272,
+    "runNumber": 1,
+    "event": "push",
+    "branch": "main",
+    "headSha": "a0eb712e33786fa9343f7b89e683a1c51c30af9d",
+    "status": "completed",
+    "conclusion": "failure",
+    "jobId": 151191158610,
+    "jobConclusion": "failure",
+    "renderStep": "failure",
+    "uploadStep": "skipped",
+    "createdAtUtc": "2026-12-13T18:46:43Z"
+  },
+  "preflightFailure": {
+    "command": "dpkg-query -W -f=${Package} ${Version} ffmpeg",
+    "exitCode": 1,
+    "exception": "subprocess.CalledProcessError",
+    "meaning": "The required dpkg package query did not succeed; exact FFmpeg package/version/build flags could not be verified. No install attempted."
+  },
+  "fixture": {
+    "path": "12-visual-lab/infrastructure/V001/fixtures/B01.json",
+    "gitBlobSha1": "7b69e4d9aab2081a465f0fe88478553d63abc26a",
+    "gitBytes": 1282,
+    "gitSha256": "4130f8c4b20880c4a430482881d19e16314ef9b6abfbd421e471c53c1f630b06",
+    "windowsCheckoutBytes": 1320,
+    "windowsCheckoutSha256": "516fbe7ee7e20f43d96082b53c4e64959126da23d5a9bb4fb2632648eb7b88de",
+    "windowsCrlfSequences": 38,
+    "normalizedLfSha256": "4130f8c4b20880c4a430482881d19e16314ef9b6abfbd421e471c53c1f630b06"
+  },
+  "target": {"width": 640, "height": 360, "fps": 30, "frames": 150, "durationSeconds": 5, "audio": false},
+  "v002StateHashComparison": {"frames": [0, 37, 74, 112, 149], "matched": 5, "total": 5},
+  "outputs": {"preview": null, "frameHashes": [], "decodedFrameHashes": [], "ffprobe": null, "bytes": null, "sha256": null},
+  "artifacts": [],
+  "orchestratorExternalReference": {
+    "status": "documented_not_independently_verified",
+    "manifest": "12-visual-lab/infrastructure/V003/orchestrator-preview.json",
+    "videoSha256": "90c353153a1011b391392a1283a1668203fc46ea3c786de1a811c0a7076c4bb9",
+    "bytes": 106103,
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "decodedFrames": 150,
+    "durationSeconds": 5,
+    "rawRGBHashesDocumented": {
+      "0": "5e6e22f7d2a320fd35c541fcaa3fa3eee2c1e50d1949f05695ab4203a92abb30",
+      "37": "1a54158f1c3959f437621fc85c2352314f5ae14695c68ec7da17cd111157139f",
+      "74": "c6804299e67cf93d73c699a8182f669fe06983657341c55ef66d27d2cf66f7c2",
+      "112": "a76bbbad12f73494651816ba68a07720e41e42413bd49bdf6b6080f63b726a93",
+      "149": "cb4d86f2fc33c6a93f1a7b369baebf661acf0ada2213e4426b95352f6596093e"
+    },
+    "rawRgbDeterminism": "same process only per source manifest",
+    "mediaAvailableToV003": false
+  }
+}
