@@ -7,7 +7,7 @@ Inter 4.1 OFL1.1 candidato inicial B02/R004; Source Sans 3.052R OFL1.1/RFN Sourc
 ## Contrato e caso
 TypographicLayerSpec v0.3 candidato, v0.2 autoridade; um plano 450f, 5 beats, 9 layers, 9 eventos, 6 ações base, 3 variantes, 90f pausa. V0 clip, V1 static typography, V2 fade, mesmos eventos/duração/texto; V1 mais exposição, V2 contraste durante entrada. Sem áudio. Fonte pendente.
 ## QA e verificações reais
-JS manipulação de dados: IDs, coverage, DAG/offset, intervals/writers, focus lifetime, seams/endpoints, predicates, planned windows reveal/alpha all frames, pause, planned bounds, 9 NFC/NFD roundtrips. Validação remota após commit. Não shaping/visual QA. LAB-001 20 variações R002 refinadas + híbrido/B02/R004, sem execução.
+JS manipulação de dados: IDs, coverage, DAG/offset, intervals/writers, focus lifetime, seams/endpoints, predicates, planned windows reveal/alpha all frames, pause, planned bounds, 9 NFC/NFD roundtrips. Validação remota realizada sobre commit 4ada891b2ea3e8d262c52a34e28d1b36d71972ec: 11 arquivos recuperados, CSVs 39 evidências/38 técnicas, 10/8 colunas, IDs e referências válidas; JSON e STATUS parseados. V0/V1/V2 respectivamente 6/3/6 ações, 210/300/210 frames de janelas planejadas em foco; todos os checks documentais realizados passaram. Não é suíte do schema oficial nem teste de pixels. Não shaping/visual QA. LAB-001 20 variações R002 refinadas + híbrido/B02/R004, sem execução.
 ## Entregáveis
 EXECUTIVE_SUMMARY.md; TECHNICAL_REPORT.md; EVIDENCE.csv; TYPOGRAPHY_GRAMMAR.md; TECHNIQUES.csv; FONTS_AND_SHAPING.md; TYPOGRAPHIC_LAYER_SPEC.md; TYPOGRAPHY_CASE.md/.json; QA_AND_LAB_PROTOCOLS.md; HANDOFF.md.
 ## Lacunas e contraprovas
