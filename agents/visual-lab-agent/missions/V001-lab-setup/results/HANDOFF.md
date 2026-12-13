@@ -21,7 +21,7 @@ Commit inicial de entrega: `6447db69193033c3081440cb0b3c9987d598612e`. O head ma
 
 ## Ambiente e validações reais
 
-Windows 11 AMD64, Python 3.12.10, Node 24.22.3, Git 2.55.0, PowerShell 7.6.9; Chrome/Edge e FFmpeg/ffprobe disponíveis. Limites e ressalvas no inventário. O smoke passou: FFV1/PCM, 60 frames decodificados, 2 s, checksums registrados e scratch removido. Testes: 14 existentes e 11 V001 passaram; código de saída zero. A proposta de workflow não foi executada.
+Windows 11 AMD64, Python 3.12.10, Node 24.22.3, Git 2.55.0, PowerShell 7.6.9; Chrome/Edge e FFmpeg/ffprobe disponíveis. Limites e ressalvas no inventário. O smoke passou: FFV1/PCM, 60 frames decodificados, 2 s, checksums registrados e scratch removido. Testes: 14 existentes e 11 V001 passaram; código de saída zero. A PR acionou o workflow ativo `R&D validation`, que passou e enviou o artifact existente `rd-validation` (514 bytes, expiração 2026-12-27). A proposta V001 não foi executada.
 
 ## Segurança, licença e gates
 
@@ -29,7 +29,7 @@ Windows 11 AMD64, Python 3.12.10, Node 24.22.3, Git 2.55.0, PowerShell 7.6.9; Ch
 - **G-SEC:** pendente de revisão; sandbox local, egress geral e contenção do host não foram comprovados.
 - **G-LICENSE:** pendente; Remotion, fonte B02, transitivas e build futuro exigem confirmação. O smoke usou build local GPL com FFV1/PCM e sem redistribuição; sua origem exata não foi verificada.
 - **G-FIXTURE:** fixtures e validações executadas; prontas para avaliação do orquestrador, não autoaceitas.
-- **G-CI:** proposta manual inativa, pins SHA completos e allowlist JSON; sem execução nem artifact remoto.
+- **G-CI:** proposta manual inativa, pins SHA completos e allowlist JSON; nenhum run da proposta. O workflow ativo existente passou automaticamente pela PR e enviou seu próprio artifact JSON.
 
 ## Decisões solicitadas
 

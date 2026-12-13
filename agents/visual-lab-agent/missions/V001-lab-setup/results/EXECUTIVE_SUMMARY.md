@@ -12,7 +12,7 @@
 | Smoke FFmpeg | passou em 640×360, 2 s, 60 frames; não é engine/render artístico | [TEST_REPORT.md](TEST_REPORT.md) |
 | Dependências/licenças | candidatos e fontes mapeados; licença de Remotion, fonte tipográfica e build futuro permanecem gates | [DEPENDENCIES_AND_LICENSES.md](DEPENDENCIES_AND_LICENSES.md) |
 | Segurança/recursos | smoke limitado; isolamento local não comprovado, sem Docker/Podman detectados | [SECURITY_AND_RESOURCE_PLAN.md](SECURITY_AND_RESOURCE_PLAN.md) |
-| CI/artifacts | proposta manual inativa; nenhum workflow ou artifact foi executado | [CI_AND_ARTIFACT_PLAN.md](CI_AND_ARTIFACT_PLAN.md) |
+| CI/artifacts | proposta V001 inativa; workflow R&D já ativo rodou automaticamente pela PR e passou | [CI_AND_ARTIFACT_PLAN.md](CI_AND_ARTIFACT_PLAN.md) |
 
 ## Decisões para revisão
 

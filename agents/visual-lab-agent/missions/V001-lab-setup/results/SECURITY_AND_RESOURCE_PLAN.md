@@ -37,6 +37,6 @@ Os limites locais de memória/CPU do processo e de disco do diretório temporár
 3. Remotion, fontes, transitivas, Chromium/OS e licenças comerciais/SaaS precisam de decisão independente. R001 não é parecer jurídico.
 4. A proposta de artifact deixa passar apenas `environment.json` e `fixture-validation.json`; não inclui logs crus, caminhos locais, mídia ou frames. Qualquer artifact audiovisual futuro requer gates, allowlist, retenção, custo, consentimento e revisão próprios.
 
-## Gastos
+## Uso de CI e gastos
 
-Nenhum serviço pago, cloud runner, compra ou contratação foi usado nesta missão. Não houve render comparativo ou consumo de quota de CI.
+Nenhuma compra, contratação ou runner grande foi solicitado. A abertura da PR acionou o workflow ativo `R&D validation`, que usou um runner hospedado padrão `ubuntu-latest` por alguns segundos e publicou 514 bytes em artifact por 14 dias. A [documentação atual do GitHub](https://docs.github.com/en/billing/concepts/product-billing/github-actions) informa que runners hospedados padrão são gratuitos para repositórios públicos; armazenamento de artifacts é compartilhado com a franquia da conta. O repositório é público, mas não consultei a franquia/dashboard de cobrança do proprietário. Não houve benchmark nem acionamento manual de CI.
