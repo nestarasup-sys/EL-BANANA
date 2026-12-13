@@ -224,7 +224,7 @@
       "endFrame": 600,
       "intent": "Fixar conclusão",
       "focusLayerId": "summary",
-      "handoff": "texto íntegro, oficina permanece estável",
+      "handoff": "texto íntegro desde f525, assentamento 12px até f539, repouso f540..599; oficina permanece",
       "energy": "repouso"
     }
   ],
@@ -593,12 +593,27 @@
           1360,
           100
         ],
-        "fill": "#f7f4e9"
+        "fill": "#f7f4e9",
+        "motifIcon": {
+          "type": "roundedRect",
+          "centerLocal": [
+            -650,
+            0
+          ],
+          "size": [
+            42,
+            42
+          ],
+          "radius": 15,
+          "fill": "#f4d35e",
+          "motifId": "motif-rounded-square"
+        },
+        "plannedBoundsReference": "final pose; translate +12px at first frame"
       },
       "base": {
         "position": [
           960,
-          875
+          887
         ],
         "alpha": 1
       },
@@ -1087,6 +1102,28 @@
         "eventId": "e-arrive",
         "offsetFrames": 15
       }
+    },
+    {
+      "actionId": "a-summary-settle",
+      "layerId": "summary",
+      "property": "position",
+      "startFrame": 525,
+      "endFrame": 540,
+      "from": [
+        960,
+        887
+      ],
+      "to": [
+        960,
+        875
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-summary",
+        "offsetFrames": 0
+      }
     }
   ],
   "semanticConstraints": [
@@ -1217,10 +1254,12 @@
       505,
       524,
       525,
+      539,
+      540,
       599
     ],
     "pauseInterval": [
-      525,
+      540,
       600
     ],
     "expectedCutCount": 0,
