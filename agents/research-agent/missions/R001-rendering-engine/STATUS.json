@@ -4,12 +4,16 @@
   "agent": "research-agent",
   "gate": "G1",
   "issue": 1,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
-  "smokeTestsAllowed": "optional, isolated, no paid resources or secrets",
+  "smokeTestsAllowed": "conditional separate G2 approval",
   "deliveryBranch": "research/R001-rendering-engine",
   "deliverableDirectory": "results",
-  "approvedBy": null
+  "approvedBy": "orquestrador geral",
+  "reviewDate": "2026-12-13",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 8,
+  "reviewedHead": "a84894d8a01ceadb03ac0efcb54524237b9c6a5e"
 }

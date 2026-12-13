@@ -1,0 +1,9 @@
+# Preparação de G2 após R001
+Status: planejado; autorização de benchmark completo pendente. Não iniciar produto.
+1. Confirmar licença Remotion aplicável à avaliação e uso previsto (versão, elegibilidade, automação, SaaS eventual); revisar fontes/codecs/FFmpeg/Chromium e dependências. Sem compra ou contratação.
+2. Fixar versões, lockfiles, imagem runner, browser, ambiente de CPU, fonte licenciada e hash, build FFmpeg; documentar segurança, recursos e limites. Sem segredos, scripts desconhecidos ou recursos pagos.
+3. Revisar fixtures equivalentes B01–B04 e protocolo E01/E02/E06 em results/EXPERIMENT_PLAN.md da R001.
+4. Priorizar Remotion e backend custom como controle; Motion Canvas headless spike; Manim/Pixi/Three condicionais. Não escolher engine antes de evidências.
+5. Acrescentar B06 (20s plano vivo) e B07 (60s direção dinâmica) após baseline. B05 25 planos permanece stress/regressão.
+6. Propor workflow e orçamento operacional, enviar para revisão. Somente após liberação: executar, publicar artifacts, comparar qualidade antes de desempenho e registrar ADR. G1 e G2 abertos.
+Fonte: [REVIEW R001](../agents/research-agent/missions/R001-rendering-engine/REVIEW.md).

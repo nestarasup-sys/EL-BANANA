@@ -1,0 +1,15 @@
+{
+  "missionId": "R002",
+  "title": "Princípios profissionais de animação e gramática de movimento",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 10,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false,
+  "deliveryBranch": "research/R002-animation-principles",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}
