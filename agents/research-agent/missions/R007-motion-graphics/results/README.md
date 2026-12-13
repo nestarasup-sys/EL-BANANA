@@ -1,2 +1,2 @@
 # Resultados R007
-Aguardando execução. Nenhuma pesquisa ou render desta missão realizado.
+Dossiê documental — submitted, review pending. 11 entregáveis conforme ../DELIVERABLES.md. Começar por [resumo](EXECUTIVE_SUMMARY.md), [relatório](TECHNICAL_REPORT.md), [gramática](MOTION_GRAPHICS_GRAMMAR.md), [modelos](GENERATIVE_MODELS.md), [contrato candidato](MOTION_GRAPHICS_LAYER_SPEC.md), [caso](MOTION_GRAPHICS_CASE.md) ([JSON](MOTION_GRAPHICS_CASE.json)), [evidências](EVIDENCE.csv), [técnicas](TECHNIQUES.csv), [protocolos](QA_AND_LAB_PROTOCOLS.md), [handoff](HANDOFF.md). Sem execução de renderer ou aprovação própria.

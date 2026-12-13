@@ -791,7 +791,7 @@
             "plannedInkEnvelope": [
               1570,
               296,
-              280,
+              250,
               80
             ],
             "targetText": "A · destino",
@@ -806,7 +806,7 @@
             "plannedInkEnvelope": [
               1570,
               496,
-              280,
+              250,
               80
             ],
             "targetText": "B · destino",
@@ -821,7 +821,7 @@
             "plannedInkEnvelope": [
               1570,
               696,
-              280,
+              250,
               80
             ],
             "targetText": "C · destino",
@@ -1405,7 +1405,7 @@
     }
   ],
   "plannedChecks": {
-    "status": "planned_data_check_pending",
+    "status": "checked_data_only",
     "visibilityStatus": "planned_not_verified",
     "fontGate": "pending exact font and shaping",
     "pauseInterval": [
@@ -1448,6 +1448,89 @@
       "EVD-R007-026",
       "EVD-R007-037",
       "EVD-R007-038"
-    ]
+    ],
+    "dataReview": {
+      "samplesPerVariant": 600,
+      "variants": [
+        {
+          "id": "V0",
+          "actions": 13,
+          "peakWriters": 5,
+          "minCenterDistancePx": 31.999999999999886,
+          "maxStepPxPerFrame": 12.10055549654362,
+          "maxYDeviationPx": 47.9905918343037,
+          "minTokenSafeMarginPx": 114,
+          "visibleDecorDotsMax": 32,
+          "visibleWaveVerticesMax": 81,
+          "minDecorCenterDistancePx": 24.190521647632284,
+          "concurrentGroupIntervalsMax": 3,
+          "sampledPathLengthsPx": [
+            963.3219912302195,
+            965.8939680382427,
+            964.0987459769137
+          ]
+        },
+        {
+          "id": "V1",
+          "actions": 9,
+          "peakWriters": 3,
+          "minCenterDistancePx": 31.999999999999886,
+          "maxStepPxPerFrame": 12.10055549654362,
+          "maxYDeviationPx": 47.9905918343037,
+          "minTokenSafeMarginPx": 114,
+          "visibleDecorDotsMax": 0,
+          "visibleWaveVerticesMax": 0,
+          "minDecorCenterDistancePx": null,
+          "concurrentGroupIntervalsMax": 3,
+          "sampledPathLengthsPx": [
+            963.3219912302195,
+            965.8939680382427,
+            964.0987459769137
+          ]
+        },
+        {
+          "id": "V2",
+          "actions": 13,
+          "peakWriters": 5,
+          "minCenterDistancePx": 31.999999999999886,
+          "maxStepPxPerFrame": 12.10055549654362,
+          "maxYDeviationPx": 0,
+          "minTokenSafeMarginPx": 114,
+          "visibleDecorDotsMax": 32,
+          "visibleWaveVerticesMax": 81,
+          "minDecorCenterDistancePx": 24.190521647632284,
+          "concurrentGroupIntervalsMax": 3,
+          "sampledPathLengthsPx": [
+            960,
+            960,
+            960
+          ]
+        }
+      ],
+      "sameProcessSeekComparisonsPerVariant": 1200,
+      "seedVectorsFirst4": [
+        [
+          68985967,
+          224110650
+        ],
+        [
+          1029931457,
+          741669611
+        ],
+        [
+          1123471636,
+          2839062151
+        ],
+        [
+          2691496528,
+          2051399373
+        ]
+      ],
+      "seed710Index0": [
+        3709556028,
+        1226106022
+      ],
+      "limitations": "same-process analytical JS samples; no fresh process, official schema, renderer, full swept collisions, actual glyph bounds, oclusão, pixels, performance or human test. Planned label envelope narrowed to [1570, rowY-44, 250, 80] before final recheck; real fit unknown."
+    }
   }
 }
