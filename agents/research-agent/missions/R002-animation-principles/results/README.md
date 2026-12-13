@@ -1,2 +1,2 @@
 # Resultados R002
-Aguardando execução. Nenhum relatório ou experimento produzido.
+Oito entregáveis submetidos para revisão. Nenhum estudo/render executado. Ver HANDOFF.md.
