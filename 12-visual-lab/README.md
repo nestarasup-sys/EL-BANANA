@@ -19,3 +19,5 @@ R004 aceita: [refinamentos LAB-002/006/007](../agents/research-agent/missions/R0
 V002 aceita parcialmente; [auditoria](../agents/visual-lab-agent/missions/V002-rendering-poc/REVIEW.md). [V003](../agents/visual-lab-agent/missions/V003-reproducible-render/MISSION.md) liberada para reprodução B01. Mídia do orquestrador entregue na conversa, não GitHub.
 
 R005 aceita: [LAB-001 e interfaces B02/R004](../agents/research-agent/missions/R005-kinetic-typography/results/QA_AND_LAB_PROTOCOLS.md). Inter 4.1 e Source Sans 3 3.052R candidatas para teste futuro; V003 permanece limitada a B01.
+
+[V003 revisão](../agents/visual-lab-agent/missions/V003-reproducible-render/REVIEW.md): render remoto pendente; [V004](../agents/visual-lab-agent/missions/V004-motion-primitives/MISSION.md) liberada para primitivas e PoC Remotion. Estudos e engine de produção ainda não aprovados.

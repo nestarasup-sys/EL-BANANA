@@ -1,0 +1,11 @@
+# V004 — Primitivas de movimento e primeiro PoC Remotion
+Orquestrador Geral → Visual Lab Agent | G2 experimental | ready | [Issue #25](https://github.com/nestarasup-sys/EL-BANANA/issues/25)
+## Objetivo
+Sair da preparação e construir repertório reutilizável de movimento code-only, baseado em R002/R003/R004. Implementar funções puras e composições autorais em TypeScript e um PoC Remotion/React. V003 aceita parcialmente; correção B01 remota é responsabilidade do orquestrador. Não aguardar essa correção para escrever e testar primitivas.
+## Leitura
+AGENTS global/local, ADR-0007, índices R002–R005, gramática de movimento, pacing e coreografia, R001 revisão, V002/V003 revisões, LAB-001/003/006/007. R006 independente; não implementar rigging avançado antes de pesquisa.
+## Autorização
+Uso pessoal, Remotion 4.0.549 candidato gratuito; instalar dependências oficiais de versões exatas (Remotion e @remotion/* alinhados, React/ReactDOM compatíveis, TypeScript) e browser oficial necessário em executor descartável ou ambiente de trabalho isolado autorizado, lockfile real, sem serviços pagos, tokens ou instalações globais no host pessoal. Usar documentação oficial, npm registry padrão e scripts de instalação revisados. Não exigir nova comprovação de categoria de licença; registrar versões e origem básica. Não desativar controles de segurança para contornar bloqueio. Se não houver ambiente viável, escrever código/testes e workflow inativo revisável; registrar bloqueio específico. Não ativar workflow de branch, não modificar CI ativo. O orquestrador poderá promover e rodar proposta após revisão.
+## Escopo
+Criar biblioteca experimental mínima de primitivas (não templates) e demonstrações de movimento; usar frame e seed explícitos; funções independentes de renderer e componentes finos. PoC Remotion autoral de 12s, 360f, 30fps, 640x360, sem áudio ou fonte externa, com rajada breve de cortes e plano contínuo multicamadas; não é MVP. Rodar testes reais, render se ambiente permitir, publicar evidência conforme gates. Sem benchmark completo, integração de produção, B02/B03/B04, estudos humanos ou R006. Não iniciar V005.
+Branch lab/V004-motion-primitives. Escrita apenas results/ e STATUS.json desta missão e 12-visual-lab/infrastructure/V004/. PR referenciando #25, sem fechar. Trabalhar com autonomia dentro do escopo; handoff com evidências.

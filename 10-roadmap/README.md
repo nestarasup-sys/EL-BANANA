@@ -17,3 +17,5 @@ Cada entrega exige evidência, critérios e testes. Nenhuma estimativa é promes
 V001 aceita com ressalvas. V002 aceita parcialmente; prova independente do orquestrador B01 renderizada. V003 liberada para reprodução em runner efêmero; G2 não fechado.
 
 Finalidade aprovada: uso pessoal (ADR-0007). Não planejar comercialização, SaaS ou análise jurídica extensa. Remotion elegível à licença individual; decisão da engine ainda técnica. Missões ativas preservadas.
+
+V003 aceita parcialmente; correção B01 remota em frente do orquestrador. V004 liberada para primitivas e primeiro PoC Remotion, sem fechar G2.

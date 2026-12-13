@@ -1,0 +1,14 @@
+{
+  "missionId": "V004",
+  "title": "Primitivas de movimento e primeiro PoC Remotion",
+  "issue": 25,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V004-motion-primitives",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "remotionVersion": "4.0.549",
+  "experimentalInstallAllowed": "official pinned dependencies in disposable authorized environment",
+  "activeWorkflowChangesAllowed": false,
+  "approvedBy": null
+}

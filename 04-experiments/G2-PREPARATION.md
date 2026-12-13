@@ -19,3 +19,6 @@ V002 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V002-re
 
 ## Atualização ADR-0007
 Uso exclusivamente pessoal informado pelo proprietário. A pendência de elegibilidade individual Remotion da V002 está resolvida (licença tag v4.0.549: https://github.com/remotion-dev/remotion/blob/v4.0.549/LICENSE.md). Licenciamento comercial/SaaS fora de escopo. Registrar licença/origem básica de ferramentas e ativos, aprofundar somente impedimentos concretos. V003 segue sem alteração; próximos PoCs podem incluir Remotion após autorização técnica proporcional. Não confundir elegibilidade com instalação, render ou escolha da engine.
+
+## V003/V004
+V003 parcial: run B01 falhou antes do render, upload bloqueado; orquestrador autorizou instalação oficial Ubuntu ffmpeg no runner efêmero e nova execução limitada. V004 desenvolve primitivas e PoC Remotion sem esperar benchmark. ADR-0007 resolve elegibilidade pessoal. G2 continua aberto.
