@@ -1,0 +1,12 @@
+# R003 — Sumário executivo
+2026-12-13 | G1 | submitted, revisão pendente | Issue #13 | base main d5a837278c8c0503ef5c1a1750c2e2bc9ff5ccde
+
+**Problema.** Decidir o que o espectador precisa saber, ver, sentir ou comparar em cada momento, e só então escolher montagem ou continuidade. A contagem é consequência, exceto se exact for solicitada. Living Shot não é obrigação de câmera móvel nem de movimento contínuo (EVD-R003-024–027).
+
+**Achados.** A prática profissional separa história, emoção, ritmo e continuidade (009); staging e câmera podem desempenhar funções de um corte, mas plano longo limita mudanças instantâneas de ponto de vista (011). A continuidade percebida depende de ação, expectativa e atenção, não apenas semelhança de pixels (012–014). Estudos de corpus distinguem duração, movimento e luminância e descrevem mudanças históricas; não demonstram taxa ótima de cortes ou curva 1/f obrigatória (015–016). A música pode influenciar atenção e afeto sem garantir interpretação desejada (018–020). Tempo de leitura, integridade dos dados, causalidade e conforto prevalecem sobre quantidade de cortes (021–023,026).
+
+**Recomendação.** Construir uma decisão comparativa: manter (mesma ação/estado), transformar (nova informação no mesmo mundo), cortar (elipse, mudança de perspectiva, associação ou contraste justificados), pausar (leitura/consequência/expectativa). Registrar alternativas rejeitadas, foco antes/depois, continuidade, tempo de leitura, âncoras reais de som, incerteza e revisão prevista. Planejar envelopes separados de montagem, ação interna, som, informação e intenção emocional, não um escore mágico. Comparar um corte necessário com o melhor plano contínuo viável, e vice-versa. Sem ranking artístico.
+
+**Caso autoral.** Três decupagens de 60 s / 1800 frames para a mesma mensagem sobre redirecionamento de uma rede: principal com 9 planos, alternativa 15 e alternativa 4; as contagens resultam de decisões de agrupamento. Todos compartilham 15 unidades semânticas, acontecimentos, texto, áudio hipotético e duração. A principal tem rajada, planos vivos e pausa. Equivalência perceptiva e preferência não medidas.
+
+**Entregas.** Oito arquivos, 32 registros de evidência, 34 técnicas, árvore operacional, estudo comparativo e propostas LAB-002/005/008. Nenhuma implementação, render, benchmark, estudo ou ação no Visual Lab Agent. Solicitar avaliação do orquestrador e encaminhar questões de câmera, atenção e metáfora a R004/R008/R009 apenas depois de autorização.
