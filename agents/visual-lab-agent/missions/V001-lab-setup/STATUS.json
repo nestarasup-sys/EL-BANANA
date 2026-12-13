@@ -4,18 +4,21 @@
   "agent": "visual-lab-agent",
   "gate": "G2-preparation",
   "issue": 12,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
   "deliveryBranch": "lab/V001-lab-setup",
-  "allowedPaths": [
-    "agents/visual-lab-agent/missions/V001-lab-setup/results/",
-    "agents/visual-lab-agent/missions/V001-lab-setup/STATUS.json",
-    "12-visual-lab/infrastructure/V001/"
-  ],
-  "engineInstallAllowed": false,
-  "engineBenchmarkAllowed": false,
-  "technicalSmokeAllowed": "optional, preexisting tools only, bounded",
-  "activeWorkflowChangesAllowed": false,
+  "reviewFile": "REVIEW.md",
+  "reviewDate": "2026-12-13",
+  "approvedBy": "orquestrador geral",
+  "pullRequest": 16,
+  "reviewedHead": "7bc6a9633961b9db2b571b86dfb37f17532e178e",
+  "gates": {
+    "environment": "accepted_local_inventory_only",
+    "fixture": "accepted_structural_only",
+    "security": "pending",
+    "license": "pending_by_component",
+    "ci": "pending_fail_closed_fix"
+  },
   "productionImplementationAllowed": false,
-  "approvedBy": null
+  "engineBenchmarkAllowed": false
 }

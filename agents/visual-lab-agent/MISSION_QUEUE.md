@@ -1,10 +1,10 @@
 # Fila de missões — Visual Lab Agent
-Uma missão ativa por agente. Research Agent R002 segue independente. Não executar missões futuras sem liberação.
+Uma missão ativa por agente. Research Agent R004 segue independente. Não executar missões futuras sem liberação.
 
 | ID | Escopo | Dependência | Estado |
 |---|---|---|---|
-| V001 | [Preparação do laboratório](missions/V001-lab-setup/MISSION.md) | R001 aceita | ready |
-| V002 | Remotion e backend alternativo: PoCs mínimos e headless spike | V001 + licença e ambiente revisados | planned |
+| V001 | [Preparação do laboratório](missions/V001-lab-setup/MISSION.md) | R001 aceita | accepted com ressalvas |
+| V002 | [PoCs mínimos B01: backend independente e Remotion condicional](missions/V002-rendering-poc/MISSION.md) | V001 aceita; gates por componente | ready_conditional |
 | V003 | Determinismo, render e áudio: E01/E02/E06 conforme gates | V002 | planned |
 | V004 | Primitivas experimentais de movimento | R002 + V003 | planned |
 | V005 | Tipografia cinética | R005 + V004; LAB-001 | planned |
@@ -14,4 +14,4 @@ Uma missão ativa por agente. Research Agent R002 segue independente. Não execu
 | V009 | Montagem de ritmo variável | R003/R008 + V008; LAB-005/008 | planned |
 | V010 | Integração das três famílias | R005/R006/R007/R009/R010 + estudos anteriores; LAB-009/010 | planned |
 
-Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. Nenhuma execução de V001 foi confirmada.
+Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. V001 aceita; nenhuma execução de V002 confirmada.

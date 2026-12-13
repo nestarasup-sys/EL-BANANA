@@ -10,3 +10,6 @@ Fonte: [REVIEW R001](../agents/research-agent/missions/R001-rendering-engine/REV
 
 ## Execução da preparação
 V001 liberada ao Visual Lab Agent: agents/visual-lab-agent/missions/V001-lab-setup/MISSION.md. Preparação e smoke técnico limitado, sem engine, em paralelo à R002. O orquestrador revisará gates antes de V002. Estado de execução ainda não verificado.
+
+## Revisão V001 e missão V002
+[V001 aceita com ressalvas](../agents/visual-lab-agent/missions/V001-lab-setup/REVIEW.md). G-SEC/G-LICENSE/G-CI ainda pendentes para execução/ativação experimental. [V002](../agents/visual-lab-agent/missions/V002-rendering-poc/MISSION.md) autoriza PoCs B01 limitados após preflight por componente; sem benchmark completo. Backend independente primeiro; Remotion somente com licença verificada. R004 independente.

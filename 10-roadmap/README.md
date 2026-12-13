@@ -12,3 +12,6 @@ Engine, timeline hierárquica, direção dinâmica, três famílias, primitivas,
 ## G5 — Evolução
 Escalar duração, complexidade, densidade e quantidade opcional de planos; custos e performance; avaliar SaaS/UI e licença. Não antecipar.
 Cada entrega exige evidência, critérios e testes. Nenhuma estimativa é promessa.
+
+## Estado G2
+V001 aceita com ressalvas. V002 liberada condicionalmente para PoC B01 após preflight; G2 não fechado.

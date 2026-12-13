@@ -1,0 +1,30 @@
+{
+  "status": "template_not_measured",
+  "fixture": "B01",
+  "fixtureSha256": null,
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "seed": 709,
+  "candidates": [
+    {
+      "id": "custom",
+      "status": "not_run",
+      "reason": null,
+      "versions": {},
+      "frames": [],
+      "video": null,
+      "metrics": null
+    },
+    {
+      "id": "remotion",
+      "status": "not_run",
+      "reason": null,
+      "versions": {},
+      "frames": [],
+      "video": null,
+      "metrics": null
+    }
+  ],
+  "artifacts": []
+}

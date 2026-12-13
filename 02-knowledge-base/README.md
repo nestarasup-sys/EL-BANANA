@@ -15,3 +15,5 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [R002 — Gramática de movimento e 46 técnicas](motion-language-R002.md), com ressalvas e protocolos ainda não executados.
 
 - [R003 — Gramática de ritmo e 34 técnicas de montagem](pacing-R003.md), com ressalvas; caso conceitual e protocolos não executados.
+
+- [V001 — Infraestrutura e fixtures experimentais](lab-V001.md), aceite parcial, sem benchmark.
