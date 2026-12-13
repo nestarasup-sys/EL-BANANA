@@ -12,7 +12,7 @@ Pesquisa, descoberta e provas de conceito. Não iniciar a implementação defini
 6. Animações determinísticas por frame e seed; sem dependência de relógio, Math.random não semeado ou CSS animation temporal.
 7. Modo visual code-only: sem imagens e vídeos externos. Fontes e áudio têm política própria.
 8. Preservar unidade global e handoffs quando fizer sentido; corte seco é válido.
-9. Validar contagem de planos e duração incluindo overlap; alinhar à locução real quando houver.
+9. Validar duração incluindo overlap e contagem de planos apenas se explicitamente solicitada; alinhar à locução real quando houver.
 10. Renderizar início/meio/fim e transições, revisar vídeo em movimento, corrigir e retestar.
 11. Não declarar implementação, benchmark, aprovação visual ou render que não ocorreu.
 12. Não publicar segredos, dados pessoais, fontes/mídias sem licença ou links privados; não executar scripts externos não revisados.
@@ -25,3 +25,6 @@ As skills em .agents/skills são rascunhos versionados de instruções, não age
 
 ## PR
 Mudanças pequenas e verificáveis; não sobrescrever trabalho existente. Registrar escopo, evidências, testes, riscos e decisão pendente. Não usar push forçado.
+
+## Direção v0.2 (aprovada)
+Contagem automática por padrão; não impor quotas de família nem cortes artificiais. Sequências/cenas/planos/visual beats/camadas; planos vivos com ações simultâneas, hierarquia, câmera e continuidade de objetos. Frequência de cortes e densidade interna são independentes. Pausas motivadas são válidas. Validar foco e intervalos de beats/camadas; inspecionar vídeo em movimento. Ver 00-vision/dynamic-direction.md e ADR-0005. Preservar R001 em andamento; seu protocolo e fixture v0.1 não mudam. Não executar missões futuras nem render de produção antes de autorização/gates.

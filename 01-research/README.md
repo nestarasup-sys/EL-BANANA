@@ -20,3 +20,6 @@ Definir pergunta e hipótese falsificável → estabelecer critérios e corpus �
 
 ## Entregáveis
 Fichas de fonte, comparativos, amostras visuais autorais, protocolos, logs, métricas, ADRs. Sem dados privados, credenciais ou mídia sem permissão. Usar [template de pesquisa](source-template.md).
+
+## Direção dinâmica v0.2
+Consultar [fila de missões R001–R012](../agents/research-agent/MISSION_QUEUE.md). Adicionar estudos de ritmo variável, planos vivos, coreografia multicamadas, atenção, metáforas, estética, continuidade de objetos e gramática de movimento. R001 permanece inalterada; os IDs de frentes R01–R12 acima não são IDs de missões R001–R012.

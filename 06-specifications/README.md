@@ -1,9 +1,14 @@
-# Contratos iniciais
+# Contratos
+## v0.2 — direção dinâmica (proposta atual)
+- [Contrato temporal e hierarquia](dynamic-timeline.md)
+- [Brief automático](examples/brief-dynamic.json)
+- [Storyboard dinâmico 60s / 12 planos](examples/storyboard-dynamic-60s.json) — fixture ilustrativa, dois planos vivos e rajadas; não é vídeo renderizado.
+- [Schema v0.2](schemas/storyboard-dynamic.schema.json)
+- [Controles criativos](creative-controls.md) e [QA](qa.md).
 
-- [Storyboard JSON Schema](schemas/storyboard.schema.json) — contrato preliminar.
-- [Exemplo 60s/25 planos](examples/storyboard-60s-25.json) — fixture ilustrativa, não vídeo produzido.
-- [Briefing exemplo](examples/brief.json).
-- [Parâmetros criativos e Visual DNA](creative-controls.md).
-- [QA e aceite](qa.md).
-
-O validador Python verifica invariantes adicionais à estrutura JSON, inclusive timeline e diversidade básica; não substitui um validador JSON Schema completo nem julgamento visual. Antes da engine: completar schemas de briefing, roteiro, art direction, timeline, áudio, QA e testes de contrato.
+## v0.1 — compatibilidade / contagem explícita
+- [Schema legado](schemas/storyboard.schema.json)
+- [Brief 25 planos](examples/brief.json)
+- [Storyboard 60s/25](examples/storyboard-60s-25.json)
+Mantidos para R001 e regressão, não padrão de produção. Não alterar seus testes sem decisão.
+Validadores Python verificam invariantes do exemplo; não substituem validação completa de schema, julgamento visual ou engine. Antes da implementação, completar schemas de script, art direction, áudio, ações detalhadas, transições, câmera e QA.

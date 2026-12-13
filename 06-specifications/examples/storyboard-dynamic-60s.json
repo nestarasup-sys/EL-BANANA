@@ -1,0 +1,761 @@
+{
+  "schemaVersion": "0.2",
+  "title": "Evolução da IA — estudo de ritmo variável (conceitual)",
+  "fps": 30,
+  "durationInFrames": 1800,
+  "shotCount": 12,
+  "sequences": [
+    {
+      "id": "seq-01",
+      "intention": "abertura e imersão",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "intention": "rajada inicial",
+          "shots": [
+            {
+              "id": "shot-01",
+              "startFrame": 0,
+              "durationInFrames": 60,
+              "kind": "standard",
+              "family": "kinetic-typography",
+              "secondaryFamilies": [],
+              "technique": "texto-monumental",
+              "narrativeRole": "impacto",
+              "visualDNA": {
+                "aesthetic": "texto-monumental",
+                "composition": "central",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "texto-monumental",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 900,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "focusLayerId": "main",
+                  "intention": "impacto",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "zIndex": 0,
+                  "action": "texto-monumental",
+                  "objectId": null
+                }
+              ]
+            },
+            {
+              "id": "shot-02",
+              "startFrame": 60,
+              "durationInFrames": 60,
+              "kind": "standard",
+              "family": "motion-graphics",
+              "secondaryFamilies": [],
+              "technique": "fragmentos-geometricos",
+              "narrativeRole": "contraste",
+              "visualDNA": {
+                "aesthetic": "fragmentos-geometricos",
+                "composition": "diagonal",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "fragmentos-geometricos",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 901,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "focusLayerId": "main",
+                  "intention": "contraste",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "motion-graphics",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "zIndex": 0,
+                  "action": "fragmentos-geometricos",
+                  "objectId": null
+                }
+              ]
+            },
+            {
+              "id": "shot-03",
+              "startFrame": 120,
+              "durationInFrames": 90,
+              "kind": "standard",
+              "family": "animation-2d",
+              "secondaryFamilies": [],
+              "technique": "metafora-vetorial",
+              "narrativeRole": "contexto",
+              "visualDNA": {
+                "aesthetic": "metafora-vetorial",
+                "composition": "assimetrica",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "metafora-vetorial",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 902,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "focusLayerId": "main",
+                  "intention": "contexto",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "zIndex": 0,
+                  "action": "metafora-vetorial",
+                  "objectId": "motif-circle"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "intention": "plano vivo",
+          "shots": [
+            {
+              "id": "shot-04",
+              "startFrame": 210,
+              "durationInFrames": 390,
+              "kind": "living",
+              "family": "animation-2d",
+              "secondaryFamilies": [
+                "kinetic-typography",
+                "motion-graphics"
+              ],
+              "technique": "mundo-em-transformacao",
+              "narrativeRole": "desenvolvimento contínuo",
+              "visualDNA": {
+                "aesthetic": "mundo-em-transformacao",
+                "composition": "multicamadas",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "pan-zoom",
+                "motion": "mundo-em-transformacao",
+                "density": "dense",
+                "energy": 0.65
+              },
+              "seed": 903,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "focusLayerId": "base",
+                  "intention": "estabelecer cenário",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-2",
+                  "startFrame": 90,
+                  "endFrame": 210,
+                  "focusLayerId": "subject",
+                  "intention": "seguir transformação do objeto",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-3",
+                  "startFrame": 210,
+                  "endFrame": 300,
+                  "focusLayerId": "type",
+                  "intention": "enfatizar conceito",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-4",
+                  "startFrame": 300,
+                  "endFrame": 390,
+                  "focusLayerId": "effect",
+                  "intention": "revelar novo contexto",
+                  "handoff": "motivo-circular"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "base",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 390,
+                  "zIndex": 0,
+                  "action": "composição evolui e sustenta profundidade",
+                  "objectId": null
+                },
+                {
+                  "id": "subject",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 90,
+                  "endFrame": 300,
+                  "zIndex": 2,
+                  "action": "objeto se transforma e reage",
+                  "objectId": "motif-circle"
+                },
+                {
+                  "id": "type",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 210,
+                  "endFrame": 300,
+                  "zIndex": 3,
+                  "action": "revelação tipográfica com máscara",
+                  "objectId": null
+                },
+                {
+                  "id": "effect",
+                  "family": "motion-graphics",
+                  "role": "secondary",
+                  "startFrame": 210,
+                  "endFrame": 390,
+                  "zIndex": 1,
+                  "action": "partículas e formas convergem para síntese",
+                  "objectId": null
+                },
+                {
+                  "id": "camera",
+                  "family": "animation-2d",
+                  "role": "camera",
+                  "startFrame": 0,
+                  "endFrame": 390,
+                  "zIndex": 4,
+                  "action": "pan e aproximação motivados",
+                  "objectId": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seq-02",
+      "intention": "desenvolvimento e fechamento",
+      "scenes": [
+        {
+          "id": "scene-3",
+          "intention": "rajada complementar",
+          "shots": [
+            {
+              "id": "shot-05",
+              "startFrame": 600,
+              "durationInFrames": 60,
+              "kind": "standard",
+              "family": "kinetic-typography",
+              "secondaryFamilies": [],
+              "technique": "texto-fragmentado",
+              "narrativeRole": "impacto",
+              "visualDNA": {
+                "aesthetic": "texto-fragmentado",
+                "composition": "diagonal",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "texto-fragmentado",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 904,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "focusLayerId": "main",
+                  "intention": "impacto",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "zIndex": 0,
+                  "action": "texto-fragmentado",
+                  "objectId": "motif-circle"
+                }
+              ]
+            },
+            {
+              "id": "shot-06",
+              "startFrame": 660,
+              "durationInFrames": 60,
+              "kind": "standard",
+              "family": "motion-graphics",
+              "secondaryFamilies": [],
+              "technique": "rede-procedural",
+              "narrativeRole": "contraste",
+              "visualDNA": {
+                "aesthetic": "rede-procedural",
+                "composition": "assimetrica",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "rede-procedural",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 905,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "focusLayerId": "main",
+                  "intention": "contraste",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "motion-graphics",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "zIndex": 0,
+                  "action": "rede-procedural",
+                  "objectId": null
+                }
+              ]
+            },
+            {
+              "id": "shot-07",
+              "startFrame": 720,
+              "durationInFrames": 60,
+              "kind": "standard",
+              "family": "animation-2d",
+              "secondaryFamilies": [],
+              "technique": "silhueta",
+              "narrativeRole": "contexto",
+              "visualDNA": {
+                "aesthetic": "silhueta",
+                "composition": "central",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "silhueta",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 906,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "focusLayerId": "main",
+                  "intention": "contexto",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 60,
+                  "zIndex": 0,
+                  "action": "silhueta",
+                  "objectId": null
+                }
+              ]
+            },
+            {
+              "id": "shot-08",
+              "startFrame": 780,
+              "durationInFrames": 90,
+              "kind": "standard",
+              "family": "kinetic-typography",
+              "secondaryFamilies": [],
+              "technique": "texto-em-trajetoria",
+              "narrativeRole": "desenvolvimento",
+              "visualDNA": {
+                "aesthetic": "texto-em-trajetoria",
+                "composition": "diagonal",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "texto-em-trajetoria",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 907,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "focusLayerId": "main",
+                  "intention": "desenvolvimento",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "zIndex": 0,
+                  "action": "texto-em-trajetoria",
+                  "objectId": "motif-circle"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "intention": "plano vivo",
+          "shots": [
+            {
+              "id": "shot-09",
+              "startFrame": 870,
+              "durationInFrames": 540,
+              "kind": "living",
+              "family": "motion-graphics",
+              "secondaryFamilies": [
+                "animation-2d",
+                "kinetic-typography"
+              ],
+              "technique": "diagrama-vivo",
+              "narrativeRole": "desenvolvimento contínuo",
+              "visualDNA": {
+                "aesthetic": "diagrama-vivo",
+                "composition": "multicamadas",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "pan-zoom",
+                "motion": "diagrama-vivo",
+                "density": "dense",
+                "energy": 0.65
+              },
+              "seed": 908,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 120,
+                  "focusLayerId": "base",
+                  "intention": "introduzir diagrama",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-2",
+                  "startFrame": 120,
+                  "endFrame": 270,
+                  "focusLayerId": "subject",
+                  "intention": "expandir conexões",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-3",
+                  "startFrame": 270,
+                  "endFrame": 420,
+                  "focusLayerId": "type",
+                  "intention": "destacar significado",
+                  "handoff": "transferir foco sem corte"
+                },
+                {
+                  "id": "beat-4",
+                  "startFrame": 420,
+                  "endFrame": 540,
+                  "focusLayerId": "effect",
+                  "intention": "sintetizar sistema",
+                  "handoff": "motivo-circular"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "base",
+                  "family": "motion-graphics",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 540,
+                  "zIndex": 0,
+                  "action": "composição evolui e sustenta profundidade",
+                  "objectId": null
+                },
+                {
+                  "id": "subject",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 120,
+                  "endFrame": 420,
+                  "zIndex": 2,
+                  "action": "objeto se transforma e reage",
+                  "objectId": "motif-circle"
+                },
+                {
+                  "id": "type",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 270,
+                  "endFrame": 420,
+                  "zIndex": 3,
+                  "action": "revelação tipográfica com máscara",
+                  "objectId": null
+                },
+                {
+                  "id": "effect",
+                  "family": "motion-graphics",
+                  "role": "secondary",
+                  "startFrame": 270,
+                  "endFrame": 540,
+                  "zIndex": 1,
+                  "action": "partículas e formas convergem para síntese",
+                  "objectId": null
+                },
+                {
+                  "id": "camera",
+                  "family": "motion-graphics",
+                  "role": "camera",
+                  "startFrame": 0,
+                  "endFrame": 540,
+                  "zIndex": 4,
+                  "action": "pan e aproximação motivados",
+                  "objectId": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "intention": "encerramento",
+          "shots": [
+            {
+              "id": "shot-10",
+              "startFrame": 1410,
+              "durationInFrames": 90,
+              "kind": "standard",
+              "family": "animation-2d",
+              "secondaryFamilies": [],
+              "technique": "colagem",
+              "narrativeRole": "contraste",
+              "visualDNA": {
+                "aesthetic": "colagem",
+                "composition": "central",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "colagem",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 909,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "focusLayerId": "main",
+                  "intention": "contraste",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "animation-2d",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 90,
+                  "zIndex": 0,
+                  "action": "colagem",
+                  "objectId": "motif-circle"
+                }
+              ]
+            },
+            {
+              "id": "shot-11",
+              "startFrame": 1500,
+              "durationInFrames": 120,
+              "kind": "standard",
+              "family": "motion-graphics",
+              "secondaryFamilies": [],
+              "technique": "ondas",
+              "narrativeRole": "contexto",
+              "visualDNA": {
+                "aesthetic": "ondas",
+                "composition": "diagonal",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "ondas",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 910,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 120,
+                  "focusLayerId": "main",
+                  "intention": "contexto",
+                  "handoff": "corte motivado"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "motion-graphics",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 120,
+                  "zIndex": 0,
+                  "action": "ondas",
+                  "objectId": null
+                }
+              ]
+            },
+            {
+              "id": "shot-12",
+              "startFrame": 1620,
+              "durationInFrames": 180,
+              "kind": "standard",
+              "family": "kinetic-typography",
+              "secondaryFamilies": [],
+              "technique": "manifesto",
+              "narrativeRole": "desenvolvimento",
+              "visualDNA": {
+                "aesthetic": "manifesto",
+                "composition": "assimetrica",
+                "palette": [
+                  "#F4F1E8",
+                  "#111111",
+                  "#FF4500"
+                ],
+                "typography": "sans-serif",
+                "texture": "procedural-grain",
+                "camera": "static",
+                "motion": "manifesto",
+                "density": "variable",
+                "energy": 0.85
+              },
+              "seed": 911,
+              "beats": [
+                {
+                  "id": "beat-1",
+                  "startFrame": 0,
+                  "endFrame": 180,
+                  "focusLayerId": "main",
+                  "intention": "desenvolvimento",
+                  "handoff": "encerrar"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "main",
+                  "family": "kinetic-typography",
+                  "role": "primary",
+                  "startFrame": 0,
+                  "endFrame": 180,
+                  "zIndex": 0,
+                  "action": "manifesto",
+                  "objectId": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

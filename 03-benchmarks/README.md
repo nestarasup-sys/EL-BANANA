@@ -10,3 +10,6 @@ Protocolo: mesma resolução, fps, duração, fontes licenciadas, movimentos, se
 
 ## Casos
 B01 ilustração 2D com parallax e morph; B02 tipografia com máscara e stagger; B03 partículas e gráfico; B04 montagem com transições e áudio; B05 vídeo de 25 planos. Rodar B01–B03 antes de B05. Resultados ficam em 04-experiments.
+
+## Complemento v0.2 (após R001)
+B05 de 25 planos permanece intocado como stress de contagem explícita. Propor B06 plano contínuo de 20s, beats e camadas concorrentes; B07 60s ritmo variável com rajadas e planos vivos. Medir complexidade e foco sem confundir número de cortes com densidade. Não mudar matriz ou critérios da R001 em andamento.

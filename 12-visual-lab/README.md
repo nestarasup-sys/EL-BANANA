@@ -1,0 +1,8 @@
+# EL-BANANA Visual Lab
+Laboratório artístico/técnico de estudos isolados. Objetivo: formar repertório de técnicas comprovadas por código, não uma galeria de templates. Nenhum vídeo produzido ainda. Executar depois de autorização por gate e dependências; estudos conceituais podem ser pesquisados antes.
+
+Cada estudo: hipótese, intenção narrativa, código autoral e dependências fixadas, seed, parâmetros, comandos, preview/MP4, frames, rubrica artística, métricas de desempenho e limitações. Publicar outputs via GitHub Actions artifacts (retensão proposta 14 dias) e guardar manifestos/relatórios versionados. Sem segredos, conteúdo privado ou mídia sem licença; limites de custo e tempo; revisão antes de executar código externo.
+- [Backlog](BACKLOG.md)
+- [Protocolo e entregáveis](PROTOCOL.md)
+- [Estudos](studies/)
+Não confundir plano de experimentos com resultados. CI atual valida contratos; render real depende da escolha de engine.

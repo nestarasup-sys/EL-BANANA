@@ -16,14 +16,19 @@ jobs:
           persist-credentials: false
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v
-      - name: Validate R&D structure
+      - name: Validate legacy R&D structure
         if: always()
         run: python3 scripts/validate_rd.py
-      - name: Upload validation report
+      - name: Validate dynamic storyboard
+        if: always()
+        run: python3 scripts/validate_dynamic.py
+      - name: Upload validation reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: rd-validation
-          path: artifacts/rd-validation.json
+          path: |
+            artifacts/rd-validation.json
+            artifacts/dynamic-validation.json
           retention-days: 14
           if-no-files-found: error

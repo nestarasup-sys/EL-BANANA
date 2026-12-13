@@ -1,17 +1,14 @@
-# Roadmap e gates
-Estimativa ilustrativa anterior de pré-desenvolvimento: pesquisa 7 dias, experimentação 5, arquitetura 3, skills 4, planejamento 2 (21 dias de esforço indicativo, não prazo nem promessa). Iterar conforme evidência.
-
+# Roadmap e gates — v0.2
 ## G0 — Fundação
-Documentação, estrutura, backlog, contratos iniciais e CI. Validar integridade.
+Estrutura, backlog, contratos iniciais, CI; expansão aprovada para direção dinâmica.
 ## G1 — Pesquisa
-12 frentes com fontes verificadas, limitações e recomendações; matriz de benchmarks preenchida. Não declarar concluído só porque existem pastas.
+R001 permanece ativa conforme proprietário; escopo original preservado. R002–R012 em fila, só liberadas pelo orquestrador após revisão. Evidências e recomendações, sem presumir resultados.
 ## G2 — Viabilidade
-PoCs E01–E04 e E06; licença, desempenho, determinismo, fontes e áudio. ADR de engine aceito.
+PoCs E01–E04 e E06, licença, determinismo, desempenho, fontes, áudio. ADR de engine aceito após evidência. Visual Lab inicia estudos técnicos autorizados.
 ## G3 — Direção e arquitetura
-Schemas completos; skills experimentadas com agente; design system e arquitetura versionados. PoC 30s/10 planos com QA.
+Contratos completos, skills experimentadas, design system curado, estudos LAB-001–010 conforme dependências. PoC de 30s com contagem automática, rajada de cortes e plano vivo multicamadas; QA.
 ## G4 — MVP
-Engine, timeline, contratos, três especialistas, primitivas, Visual DNA, montagem, áudio e QA. Demonstrar 60s/25 planos com MP4 reproduzível.
+Engine, timeline hierárquica, direção dinâmica, três famílias, primitivas, Visual DNA, montagem, áudio, QA. Demonstrar 60s com quantidade decidida pela narrativa, planos vivos e cortes rápidos, MP4 reproduzível. Caso separado de 25 planos se explicitamente solicitado.
 ## G5 — Evolução
-Escalar 50/100 planos; medir custo e performance; avaliar interface/SaaS e licenciamento. Não antecipar.
-
-Backlog em Issues; cada entrega inclui evidência, critérios e testes.
+Escalar duração, complexidade, densidade e quantidade opcional de planos; custos e performance; avaliar SaaS/UI e licença. Não antecipar.
+Cada entrega exige evidência, critérios e testes. Nenhuma estimativa é promessa.

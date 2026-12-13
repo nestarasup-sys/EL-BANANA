@@ -1,8 +1,14 @@
-# Visual DNA e controles
-Cada plano: id, startFrame, durationInFrames, família, técnica, narrativeRole, visualDNA (aesthetic, composition, palette, typography, texture, camera, motion, density, energy), continuity (inherit, handoff), transitionIn/Out, seed.
-
-O DNA deve ser diferente ou explicitar uma relação complementar. Comparar composição, foco, escala, paleta, enquadramento, movimento, ritmo, densidade, geometria e técnica; diferenças em JSON não garantem diversidade visual.
-
-Parâmetros: duração, quantidade, fps, diversidade 0–100 (90), continuidade (75), complexidade (80), energia (65), distribuição auto/balanced/prioritize-motion. Defaults ilustrativos, ainda sem calibração empírica. Mais diversidade exige contrastes composicionais; mais continuidade exige motivos/handoffs; mais energia pode reduzir duração de batidas; complexidade limita camadas/custo. Auto por narrativa é padrão; não impor quotas.
-
-Frames inteiros: total = durationSeconds × fps; soma dos planos menos overlaps = total. Intervalos [startFrame, startFrame+durationInFrames). Fixture v0 sem overlap; contratos futuros devem expressar overlaps explicitamente.
+# Visual DNA e controles criativos
+Cada plano possui família predominante, secundárias opcionais, técnica, função narrativa, Visual DNA (estética, composição, paleta, tipografia, textura, câmera, movimento, densidade, energia), beats, camadas, handoff e seed. Comparar diferenças visualmente; metadados não garantem originalidade.
+## Direção dinâmica
+Parâmetros 0–100 ilustrativos, ainda sem calibração:
+- ritmo de montagem 60: frequência e distribuição de cortes, não densidade interna;
+- densidade de acontecimentos 85: mudanças internas e simultaneidade, não quantidade de planos;
+- complexidade visual 80: camadas, geometria, orçamento;
+- movimento de câmera 65: amplitude e presença, quando útil;
+- diversidade estética 90: contraste de composição/técnica;
+- continuidade de objetos 80: motivos e estados persistentes;
+- intensidade emocional 75: arco de energia e pausas;
+- experimentação artística 85: risco criativo dentro da clareza.
+Duração, fps e formato são restrições; shotCountPolicy auto por padrão ou exact se pedido; distribuição de famílias por narrativa. Valores não são porcentagens físicas nem garantias; calibrar em pesquisa e Visual Lab. Preservar controle de continuidade global, energia e preferência de famílias quando necessário.
+Frames inteiros, intervalos semiabertos; somar durações menos overlaps quando modelados. v0.2 sem overlap na fixture. Alinhar ao áudio real.
