@@ -1,0 +1,12 @@
+{
+  "runtime": "Python 3.12 stdlib for authored state adapter and tests",
+  "thirdPartyDependencies": [],
+  "installedByMission": false,
+  "lockfile": null,
+  "lockfileReason": "No third-party package was installed; do not fabricate a lockfile.",
+  "conditionalCandidatesNotInstalled": {
+    "playwright": "1.66.0 (R001 candidate; browser and transitive licenses/integrity require gate)",
+    "remotion": "4.0.549 (R001 candidate; eligibility and security gates not satisfied)",
+    "ffmpeg": "local 8.1.2 GPL build observed; source/hash not verified; not used by V002"
+  }
+}
