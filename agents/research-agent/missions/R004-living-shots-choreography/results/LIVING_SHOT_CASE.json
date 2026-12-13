@@ -171,7 +171,14 @@
       "intent": "Estabelecer oficina",
       "focusLayerId": "feed",
       "handoff": "peça já visível ao lado da origem; trilho conduz à estação",
-      "energy": "curiosidade"
+      "energy": "curiosidade",
+      "plannedROI": {
+        "anchorLayerId": "feed",
+        "space": "world",
+        "method": "project_geometry_bounds",
+        "paddingPx": 16,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b02",
@@ -180,7 +187,14 @@
       "intent": "Levar mesma peça à prensa",
       "focusLayerId": "piece",
       "handoff": "direção direita; contato próximo",
-      "energy": "cresce"
+      "energy": "cresce",
+      "plannedROI": {
+        "anchorLayerId": "piece",
+        "space": "world",
+        "method": "project_geometry_bounds",
+        "paddingPx": 24,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b03",
@@ -189,7 +203,14 @@
       "intent": "Transformar a peça",
       "focusLayerId": "piece",
       "handoff": "mordente toca; cantos arredondam",
-      "energy": "concentração"
+      "energy": "concentração",
+      "plannedROI": {
+        "anchorLayerId": "piece",
+        "space": "world",
+        "method": "project_geometry_bounds",
+        "paddingPx": 24,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b04",
@@ -198,7 +219,14 @@
       "intent": "Verificar forma e rota",
       "focusLayerId": "checks",
       "handoff": "dois estados categóricos de pendente a OK",
-      "energy": "clareza"
+      "energy": "clareza",
+      "plannedROI": {
+        "anchorLayerId": "checks",
+        "space": "screen",
+        "method": "project_geometry_bounds",
+        "paddingPx": 16,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b05",
@@ -207,7 +235,14 @@
       "intent": "Liberar e acompanhar",
       "focusLayerId": "piece",
       "handoff": "mesmo ID e forma, até bandeja",
-      "energy": "retoma"
+      "energy": "retoma",
+      "plannedROI": {
+        "anchorLayerId": "piece",
+        "space": "world",
+        "method": "project_geometry_bounds",
+        "paddingPx": 24,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b06",
@@ -216,7 +251,14 @@
       "intent": "Mostrar chegada",
       "focusLayerId": "tray",
       "handoff": "repouso na bandeja, realce após chegada",
-      "energy": "alívio"
+      "energy": "alívio",
+      "plannedROI": {
+        "anchorLayerId": "tray",
+        "space": "world",
+        "method": "project_geometry_bounds",
+        "paddingPx": 16,
+        "status": "planned_not_verified"
+      }
     },
     {
       "beatId": "b07",
@@ -225,7 +267,14 @@
       "intent": "Fixar conclusão",
       "focusLayerId": "summary",
       "handoff": "texto íntegro desde f525, assentamento 12px até f539, repouso f540..599; oficina permanece",
-      "energy": "repouso"
+      "energy": "repouso",
+      "plannedROI": {
+        "anchorLayerId": "summary",
+        "space": "screen",
+        "method": "project_geometry_bounds",
+        "paddingPx": 16,
+        "status": "planned_not_verified"
+      }
     }
   ],
   "layers": [
@@ -1181,6 +1230,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sc-form",
+      "eventId": "e-check-form",
+      "atFrame": 270,
+      "requires": [
+        {
+          "layerId": "piece",
+          "property": "cornerRadius",
+          "equals": 34
+        },
+        {
+          "layerId": "piece",
+          "property": "position",
+          "equals": [
+            920,
+            570
+          ]
+        },
+        {
+          "layerId": "jaw",
+          "property": "position",
+          "equals": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-route",
+      "eventId": "e-check-route",
+      "atFrame": 315,
+      "requires": [
+        {
+          "layerId": "piece",
+          "property": "position",
+          "equals": [
+            920,
+            570
+          ]
+        },
+        {
+          "layerId": "checks",
+          "property": "form",
+          "equals": "ok"
+        }
+      ]
     }
   ],
   "variants": [
@@ -1265,7 +1362,11 @@
     "expectedCutCount": 0,
     "expectedShotCount": 1,
     "visibilityStatus": "planned_not_verified",
-    "noExternalVisualMedia": true
+    "noExternalVisualMedia": true,
+    "analyticalReview": {
+      "status": "checked_data_only",
+      "note": "No engine/render; checks of intervals, references, channels, sampled predicates and conservative piece bounds in every frame of each variant."
+    }
   },
   "evidenceIds": [
     "EVD-R004-028",

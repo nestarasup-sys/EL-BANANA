@@ -7,7 +7,7 @@ CHOREOGRAPHY_GRAMMAR.md, CAMERA_AND_SPATIAL_MODEL.md, LIVING_SHOT_SPEC.md: event
 ## Caso e variantes
 LIVING_SHOT_CASE.md/.json: 1 plano 20s/30fps, 7 beats, 13 layers (12 visuais + camera), 10 eventos, 18 ações, 7 objetos, 2 grupos, 3 famílias, 60f repouso final. V0 base, V1 câmera identidade, V2 menor concorrência, mesmas condições/duração. Fonte pendente, áudio ausente. Cálculos e estrutura, nenhum frame renderizado.
 ## QA e verificações
-QA_AND_LAB_PROTOCOLS.md refina LAB-002/006/007 sem alterar outros arquivos. Verificações documentais de IDs, lifetimes, referências, coverage, DAG/offset, writer, from/to/endpoints, predicados/variantes, amostras e pausa; validação final remota após commit. Sem suíte de negativos executada, sem QA visual.
+QA_AND_LAB_PROTOCOLS.md refina LAB-002/006/007 sem alterar outros arquivos. Verificações documentais de IDs, lifetimes, referências, coverage, DAG/offset, writer, from/to/endpoints, predicados/variantes, amostras e pausa; JSON e CSV recuperados do commit, revalidados; cinco predicados amostrados nas três variantes; bbox conservadora da peça conferida analiticamente em 600 frames por variante, sem rasterização. Peaks de canais ativos V0/V1/V2 = 5/3/3, cálculo documental, não medida de qualidade. Sem suíte de negativos executada, sem QA visual.
 ## Arquivos
 EXECUTIVE_SUMMARY.md; TECHNICAL_REPORT.md; EVIDENCE.csv; CHOREOGRAPHY_GRAMMAR.md; CAMERA_AND_SPATIAL_MODEL.md; LIVING_SHOT_SPEC.md; LIVING_SHOT_CASE.md; LIVING_SHOT_CASE.json; QA_AND_LAB_PROTOCOLS.md; HANDOFF.md.
 ## Lacunas e contraprovas

@@ -5,7 +5,7 @@ Status proposed; schema não aprovado, não modifica v0.2. EVD-R004-028–037. O
 |---|---|---|
 | Envelope | specVersion,status,renderStatus,schemaApproved,caseId,fps,durationInFrames,viewport,seed,seedPolicy,sequenceId,sceneId,shot | proposed/not_rendered, schemaApproved=false; fps inteiro positivo neste perfil, D positivo |
 | Shot | shotId,startFrame,durationInFrames,type,familyDominant,familiesSecondary,shotCountPolicy,visualDNA | startFrame global, count only exact, no overlap v0.2 |
-| Beat | beatId,startFrame,endFrame,intent,focusLayerId,handoff,energy | partição local, camada focal existente/visível planejada; camera não focal; energy ordinal textual |
+| Beat | beatId,startFrame,endFrame,intent,focusLayerId,handoff,energy,plannedROI? | partição local, camada focal existente/visível planejada; camera não focal; energy ordinal textual |
 | Object | objectId,meaning,motifId? | registro independente de layer, não prova continuidade |
 | Group | groupId,parentId,space,position,pivot,rotationDeg,scale | forest acíclica, parent mesmo espaço, TRS válida, transform-only no case |
 | Layer | layerId,objectId/null,family,role,space,zIndex,startFrame,endFrame,geometry,base,parentId?,depthFactor?,clipId?,safeAreaPolicy | lifetime, referências válidas, role camera logical, HUD screen; canais default |
@@ -54,3 +54,5 @@ F=shot.start+f; f in [0,D), terminal D não frame. Segmento finito n>=2 u=(f-a)/
 Negativos são propostas, não testes executados. Gate estrutural bloqueia compile; geometria estima bounds; visibilidade efetiva e conforto requerem preview. Campo visibilityStatus planned_not_verified. Sem pontuação artística automática. 
 ## 4. Decisões pendentes
 Versioning, migração, enums, adapter, composição de grupos e color, path/text, precisão epsilon, RNG, cache/checkpoint, máscaras/overlap, performance, fonte/licença e critérios de review. R001 G2, R005 shaping, R008 atenção; Visual Lab independente. Só após decisão do orquestrador modificar schema/validator/CI.
+
+ROI planejada opcional {anchorLayerId,space,method,paddingPx,status}; deve referenciar camada focal existente, bounds e padding na unidade do espaço declarado antes de projetar, não gaze. Caso method project_geometry_bounds usa AABB conservadora; oclusão, glifos e leitura a validar em preview.
