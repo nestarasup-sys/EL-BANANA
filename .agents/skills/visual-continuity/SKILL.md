@@ -22,3 +22,6 @@ Não exigir transição elaborada em todos os cortes.
 Unidade artística e narrativa com contrastes intencionais.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Rastrear objectId e handoff por beat e plano; avaliar estado espacial, câmera e transformação dentro dos planos vivos. Pausas e contraste motivado permanecem válidos.

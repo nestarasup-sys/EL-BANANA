@@ -22,3 +22,6 @@ Variedade não significa incoerência; evitar layout único.
 Identidade reconhecível, contrastes e variedade.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Trabalhar com visual-critic, attention-director e Visual Taste Library; definir hierarquia, vocabulário de movimento e invariantes para camadas híbridas e planos vivos.

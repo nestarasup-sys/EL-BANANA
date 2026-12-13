@@ -22,3 +22,6 @@ Trocar cor/texto não é diversidade; não impor quotas rígidas.
 Planos distintos ou complementares observavelmente.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Avaliar diversidade de beats e evolução interna sem exigir cortes extras. Um plano vivo rico e coerente pode permanecer contínuo; diferenciar repetição de composição e motivo intencional.

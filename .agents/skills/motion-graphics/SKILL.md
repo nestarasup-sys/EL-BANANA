@@ -22,3 +22,6 @@ Não inventar dados, aplicar partículas sem propósito ou criar flashes excessi
 Conceito claro, dados corretos e render estável.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Sistemas gráficos podem atuar como camadas simultâneas, com orçamento de densidade, efeitos subordinados ao foco e continuidade determinística.

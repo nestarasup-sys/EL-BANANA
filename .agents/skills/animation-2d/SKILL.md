@@ -22,3 +22,6 @@ Sem imagens externas, personagens genéricos e movimento sem intenção.
 Ilustração original, ação clara e determinismo.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Compor ações em camadas locais, personagens e objetos persistentes, coreografia e câmera quando motivadas; sincronizar com beats sem exigir novos cortes.

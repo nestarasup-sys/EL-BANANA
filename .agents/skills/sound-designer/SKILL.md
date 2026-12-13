@@ -22,3 +22,6 @@ Sem áudio não autorizado, timestamps inventados ou música que abafe voz.
 Áudio sincronizado, limpo e origem registrada.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Sincronizar acontecimentos internos e mudanças de foco, além de cortes; não impor cortes por batida. Usar silêncio/pausas intencionais.

@@ -22,3 +22,6 @@ Sem fatos inventados nem excesso de texto.
 Roteiro compreensível e compatível com duração.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Segmentar arcos e mudanças de intenção sem impor número de planos; sugerir momentos de imersão, rajadas, pausa e acontecimentos visuais internos.

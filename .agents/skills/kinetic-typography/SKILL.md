@@ -22,3 +22,6 @@ Não repetir stagger, cortar texto acidentalmente ou usar animações CSS tempor
 Texto correto, compreensível e sincronizado.
 
 Consultar 01-research, 02-knowledge-base e 08-design-system para evidências e repertório. Não inventar resultados.
+
+## v0.2
+Tipografia pode atuar como camada secundária dentro de plano híbrido; respeitar foco de beat, legibilidade temporal e handoffs.

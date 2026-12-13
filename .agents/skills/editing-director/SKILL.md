@@ -13,7 +13,7 @@ storyboard, planos, áudio
 timeline.json e composição
 
 ## Workflow
-Selecionar cortes secos, match cuts, máscaras, pausas e contraste; calcular início/fim e overlaps; sincronizar áudio; revisar vídeo em baixa resolução.
+Selecionar cortes secos, match cuts, máscaras, pausas e contraste; calcular início/fim e overlaps; sincronizar áudio; revisar vídeo em baixa resolução. Preservar rajadas, planos contínuos e pausas motivadas; não confundir mudança de beat com corte.
 
 ## Restrições
 Sem lacunas, overlap indevido ou transições decorativas repetidas.
