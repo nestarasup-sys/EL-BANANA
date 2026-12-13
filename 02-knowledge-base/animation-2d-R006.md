@@ -1,0 +1,8 @@
+# R006 — conhecimento curado: animação 2D
+Status: pesquisa documental aceita com ressalvas. [Revisão](../agents/research-agent/missions/R006-animation-2d/REVIEW.md).
+- [Gramática de direção 2D](../agents/research-agent/missions/R006-animation-2d/results/ANIMATION_2D_GRAMMAR.md), [42 técnicas](../agents/research-agent/missions/R006-animation-2d/results/TECHNIQUES.csv).
+- [Rigging e geometria](../agents/research-agent/missions/R006-animation-2d/results/RIGGING_AND_GEOMETRY.md): FK/IK 2R, contato, constraints, morph, curvas e deformação.
+- [Contrato candidato](../agents/research-agent/missions/R006-animation-2d/results/ANIMATION_2D_LAYER_SPEC.md), [caso 540f](../agents/research-agent/missions/R006-animation-2d/results/ANIMATION_2D_CASE.md) e [JSON](../agents/research-agent/missions/R006-animation-2d/results/ANIMATION_2D_CASE.json).
+- [QA e LAB-003/006/007, B01-JOINTS](../agents/research-agent/missions/R006-animation-2d/results/QA_AND_LAB_PROTOCOLS.md), [evidências](../agents/research-agent/missions/R006-animation-2d/results/EVIDENCE.csv).
+## Aplicação
+Atuação primeiro: intenção, silhueta, poses e consequência; separar rig, representação, mundo e câmera. FK gestos livres, IK contato com ramo/limites/residual explícitos; não projetar alvo impossível e alegar contato. Fixar apoios e attachments no mundo, preservar identidade, validar handoffs. Correspondência/topologia de paths antes de morph; não forçar deformação se corte/máscara resolve melhor. Funções por frame/seed e repousos motivados. Colisão, leitura, estética e desempenho não comprovados. Contrato v0.3 candidato; uso pessoal ADR-0007.

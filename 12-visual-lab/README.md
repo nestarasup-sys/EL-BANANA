@@ -21,3 +21,5 @@ V002 aceita parcialmente; [auditoria](../agents/visual-lab-agent/missions/V002-r
 R005 aceita: [LAB-001 e interfaces B02/R004](../agents/research-agent/missions/R005-kinetic-typography/results/QA_AND_LAB_PROTOCOLS.md). Inter 4.1 e Source Sans 3 3.052R candidatas para teste futuro; V003 permanece limitada a B01.
 
 [V003 revisão](../agents/visual-lab-agent/missions/V003-reproducible-render/REVIEW.md): render remoto pendente; [V004](../agents/visual-lab-agent/missions/V004-motion-primitives/MISSION.md) liberada para primitivas e PoC Remotion. Estudos e engine de produção ainda não aprovados.
+
+R006 aceita: [protocolos LAB-003/006/007 e proposta B01-JOINTS](../agents/research-agent/missions/R006-animation-2d/results/QA_AND_LAB_PROTOCOLS.md). Não alterar V004; execução depende das missões V autorizadas.

@@ -4,12 +4,16 @@
   "agent": "research-agent",
   "gate": "G1",
   "issue": 24,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
   "smokeTestsAllowed": false,
   "deliveryBranch": "research/R006-animation-2d",
   "deliverableDirectory": "results",
-  "approvedBy": null
+  "approvedBy": "orquestrador geral",
+  "reviewDate": "2026-12-13",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 26,
+  "reviewedHead": "e7eb51848e2aefffe586f962213205747b37f0c8"
 }

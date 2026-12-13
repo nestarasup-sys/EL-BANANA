@@ -25,3 +25,5 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [R005 — Tipografia cinética e 38 técnicas](kinetic-typography-R005.md), com ressalvas; fontes candidatas e contrato não comprovados em render.
 
 - [V003 — Auditoria de determinismo e infraestrutura](../agents/visual-lab-agent/missions/V003-reproducible-render/REVIEW.md), aceite parcial; hash LF/CRLF resolvido, render remoto pendente.
+
+- [R006 — Animação 2D, rigging e 42 técnicas](animation-2d-R006.md), com ressalvas; contrato candidato e caso analítico, sem render.
