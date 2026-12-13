@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "observedDate": "2026-12-13",
+  "repository": "nestarasup-sys/EL-BANANA",
+  "observedMainShaBeforeWrite": "92428100f35fb4a42188694cd0a026f018f2341c",
+  "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
+  "purpose": "personal",
+  "directionVersion": "0.2",
+  "engineDecision": "pending",
+  "engineCandidate": "Remotion 4.0.549",
+  "gates": {
+    "G0": "foundation",
+    "G1": "open",
+    "G2": "open",
+    "G3": "future",
+    "G4": "future",
+    "G5": "future"
+  },
+  "research": {
+    "accepted": [
+      "R001",
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R006"
+    ],
+    "active": {
+      "id": "R007",
+      "status": "ready",
+      "issue": 28,
+      "branch": "research/R007-motion-graphics"
+    },
+    "future": [
+      "R008",
+      "R009",
+      "R010",
+      "R011",
+      "R012"
+    ],
+    "evidenceRecords": 239,
+    "cataloguedTechniques": 160
+  },
+  "visualLab": {
+    "acceptedWithReservations": [
+      "V001"
+    ],
+    "acceptedPartial": [
+      "V002",
+      "V003",
+      "V004"
+    ],
+    "active": {
+      "id": "V005",
+      "status": "ready",
+      "issue": 30,
+      "branch": "lab/V005-kinetic-typography"
+    },
+    "future": [
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010"
+    ]
+  },
+  "orchestratorTasks": [
+    {
+      "id": "B01-REMOTE",
+      "status": "run_success_artifact_metadata_verified",
+      "run": 49150815473,
+      "artifactId": 16692015191,
+      "artifactBytes": 2615176,
+      "contentInspected": false
+    },
+    {
+      "id": "V004-REMOTE",
+      "workflow": ".github/workflows/lab-v004-preview.yml",
+      "run": 49156857767,
+      "status": "in_progress",
+      "conclusion": null,
+      "owner": "orchestrator"
+    },
+    {
+      "id": "SUCCESSION",
+      "status": "reviewed_reconciled_in_this_commit",
+      "sourcePR": 27,
+      "sourceHead": "d662249896bcad9fc8b92d592e4e68d58a7520b6"
+    }
+  ],
+  "constraints": {
+    "productionEngineImplementationAllowed": false,
+    "fullBenchmarkAllowed": false,
+    "paidServicesAllowedWithoutOwner": false,
+    "autoAgentsConfigured": false
+  },
+  "next": "Check live V004 run; audit R007/V005 when submitted; update handoff after every material event."
+}

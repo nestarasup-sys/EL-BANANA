@@ -4,3 +4,5 @@ Proprietário delegou planejamento, missões e revisão ao orquestrador geral. A
 - [Visual Lab Agent](visual-lab-agent/README.md) — experimentação prática; [fila V001–V010](visual-lab-agent/MISSION_QUEUE.md); V001 aceita com ressalvas; V002 aceita parcialmente; V003 aceita parcialmente; V004 aceita parcialmente; [V005 liberada](visual-lab-agent/missions/V005-kinetic-typography/MISSION.md).
 - [Coordenação e fronteiras](COORDINATION.md)
 Fluxo: missão versionada → execução → PR com evidência → revisão → decisão/gate. Uma missão ativa por agente; duas frentes paralelas autorizadas. V005 tipografia e correções V004; render diagnóstico sob orquestrador. Nenhuma execução automática de IA configurada.
+
+- [Orquestrador Geral — sucessão e continuidade](orchestrator/README.md)

@@ -1,0 +1,2 @@
+# Revisão de sucessão — 2026-12-13
+PR #27 head d662249896bcad9fc8b92d592e4e68d58a7520b6. Revisados os 13 arquivos e central de agentes. Estrutura adequada, autoridade coerente com ADR-0007. Snapshot antigo e instruções presas a R006/V004, referência à branch bootstrap; corrigidos. Merge automático retornou 405 por conflito. Integração reconciliada com dois pais, preservando main e trabalho do autor; central atualizada sem reverter missões. Revisão documental, não teste de nova sessão. Não cria agente nem transfere acesso. Sucessor deve consultar main viva.
