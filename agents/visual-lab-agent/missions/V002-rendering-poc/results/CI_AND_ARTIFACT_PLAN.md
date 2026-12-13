@@ -11,3 +11,5 @@ O código `check_artifact_budget.py` e teste `upload_allowed()` exercitam sucess
 ## Mídia V002
 
 Sem PNG, preview, contact sheet ou vídeo, portanto nenhum artifact audiovisual foi publicado. A proposta só permite JSON sanitizado de inventário/validação e não deve ser promovida sem revisão do Orquestrador e confirmação de orçamento/quotas. Execuções autorizadas futuras devem adicionar manifest/hash e mídia apenas depois de inspeção de conteúdo, allowlist, teto 50 MB, retenção e aprovação específica. Não há link/run V002 a declarar.
+
+Ao criar a PR, o workflow preexistente `R&D validation` rodou automaticamente (run #28, success) e publicou seu artifact `rd-validation` de 514 bytes, digest `sha256:4ca27c6a44cde5b718b172176c258497395fe8b38c7c3949ff548cdf4ffc4e3f`, expiração 2026-12-27 18:39:19 UTC. Isso não veio da proposta V002 e não inclui mídia experimental.

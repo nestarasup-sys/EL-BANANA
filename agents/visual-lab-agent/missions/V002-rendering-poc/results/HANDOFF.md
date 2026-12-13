@@ -1,6 +1,6 @@
 # Handoff V002
 
-**Estado:** `submitted` — renderização bloqueada por gate, adapter puro e proposta corrigida testados. **Branch:** `lab/V002-rendering-poc`. **Issue:** #18 (referenciada pela PR, não fechada). Nenhum aceite/autoaprovação registrado.
+**Estado:** `submitted` — renderização bloqueada por gate, adapter puro e proposta corrigida testados. **Branch:** `lab/V002-rendering-poc`. **Commit de entrega:** `1a3dd91462ae02ee187ee02316fac08c16e0b8d7` (relatórios finais registram a CI automática). **PR #20:** https://github.com/nestarasup-sys/EL-BANANA/pull/20. **Issue #18:** referenciada pela PR e permanece aberta. Nenhum aceite/autoaprovação registrado.
 
 ## Gates e decisão solicitada
 
@@ -14,6 +14,7 @@
 - `b01_state.py` produz state e SVG-fonte; testes stdlib passaram. Validador V001 (11) e testes existentes (14) passaram.
 - Inventário V002 real em `ENVIRONMENT.json`; host Windows, Python 3.12.10, Node 24.22.3, Chrome/Edge observados, Docker/Podman ausentes, sandbox e egress não verificados. Build local FFmpeg GPL sem proveniência confirmada.
 - Artefato renderizado, PNG, MP4/MKV, frames decodificados, contact sheet e QA visual: nenhum. `RENDER_MANIFEST.json` usa `not_run`/`blocked`; nenhuma métrica inventada.
+- O workflow ativo preexistente rodou automaticamente na abertura da PR: run #28 success; `rd-validation`, 514 bytes, digest `sha256:4ca27c6a44cde5b718b172176c258497395fe8b38c7c3949ff548cdf4ffc4e3f`, expira 2026-12-27 18:39:19 UTC. Não contém mídia V002 e não é execução da proposta inativa.
 - Teste de symlink: host negou a criação; teste skip, limitação real a verificar em ambiente Linux/Windows com symlink permitido.
 
 ## Alterações de CI

@@ -17,5 +17,6 @@ O adapter fixa a especificação geométrica experimental, produz estado por fra
 - Código autoral e testes de estado, ordem arbitrária, frames inválidos, objetos essenciais, endpoints, easing e dimensões SVG estrutural.
 - Proposta CI copiada para V002 e corrigida para fail-closed; teste de lógica de upload cobre outcome sucesso/falha/skip/ausente. Nenhum workflow ativo foi alterado ou ativado.
 - Validação V001 e suíte existente executadas de novo, com sucesso.
+- A PR acionou automaticamente o workflow ativo já existente; run #28 terminou success e publicou apenas o artifact `rd-validation` (514 bytes), sem mídia V002.
 
 Próximo passo recomendado: disponibilizar um runner/job efêmero isolado com rede de instalação allowlisted, render offline, limites medidos e licença confirmada para cada stack. Nenhum benchmark completo ou V003 foi iniciado.
