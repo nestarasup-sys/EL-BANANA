@@ -1,5 +1,5 @@
 # Handoff R006
-Estado submitted | review pending | Issue #24 aberta | branch research/R006-animation-2d. Base 3ac4ca8090b37e90fefc144d09be4a6d8d3d47a6. PR a registrar após abertura. Não fechar issue/merge.
+Estado submitted | review pending | Issue #24 aberta | branch research/R006-animation-2d. Base 3ac4ca8090b37e90fefc144d09be4a6d8d3d47a6. PR de revisão: https://github.com/nestarasup-sys/EL-BANANA/pull/26. Commit do dossiê: 90c79ab3df01e82132c075c14f624d07fa75c325; handoff registra a PR em commit posterior. Não fechar issue/merge.
 ## Achados
 32 evidências (29 documented, 2 inferred, 1 unknown), 42 técnicas; rig/geometry/atuação separados, FK/IK 2R derivada, constraints/branch/singularities/targets e contact world, pose/locomoção/expressão, procedural design, morph/skin/curves/topology. R002–R005 preservadas. 
 ## Contrato e caso
@@ -14,3 +14,6 @@ Abstract/author pages for several papers, Lasseter selected pages; not full re-a
 No engine, installation, render, smoke, benchmark, human study, CI manual, video artifact, schema/ADR/gate or Lab modification. Uso pessoal ADR-0007: provenance/basic license only, no commercial study. R007 not started. 
 ## Decisões solicitadas
 Audit math, manifest and evidence, approve documentally or request revisions. If accepted promote index separately; future experiments after authorization, validate full collision and camera/pose in preview, compare branches and trajectory alternatives, version contract/adapters. R008 attention/R010 taste pending, R007 awaits order.
+
+## Estado da integração
+Compare antes da PR: ahead3/behind0 em relação a main, 13 paths exclusivamente na missão (11 entregáveis, results README e STATUS). API mergeable=false, causa não determinada; sem merge, rebase ou autoaprovação. Nenhuma execução manual de CI.
