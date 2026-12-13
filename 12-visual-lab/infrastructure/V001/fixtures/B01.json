@@ -1,0 +1,38 @@
+{
+  "fixtureId": "B01",
+  "purpose": "geometry, parallax, stroke reveal, and same-topology morph",
+  "status": "engine_agnostic_specification_only",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 150,
+  "frameRange": {
+    "startInclusive": 0,
+    "endExclusive": 150
+  },
+  "seed": 709,
+  "background": "#101820",
+  "palette": ["#f4d35e", "#37b6a0", "#f7f4e9"],
+  "parallaxLayers": [
+    {"id": "background", "depth": 0, "shape": "circles_and_curves", "xOffsetAtEndPx": -60},
+    {"id": "midground", "depth": 1, "shape": "circles_and_curves", "xOffsetAtEndPx": 120},
+    {"id": "foreground", "depth": 2, "shape": "circles_and_curves", "xOffsetAtEndPx": 240}
+  ],
+  "motion": {
+    "normalizedFrame": "frame / (durationInFrames - 1)",
+    "easing": "3*u*u - 2*u*u*u",
+    "pathReveal": "stroke length 0 to 1 over the full fixture"
+  },
+  "strokePath": "M200 700 C400 200 800 900 1500 300",
+  "morph": {
+    "interpolation": "corresponding cubic Bézier control points",
+    "segmentCount": 1,
+    "from": [200, 700, 400, 200, 800, 900, 1500, 300],
+    "to": [220, 650, 450, 300, 900, 780, 1480, 340]
+  },
+  "characterJoints": [
+    {"id": "shoulder", "x": 620, "y": 470},
+    {"id": "elbow", "x": 700, "y": 560},
+    {"id": "wrist", "x": 800, "y": 520}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "fixtureId": "B03",
+  "purpose": "deterministic particle fields and a simple chart",
+  "status": "engine_agnostic_specification_only",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 150,
+  "frameRange": {
+    "startInclusive": 0,
+    "endExclusive": 150
+  },
+  "seed": 709,
+  "prng": {
+    "algorithm": "xorshift32",
+    "unsignedState": true,
+    "normalization": "state / 2^32",
+    "drawOrderPerParticle": ["x0", "y0", "vx", "vy"],
+    "velocityIntegerRangePxPerFrame": [-2, 2]
+  },
+  "particleCounts": [100, 1000, 5000],
+  "positionsFile": "B03_positions.json",
+  "particle": {
+    "radiusPx": 3,
+    "color": "#f4d35e",
+    "positionAtFrame": "modulo(initial + velocity * frame, dimension)"
+  },
+  "wave": {
+    "centerYpx": 540,
+    "amplitudePx": 80,
+    "formula": "y = 540 + 80 * sin(2*pi*(x/960 - frame/150))"
+  },
+  "barChart": {
+    "values": [12, 40, 25, 55, 32],
+    "scalePxPerUnit": 8
+  }
+}

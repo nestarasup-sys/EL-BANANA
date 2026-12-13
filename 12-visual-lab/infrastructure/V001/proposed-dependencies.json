@@ -1,0 +1,105 @@
+{
+  "status": "proposal_only_no_installation",
+  "recordedAt": "2026-12-13",
+  "sourceResearch": "agents/research-agent/missions/R001-rendering-engine/results/",
+  "lockfile": null,
+  "entries": [
+    {
+      "name": "Remotion + React/TypeScript",
+      "role": "primary hypothesis for a future PoC",
+      "version": "Remotion 4.0.549; React and TypeScript exact versions unresolved",
+      "license": "Remotion proprietary/source-available terms; React and TypeScript MIT (verify exact package files)",
+      "sources": [
+        "https://github.com/remotion-dev/remotion/releases/tag/v4.0.549",
+        "https://github.com/remotion-dev/remotion/blob/v4.0.549/LICENSE.md",
+        "https://www.remotion.dev/docs/license/pricing",
+        "https://www.remotion.dev/docs/terms"
+      ],
+      "gate": "G-LICENSE: confirm v4 license, eligibility, evaluation/automation scope, current terms, and any SaaS/export use; separately pin React/TypeScript and transitives",
+      "installAuthorized": false
+    },
+    {
+      "name": "SVG/Canvas browser APIs + Playwright",
+      "role": "custom control/fallback candidate",
+      "version": "Playwright 1.66.0; its matching Chromium revision must come from the package lock",
+      "license": "Playwright Apache-2.0; Chromium, browser dependencies, fonts, and operating-system libraries are separate",
+      "sources": [
+        "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+        "https://github.com/microsoft/playwright/blob/v1.66.0/LICENSE",
+        "https://playwright.dev/docs/browsers"
+      ],
+      "gate": "G-ENV/G-LICENSE: pin package and browser revision, review transitive notices and sandbox needs; no browser is installed by V001",
+      "installAuthorized": false
+    },
+    {
+      "name": "FFmpeg + ffprobe",
+      "role": "encode/probe tool, not a rendering engine",
+      "version": "R001 notes upstream 9.1 line but does not pin a patch/build; local inventory observed 8.1.2 full GPL build",
+      "license": "FFmpeg default LGPL; build flags can make a build GPL or nonfree; codec patent and redistribution obligations are separate",
+      "sources": [
+        "https://ffmpeg.org/download.html",
+        "https://ffmpeg.org/legal.html",
+        "https://ffmpeg.org/ffmpeg.html",
+        "https://ffmpeg.org/ffprobe.html"
+      ],
+      "gate": "G-LICENSE: select and verify exact source/build, flags, encoder, binary provenance, and distribution purpose; do not reuse the local GPL build as a production dependency",
+      "installAuthorized": false
+    },
+    {
+      "name": "Motion Canvas",
+      "role": "conditional 2D/headless spike",
+      "version": "3.17.2 (R001 stable-tag snapshot)",
+      "license": "MIT at the version tag; dependencies and assets separate",
+      "sources": [
+        "https://github.com/motion-canvas/motion-canvas/releases",
+        "https://github.com/motion-canvas/motion-canvas/blob/v3.17.2/LICENSE",
+        "https://github.com/motion-canvas/motion-canvas/issues/415"
+      ],
+      "gate": "G-ENV/G-LICENSE: headless automation and lockfile must be reviewed; no install or spike authorized in V001",
+      "installAuthorized": false
+    },
+    {
+      "name": "Manim Community",
+      "role": "specialist vector/diagram candidate",
+      "version": "0.22.1 (R001 snapshot; not ManimGL)",
+      "license": "MIT community and original notices; dependencies, fonts, LaTeX, and encoder separate",
+      "sources": [
+        "https://github.com/ManimCommunity/manim/releases/tag/v0.22.1",
+        "https://github.com/ManimCommunity/manim/blob/v0.22.1/LICENSE.community"
+      ],
+      "gate": "G-ENV/G-LICENSE: verify renderer, platform dependencies, frame access, and transitive licenses before a later candidate test",
+      "installAuthorized": false
+    },
+    {
+      "name": "PixiJS / Three.js",
+      "role": "conditional WebGL extension, not a standalone video engine",
+      "version": "PixiJS 8.23.0; Three.js r187 (R001 snapshots)",
+      "license": "MIT at the cited tags; browser, GPU, assets, and encoder separate",
+      "sources": [
+        "https://github.com/pixijs/pixijs/releases/tag/v8.23.0",
+        "https://github.com/pixijs/pixijs/blob/v8.23.0/LICENSE",
+        "https://github.com/mrdoob/three.js/releases/tag/r187",
+        "https://github.com/mrdoob/three.js/blob/r187/LICENSE"
+      ],
+      "gate": "G-ENV/G-LICENSE: use only after a justified candidate test and explicit browser/GPU/readback design; no install in V001",
+      "installAuthorized": false
+    },
+    {
+      "name": "Fonts and audio assets",
+      "role": "fixture inputs",
+      "version": "No external font or music selected",
+      "license": "Font file/license and checksum required; audio in B04 is specified as synthetic PCM only",
+      "sources": [
+        "https://openfontlicense.org/",
+        "https://ffmpeg.org/ffmpeg-filters.html"
+      ],
+      "gate": "G-LICENSE/G-FIXTURE: select and hash one appropriately licensed font before typography PoC; real audio requires separate sync/distribution rights",
+      "installAuthorized": false
+    }
+  ],
+  "notes": [
+    "No versions are labelled latest unless R001 gave a dated release snapshot; recheck primary sources before any install.",
+    "No transitive dependency review, SBOM, package lock, browser revision, or source font was produced in V001.",
+    "Local Node, Python, Chrome, Edge, and FFmpeg versions describe this Windows workspace only; they are not a future runner pin."
+  ]
+}
