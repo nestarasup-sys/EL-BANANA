@@ -1,0 +1,1453 @@
+{
+  "specVersion": "0.3-candidate-R007",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "caseId": "MG-R007-01",
+  "title": "O mesmo total, três destinos",
+  "fps": 30,
+  "durationInFrames": 600,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "colorSpace": "sRGB",
+    "actionSafe": [
+      96,
+      54,
+      1728,
+      972
+    ]
+  },
+  "seed": 709,
+  "seedPolicy": {
+    "algorithm": "bounded-address-fmix32-v1",
+    "address": "uint32(65536*namespace+16*stableIndex+channel) XOR seed",
+    "namespaceRange": [
+      0,
+      65535
+    ],
+    "indexRange": [
+      0,
+      4095
+    ],
+    "channelRange": [
+      0,
+      15
+    ],
+    "multipliers": [
+      "0x85ebca6b",
+      "0xc2b2ae35"
+    ],
+    "shifts": [
+      16,
+      13,
+      16
+    ],
+    "normalize": "uint32 / 2^32",
+    "scope": "decor only, not statistical proof"
+  },
+  "statePolicy": {
+    "type": "pure",
+    "frame": "local integer 0..599",
+    "inputs": "immutable manifest and variant; no previous frame",
+    "numeric": "IEEE754 double for data check, uint32 exact for mixer; trig tolerance 1e-9 px"
+  },
+  "sequenceId": "seq-MG",
+  "sceneId": "scene-MG",
+  "shot": {
+    "shotId": "shot-MG",
+    "startFrame": 0,
+    "durationInFrames": 600,
+    "shotCountPolicy": "auto",
+    "type": "living",
+    "familyDominant": "motion-graphics",
+    "familiesSecondary": [
+      "kinetic-typography"
+    ],
+    "visualDNA": {
+      "style": "editorial diagrammatic minimalism with ambient rhythmic texture",
+      "composition": "left reservoir → three lanes → right aligned unit rows and bars",
+      "palette": [
+        "#14212B",
+        "#F1C75B",
+        "#77C9D0",
+        "#E4A0B8",
+        "#F7F4E9"
+      ],
+      "camera": "fixed to preserve comparison",
+      "motion": "stagger by destination, smooth arcs, chart reveal via opacity, rest",
+      "density": "24 informative marks + at most 32 decorative dots + one wave",
+      "texture": "procedural lower band only",
+      "typography": "stable labels, full runs",
+      "energy": "quiet → transport → comparison → rest"
+    }
+  },
+  "data": {
+    "datasetId": "synthetic-24",
+    "synthetic": true,
+    "source": "author-created illustrative dataset; no real-world observations",
+    "unit": "unidade",
+    "total": 24,
+    "groups": [
+      {
+        "group": "A",
+        "value": 8,
+        "arrivalFrame": 240,
+        "sendFrame": 120
+      },
+      {
+        "group": "B",
+        "value": 10,
+        "arrivalFrame": 264,
+        "sendFrame": 144
+      },
+      {
+        "group": "C",
+        "value": 6,
+        "arrivalFrame": 288,
+        "sendFrame": 168
+      }
+    ],
+    "records": [
+      {
+        "dataKey": "A-00",
+        "objectId": "unit-A-00",
+        "group": "A",
+        "ordinal": 0,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-01",
+        "objectId": "unit-A-01",
+        "group": "A",
+        "ordinal": 1,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-02",
+        "objectId": "unit-A-02",
+        "group": "A",
+        "ordinal": 2,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-03",
+        "objectId": "unit-A-03",
+        "group": "A",
+        "ordinal": 3,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-04",
+        "objectId": "unit-A-04",
+        "group": "A",
+        "ordinal": 4,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-05",
+        "objectId": "unit-A-05",
+        "group": "A",
+        "ordinal": 5,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-06",
+        "objectId": "unit-A-06",
+        "group": "A",
+        "ordinal": 6,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "A-07",
+        "objectId": "unit-A-07",
+        "group": "A",
+        "ordinal": 7,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-00",
+        "objectId": "unit-B-00",
+        "group": "B",
+        "ordinal": 0,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-01",
+        "objectId": "unit-B-01",
+        "group": "B",
+        "ordinal": 1,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-02",
+        "objectId": "unit-B-02",
+        "group": "B",
+        "ordinal": 2,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-03",
+        "objectId": "unit-B-03",
+        "group": "B",
+        "ordinal": 3,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-04",
+        "objectId": "unit-B-04",
+        "group": "B",
+        "ordinal": 4,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-05",
+        "objectId": "unit-B-05",
+        "group": "B",
+        "ordinal": 5,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-06",
+        "objectId": "unit-B-06",
+        "group": "B",
+        "ordinal": 6,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-07",
+        "objectId": "unit-B-07",
+        "group": "B",
+        "ordinal": 7,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-08",
+        "objectId": "unit-B-08",
+        "group": "B",
+        "ordinal": 8,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "B-09",
+        "objectId": "unit-B-09",
+        "group": "B",
+        "ordinal": 9,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-00",
+        "objectId": "unit-C-00",
+        "group": "C",
+        "ordinal": 0,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-01",
+        "objectId": "unit-C-01",
+        "group": "C",
+        "ordinal": 1,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-02",
+        "objectId": "unit-C-02",
+        "group": "C",
+        "ordinal": 2,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-03",
+        "objectId": "unit-C-03",
+        "group": "C",
+        "ordinal": 3,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-04",
+        "objectId": "unit-C-04",
+        "group": "C",
+        "ordinal": 4,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      },
+      {
+        "dataKey": "C-05",
+        "objectId": "unit-C-05",
+        "group": "C",
+        "ordinal": 5,
+        "value": 1,
+        "unit": "unidade",
+        "synthetic": true
+      }
+    ],
+    "representationPolicy": "dots and bars are redundant encodings of identical records; never add quantities",
+    "fictitiousLabelLayerId": "header"
+  },
+  "fontAssets": [
+    {
+      "fontId": "font-candidate",
+      "family": "Inter",
+      "version": "4.1",
+      "license": "OFL-1.1",
+      "source": "https://github.com/rsms/inter/tree/v4.1",
+      "status": "candidate_not_acquired",
+      "sha256": null,
+      "faceIndex": null,
+      "glyphRunStatus": "pending",
+      "fallbackPolicy": "reject_unapproved"
+    }
+  ],
+  "audio": {
+    "status": "absent",
+    "reason": "visual-only illustration; no implied sound anchors"
+  },
+  "beats": [
+    {
+      "beatId": "b1",
+      "startFrame": 0,
+      "endFrame": 90,
+      "focusLayerId": "source",
+      "intent": "Estabelecer reserva de 24 unidades fictícias.",
+      "handoff": "Três fileiras apontam a destinos previstos."
+    },
+    {
+      "beatId": "b2",
+      "startFrame": 90,
+      "endFrame": 120,
+      "focusLayerId": "rails",
+      "intent": "Mostrar corredores e relação com destinos.",
+      "handoff": "A primeira fileira parte."
+    },
+    {
+      "beatId": "b3",
+      "startFrame": 120,
+      "endFrame": 168,
+      "focusLayerId": "tokens-A",
+      "intent": "Iniciar transferência A; B entra como ação secundária.",
+      "handoff": "Continuar a transferência até C."
+    },
+    {
+      "beatId": "b4",
+      "startFrame": 168,
+      "endFrame": 288,
+      "focusLayerId": "tokens-C",
+      "intent": "Concluir distribuição por três corredores, C último.",
+      "handoff": "Destino contém as mesmas 24 unidades."
+    },
+    {
+      "beatId": "b5",
+      "startFrame": 288,
+      "endFrame": 330,
+      "focusLayerId": "labels",
+      "intent": "Nomear os resultados A 8, B 10, C 6.",
+      "handoff": "Barras redundantes tornam comparação explícita."
+    },
+    {
+      "beatId": "b6",
+      "startFrame": 330,
+      "endFrame": 450,
+      "focusLayerId": "bars",
+      "intent": "Comparar comprimentos em baseline comum, sem alterar valores.",
+      "handoff": "Resumo aparece sem nova informação."
+    },
+    {
+      "beatId": "b7",
+      "startFrame": 450,
+      "endFrame": 600,
+      "focusLayerId": "summary",
+      "intent": "Repouso e consequência: mesmo total, nova distribuição.",
+      "handoff": "Final estável."
+    }
+  ],
+  "layers": [
+    {
+      "layerId": "bg",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 0,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "rect",
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "fill": "#14212B"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "source",
+      "objectId": "reservoir",
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 1,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "frame-outline",
+        "bounds": [
+          176,
+          272,
+          384,
+          536
+        ],
+        "stroke": "#98AAB1",
+        "strokeWidth": 2,
+        "cornerRadius": 18
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "rails",
+      "objectId": "route-guide",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 2,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "lane-bands",
+        "x": 176,
+        "width": 1364,
+        "rows": [
+          {
+            "group": "A",
+            "y": 340
+          },
+          {
+            "group": "B",
+            "y": 540
+          },
+          {
+            "group": "C",
+            "y": 740
+          }
+        ],
+        "halfHeight": 60,
+        "fill": "#45616A",
+        "destinationFrame": [
+          1140,
+          272,
+          400,
+          536
+        ],
+        "destinationStroke": "#98AAB1",
+        "destinationStrokeWidth": 2,
+        "meaning": "decorative guides, not exact trajectories"
+      },
+      "base": {
+        "alpha": 0.22
+      }
+    },
+    {
+      "layerId": "ambient-dots",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 3,
+      "startFrame": 90,
+      "endFrame": 330,
+      "geometry": {
+        "type": "keyed-dot-band-v1",
+        "generatorId": "decor-dot",
+        "namespace": 17,
+        "count": 32,
+        "stableIndexRange": [
+          0,
+          31
+        ],
+        "phaseChannels": [
+          0,
+          1
+        ],
+        "radiusPx": 3,
+        "stroke": "#6E8C97",
+        "strokeWidth": 1,
+        "maxAlpha": 0.35,
+        "x0": 180,
+        "spacingPx": 48,
+        "y0": 940,
+        "amplitudePx": 12,
+        "periodFramesXY": [
+          120,
+          90
+        ]
+      },
+      "base": {
+        "envelope": 0
+      }
+    },
+    {
+      "layerId": "ambient-wave",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 4,
+      "startFrame": 90,
+      "endFrame": 330,
+      "geometry": {
+        "type": "sine-wave-polyline-v1",
+        "generatorId": "decor-wave",
+        "x0": 160,
+        "dx": 20,
+        "vertexCount": 81,
+        "y0": 1005,
+        "amplitudePx": 10,
+        "wavelengthPx": 400,
+        "periodFrames": 120,
+        "stroke": "#6E8C97",
+        "strokeWidth": 1.5,
+        "maxAlpha": 0.3
+      },
+      "base": {
+        "envelope": 0
+      }
+    },
+    {
+      "layerId": "tokens-A",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 5,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "unit-row-transport-v1",
+        "generatorId": "transport-A",
+        "group": "A",
+        "recordIds": [
+          "A-00",
+          "A-01",
+          "A-02",
+          "A-03",
+          "A-04",
+          "A-05",
+          "A-06",
+          "A-07"
+        ],
+        "sourceX": 220,
+        "destX": 1180,
+        "spacingPx": 32,
+        "rowY": 340,
+        "amplitudePx": -36,
+        "radiusPx": 10,
+        "fill": "#F1C75B"
+      },
+      "base": {
+        "progress": 0
+      }
+    },
+    {
+      "layerId": "tokens-B",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 6,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "unit-row-transport-v1",
+        "generatorId": "transport-B",
+        "group": "B",
+        "recordIds": [
+          "B-00",
+          "B-01",
+          "B-02",
+          "B-03",
+          "B-04",
+          "B-05",
+          "B-06",
+          "B-07",
+          "B-08",
+          "B-09"
+        ],
+        "sourceX": 220,
+        "destX": 1180,
+        "spacingPx": 32,
+        "rowY": 540,
+        "amplitudePx": 48,
+        "radiusPx": 10,
+        "fill": "#77C9D0"
+      },
+      "base": {
+        "progress": 0
+      }
+    },
+    {
+      "layerId": "tokens-C",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 7,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "unit-row-transport-v1",
+        "generatorId": "transport-C",
+        "group": "C",
+        "recordIds": [
+          "C-00",
+          "C-01",
+          "C-02",
+          "C-03",
+          "C-04",
+          "C-05"
+        ],
+        "sourceX": 220,
+        "destX": 1180,
+        "spacingPx": 32,
+        "rowY": 740,
+        "amplitudePx": -40,
+        "radiusPx": 10,
+        "fill": "#E4A0B8"
+      },
+      "base": {
+        "progress": 0
+      }
+    },
+    {
+      "layerId": "bars",
+      "objectId": "comparison",
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 8,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "zero-baseline-bars-v1",
+        "baselineX": 1180,
+        "pixelsPerUnit": 32,
+        "domain": [
+          0,
+          10
+        ],
+        "rangePx": [
+          1180,
+          1500
+        ],
+        "barHeightPx": 16,
+        "rowOffsetY": 82,
+        "rows": [
+          {
+            "group": "A",
+            "rowY": 340,
+            "value": 8,
+            "widthPx": 256,
+            "fill": "#F1C75B"
+          },
+          {
+            "group": "B",
+            "rowY": 540,
+            "value": 10,
+            "widthPx": 320,
+            "fill": "#77C9D0"
+          },
+          {
+            "group": "C",
+            "rowY": 740,
+            "value": 6,
+            "widthPx": 192,
+            "fill": "#E4A0B8"
+          }
+        ],
+        "axis": {
+          "y": 860,
+          "ticks": [
+            0,
+            5,
+            10
+          ],
+          "labels": [
+            "0",
+            "5",
+            "10"
+          ],
+          "fontRef": "font-candidate",
+          "fontSizePx": 28,
+          "labelBaselineY": 888
+        },
+        "meaning": "redundant encoding, not extra units"
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "header",
+      "objectId": "caption-total",
+      "family": "kinetic-typography",
+      "role": "secondary",
+      "space": "screen",
+      "zIndex": 9,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "fontRef": "font-candidate",
+        "rawText": "EXEMPLO FICTÍCIO · 24 UNIDADES",
+        "canonicalText": "EXEMPLO FICTÍCIO · 24 UNIDADES",
+        "baseline": [
+          960,
+          124
+        ],
+        "align": "center",
+        "fontSizePx": 54,
+        "fill": "#F7F4E9",
+        "plannedInkEnvelope": [
+          240,
+          55,
+          1440,
+          82
+        ]
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "labels",
+      "objectId": "destination-labels",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 10,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "categorical-text-panel",
+        "fontRef": "font-candidate",
+        "fontSizePx": 46,
+        "align": "left",
+        "fill": "#F7F4E9",
+        "rows": [
+          {
+            "group": "A",
+            "baseline": [
+              1580,
+              356
+            ],
+            "plannedInkEnvelope": [
+              1570,
+              296,
+              280,
+              80
+            ],
+            "targetText": "A · destino",
+            "completedText": "A · 8 un."
+          },
+          {
+            "group": "B",
+            "baseline": [
+              1580,
+              556
+            ],
+            "plannedInkEnvelope": [
+              1570,
+              496,
+              280,
+              80
+            ],
+            "targetText": "B · destino",
+            "completedText": "B · 10 un."
+          },
+          {
+            "group": "C",
+            "baseline": [
+              1580,
+              756
+            ],
+            "plannedInkEnvelope": [
+              1570,
+              696,
+              280,
+              80
+            ],
+            "targetText": "C · destino",
+            "completedText": "C · 6 un."
+          }
+        ],
+        "meaning": "destinations named initially; count only when all arrivals complete"
+      },
+      "base": {
+        "state": "destinations"
+      }
+    },
+    {
+      "layerId": "summary",
+      "objectId": "conclusion",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 11,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "fontRef": "font-candidate",
+        "rawText": "MESMO TOTAL, NOVA DISTRIBUIÇÃO.",
+        "canonicalText": "MESMO TOTAL, NOVA DISTRIBUIÇÃO.",
+        "baseline": [
+          960,
+          212
+        ],
+        "align": "center",
+        "fontSizePx": 48,
+        "fill": "#F7F4E9",
+        "plannedInkEnvelope": [
+          240,
+          150,
+          1440,
+          83
+        ]
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "cam",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "camera",
+      "space": "world",
+      "zIndex": 12,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "camera-logical"
+      },
+      "base": {
+        "center": [
+          960,
+          540
+        ],
+        "zoom": 1,
+        "rotationDeg": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "eventId": "e-start",
+      "frame": 0,
+      "anchorFrame": 0,
+      "after": [],
+      "meaning": "reserva e total visíveis"
+    },
+    {
+      "eventId": "e-guide",
+      "frame": 90,
+      "anchorFrame": 90,
+      "after": [
+        {
+          "eventId": "e-start",
+          "minOffsetFrames": 90
+        }
+      ],
+      "meaning": "preparar corredores"
+    },
+    {
+      "eventId": "e-send-A",
+      "frame": 120,
+      "anchorFrame": 120,
+      "after": [
+        {
+          "eventId": "e-guide",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "enviar A"
+    },
+    {
+      "eventId": "e-send-B",
+      "frame": 144,
+      "anchorFrame": 144,
+      "after": [
+        {
+          "eventId": "e-send-A",
+          "minOffsetFrames": 24
+        }
+      ],
+      "meaning": "enviar B"
+    },
+    {
+      "eventId": "e-send-C",
+      "frame": 168,
+      "anchorFrame": 168,
+      "after": [
+        {
+          "eventId": "e-send-B",
+          "minOffsetFrames": 24
+        }
+      ],
+      "meaning": "enviar C"
+    },
+    {
+      "eventId": "e-arrive-A",
+      "frame": 240,
+      "derive": {
+        "eventId": "e-send-A",
+        "offsetFrames": 120
+      },
+      "after": [
+        {
+          "eventId": "e-send-A",
+          "minOffsetFrames": 120
+        }
+      ],
+      "meaning": "A semanticamente entregue"
+    },
+    {
+      "eventId": "e-arrive-B",
+      "frame": 264,
+      "derive": {
+        "eventId": "e-send-B",
+        "offsetFrames": 120
+      },
+      "after": [
+        {
+          "eventId": "e-send-B",
+          "minOffsetFrames": 120
+        }
+      ],
+      "meaning": "B entregue"
+    },
+    {
+      "eventId": "e-arrive-C",
+      "frame": 288,
+      "derive": {
+        "eventId": "e-send-C",
+        "offsetFrames": 120
+      },
+      "after": [
+        {
+          "eventId": "e-send-C",
+          "minOffsetFrames": 120
+        }
+      ],
+      "meaning": "C entregue"
+    },
+    {
+      "eventId": "e-all",
+      "frame": 288,
+      "derive": {
+        "eventId": "e-arrive-C",
+        "offsetFrames": 0
+      },
+      "after": [
+        {
+          "eventId": "e-arrive-A",
+          "minOffsetFrames": 0
+        },
+        {
+          "eventId": "e-arrive-B",
+          "minOffsetFrames": 0
+        },
+        {
+          "eventId": "e-arrive-C",
+          "minOffsetFrames": 0
+        }
+      ],
+      "meaning": "conclusão após as três chegadas"
+    },
+    {
+      "eventId": "e-chart",
+      "frame": 300,
+      "derive": {
+        "eventId": "e-all",
+        "offsetFrames": 12
+      },
+      "after": [
+        {
+          "eventId": "e-all",
+          "minOffsetFrames": 12
+        }
+      ],
+      "meaning": "revelar comparação redundante"
+    },
+    {
+      "eventId": "e-chart-ready",
+      "frame": 330,
+      "derive": {
+        "eventId": "e-chart",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-chart",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "comprimentos íntegros e decoração encerrada"
+    },
+    {
+      "eventId": "e-summary",
+      "frame": 420,
+      "anchorFrame": 420,
+      "after": [
+        {
+          "eventId": "e-chart-ready",
+          "minOffsetFrames": 90
+        }
+      ],
+      "meaning": "introduzir conclusão"
+    },
+    {
+      "eventId": "e-pause",
+      "frame": 450,
+      "derive": {
+        "eventId": "e-summary",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-summary",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "repouso"
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "a-rails-in",
+      "layerId": "rails",
+      "property": "alpha",
+      "startFrame": 90,
+      "endFrame": 120,
+      "from": 0.22,
+      "to": 0.65,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-guide",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-dots-in",
+      "layerId": "ambient-dots",
+      "property": "envelope",
+      "startFrame": 90,
+      "endFrame": 120,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-guide",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-wave-in",
+      "layerId": "ambient-wave",
+      "property": "envelope",
+      "startFrame": 90,
+      "endFrame": 120,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-guide",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-send-A",
+      "layerId": "tokens-A",
+      "property": "progress",
+      "startFrame": 120,
+      "endFrame": 240,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-send-A",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-send-B",
+      "layerId": "tokens-B",
+      "property": "progress",
+      "startFrame": 144,
+      "endFrame": 264,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-send-B",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-send-C",
+      "layerId": "tokens-C",
+      "property": "progress",
+      "startFrame": 168,
+      "endFrame": 288,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-send-C",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-source-dim",
+      "layerId": "source",
+      "property": "alpha",
+      "startFrame": 288,
+      "endFrame": 330,
+      "from": 1,
+      "to": 0.3,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-all",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-rails-dim",
+      "layerId": "rails",
+      "property": "alpha",
+      "startFrame": 288,
+      "endFrame": 330,
+      "from": 0.65,
+      "to": 0.18,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-all",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-label",
+      "layerId": "labels",
+      "property": "state",
+      "startFrame": 288,
+      "endFrame": 289,
+      "from": "destinations",
+      "to": "completed",
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-all",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-dots-out",
+      "layerId": "ambient-dots",
+      "property": "envelope",
+      "startFrame": 300,
+      "endFrame": 330,
+      "from": 1,
+      "to": 0,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-chart",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-wave-out",
+      "layerId": "ambient-wave",
+      "property": "envelope",
+      "startFrame": 300,
+      "endFrame": 330,
+      "from": 1,
+      "to": 0,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-chart",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-chart-in",
+      "layerId": "bars",
+      "property": "alpha",
+      "startFrame": 300,
+      "endFrame": 330,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-chart",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-summary",
+      "layerId": "summary",
+      "property": "alpha",
+      "startFrame": 420,
+      "endFrame": 450,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-summary",
+        "offsetFrames": 0
+      }
+    }
+  ],
+  "density": {
+    "informativeTokens": 24,
+    "maxDecorativeParticles": 32,
+    "maxWaveVertices": 81,
+    "maxSemanticBars": 3,
+    "overflowPolicy": "reject data loss; decor prefix cap/replan only",
+    "decorBand": [
+      140,
+      905,
+      1640,
+      130
+    ],
+    "minTokenCenterDistancePx": 32,
+    "maxTransportAbsYDeviationPx": 48,
+    "maxTokenSpeedPxPerFrame": 13
+  },
+  "variants": [
+    {
+      "variantId": "V0",
+      "description": "arcos e textura ambiental",
+      "removeLayerIds": [],
+      "removeActionIds": [],
+      "geometryOverrides": []
+    },
+    {
+      "variantId": "V1",
+      "description": "reduzir concorrência removendo pontos/onda decorativos",
+      "removeLayerIds": [
+        "ambient-dots",
+        "ambient-wave"
+      ],
+      "removeActionIds": [
+        "a-dots-in",
+        "a-wave-in",
+        "a-dots-out",
+        "a-wave-out"
+      ],
+      "geometryOverrides": []
+    },
+    {
+      "variantId": "V2",
+      "description": "trajetórias retilíneas, mesma fase e encoding",
+      "removeLayerIds": [],
+      "removeActionIds": [],
+      "geometryOverrides": [
+        {
+          "layerId": "tokens-A",
+          "parameter": "amplitudePx",
+          "value": 0
+        },
+        {
+          "layerId": "tokens-B",
+          "parameter": "amplitudePx",
+          "value": 0
+        },
+        {
+          "layerId": "tokens-C",
+          "parameter": "amplitudePx",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "semanticConstraints": [
+    {
+      "constraintId": "c-total",
+      "kind": "exact_count_and_sum_every_frame",
+      "expected": 24
+    },
+    {
+      "constraintId": "c-id",
+      "kind": "stable_unique_dataKeys_each_frame"
+    },
+    {
+      "constraintId": "c-group",
+      "kind": "counts_per_group",
+      "expected": {
+        "A": 8,
+        "B": 10,
+        "C": 6
+      }
+    },
+    {
+      "constraintId": "c-arrive",
+      "kind": "arrival_status_by_completion_event",
+      "expectedFrames": {
+        "A": 240,
+        "B": 264,
+        "C": 288
+      }
+    },
+    {
+      "constraintId": "c-chart",
+      "kind": "chart_width_fixed_and_only_visible_after_all",
+      "expectedWidths": {
+        "A": 256,
+        "B": 320,
+        "C": 192
+      },
+      "earliestFrame": 300
+    },
+    {
+      "constraintId": "c-label",
+      "kind": "completed_label_at_all",
+      "atFrame": 288
+    },
+    {
+      "constraintId": "c-fictitious",
+      "kind": "header_persistent_exact_text",
+      "expected": "EXEMPLO FICTÍCIO · 24 UNIDADES"
+    },
+    {
+      "constraintId": "c-decor",
+      "kind": "decor_excluded_from_data"
+    },
+    {
+      "constraintId": "c-rest",
+      "kind": "no_visible_state_change",
+      "interval": [
+        450,
+        600
+      ]
+    }
+  ],
+  "plannedChecks": {
+    "status": "planned_data_check_pending",
+    "visibilityStatus": "planned_not_verified",
+    "fontGate": "pending exact font and shaping",
+    "pauseInterval": [
+      450,
+      600
+    ],
+    "criticalFrames": [
+      0,
+      89,
+      90,
+      119,
+      120,
+      143,
+      144,
+      167,
+      168,
+      239,
+      240,
+      263,
+      264,
+      287,
+      288,
+      289,
+      299,
+      300,
+      329,
+      330,
+      419,
+      420,
+      449,
+      450,
+      599
+    ],
+    "evidenceIds": [
+      "EVD-R007-011",
+      "EVD-R007-013",
+      "EVD-R007-021",
+      "EVD-R007-022",
+      "EVD-R007-023",
+      "EVD-R007-026",
+      "EVD-R007-037",
+      "EVD-R007-038"
+    ]
+  }
+}
