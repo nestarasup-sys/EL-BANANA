@@ -1,0 +1,15 @@
+{
+  "missionId": "R001",
+  "title": "Investigação de engines e infraestrutura de renderização",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 1,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": "optional, isolated, no paid resources or secrets",
+  "deliveryBranch": "research/R001-rendering-engine",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}
