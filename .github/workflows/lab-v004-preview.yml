@@ -1,0 +1,105 @@
+# Reviewed diagnostic V004 preview; not artistic approval.
+name: V004 reviewed Remotion preview
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lab-v004-preview.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v004-remotion-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: "true"
+      REMOTION_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check out reviewed main without stored credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up pinned Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+
+      - name: Provision distribution FFmpeg
+        timeout-minutes: 5
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update
+          version="$(apt-cache policy ffmpeg | awk '/Candidate:/ {print $2; exit}')"
+          test -n "$version" && test "$version" != '(none)'
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$version"
+          /usr/bin/ffmpeg -version
+          /usr/bin/ffprobe -version
+
+      - name: Install exact locked dependencies without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install Remotion's browser in the ephemeral runner
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: ./node_modules/.bin/remotion browser ensure
+
+      - name: Run pure tests and TypeScript typecheck
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: |
+          node --input-type=module -e "import { transformSync } from 'esbuild'; const r=transformSync('const answer: number = 42', {loader:'ts'}); if (!r.code.includes('42')) process.exit(1)"
+          npm test
+          python3 -m unittest scripts/test_validate_output.py -v
+          npm run typecheck
+
+      - name: Prepare isolated output directory and state hash
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: |
+          mkdir -p outputs/frames
+          node --experimental-strip-types scripts/state-hash.mjs > outputs/state-hash.json
+
+      - name: Render with one worker and a hard time limit
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: timeout --kill-after=30s 9m npm run render
+
+      - name: Create three keyframes and contact sheet
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: |
+          ffmpeg -y -v error -i outputs/v004-motion.mp4 \
+            -vf "select='eq(n,0)+eq(n,179)+eq(n,359)'" -fps_mode passthrough \
+            outputs/frames/frame-%03d.png
+          ffmpeg -y -v error -i outputs/v004-motion.mp4 \
+            -vf "select='eq(n,0)+eq(n,179)+eq(n,359)',scale=320:180,tile=3x1" \
+            -frames:v 1 outputs/contact-sheet.png
+
+      - name: Validate metadata, all decoded frames, hashes, and artifact budget
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V004
+        run: python3 scripts/validate_output_reviewed.py --out-dir outputs
+
+      - name: Upload only after every validation passed
+        if: ${{ success() && steps.validate.outputs.pass == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: v004-remotion-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            12-visual-lab/infrastructure/V004/outputs/v004-motion.mp4
+            12-visual-lab/infrastructure/V004/outputs/contact-sheet.png
+            12-visual-lab/infrastructure/V004/outputs/frames/frame-001.png
+            12-visual-lab/infrastructure/V004/outputs/frames/frame-002.png
+            12-visual-lab/infrastructure/V004/outputs/frames/frame-003.png
+            12-visual-lab/infrastructure/V004/outputs/state-hash.json
+            12-visual-lab/infrastructure/V004/outputs/manifest.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

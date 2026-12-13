@@ -1,17 +1,17 @@
 # Fila de missões — Visual Lab Agent
-Uma missão ativa por agente. Research Agent R006 segue independente. Não executar missões futuras sem liberação.
+Uma missão ativa por agente. Research Agent R007 segue independente. Não executar missões futuras sem liberação.
 
 | ID | Escopo | Dependência | Estado |
 |---|---|---|---|
 | V001 | [Preparação do laboratório](missions/V001-lab-setup/MISSION.md) | R001 aceita | accepted com ressalvas |
 | V002 | [PoCs mínimos B01: backend independente e Remotion condicional](missions/V002-rendering-poc/MISSION.md) | V001 aceita; gates por componente | accepted_partial |
 | V003 | [Render reproduzível B01 em ambiente efêmero](missions/V003-reproducible-render/MISSION.md) | V002 parcial | accepted_partial |
-| V004 | [Primitivas de movimento e PoC Remotion](missions/V004-motion-primitives/MISSION.md) | R002 + V003 parcial | ready |
-| V005 | Tipografia cinética | R005 + V004; LAB-001 | planned |
+| V004 | [Primitivas de movimento e PoC Remotion](missions/V004-motion-primitives/MISSION.md) | R002 + V003 parcial | accepted_partial |
+| V005 | [Tipografia cinética e correções V004](missions/V005-kinetic-typography/MISSION.md) | R005 + V004 parcial; LAB-001 | ready |
 | V006 | Animação 2D | R006 + V004; LAB-003 | planned |
 | V007 | Motion graphics | R007 + V004; LAB-004 | planned |
 | V008 | Primeiro Living Shot | R004/R008 + V004; LAB-002/006/007 | planned |
 | V009 | Montagem de ritmo variável | R003/R008 + V008; LAB-005/008 | planned |
 | V010 | Integração das três famílias | R005/R006/R007/R009/R010 + estudos anteriores; LAB-009/010 | planned |
 
-Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. V002 parcial; prova independente do orquestrador renderizada. V003 parcial; retry remoto sob responsabilidade do orquestrador; V004 liberada. Benchmark/áudio pendentes.
+Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. V002 parcial; prova independente do orquestrador renderizada. V003 parcial; retry remoto sob responsabilidade do orquestrador; V004 parcial; V005 liberada; render diagnóstico pelo orquestrador.

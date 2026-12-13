@@ -1,0 +1,11 @@
+{
+  "missionId": "V005",
+  "issue": 30,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V005-kinetic-typography",
+  "experimentalInstallAllowed": "official exact dependencies and fonts in disposable environment",
+  "activeWorkflowChangesAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "productionImplementationAllowed": false
+}

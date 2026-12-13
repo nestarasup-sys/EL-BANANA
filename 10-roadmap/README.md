@@ -19,3 +19,5 @@ V001 aceita com ressalvas. V002 aceita parcialmente; prova independente do orque
 Finalidade aprovada: uso pessoal (ADR-0007). Não planejar comercialização, SaaS ou análise jurídica extensa. Remotion elegível à licença individual; decisão da engine ainda técnica. Missões ativas preservadas.
 
 V003 aceita parcialmente; correção B01 remota em frente do orquestrador. V004 liberada para primitivas e primeiro PoC Remotion, sem fechar G2.
+
+V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-motion-primitives/REVIEW.md). [V005](../agents/visual-lab-agent/missions/V005-kinetic-typography/MISSION.md) liberada; B01 remoto run 49150815473 success, artifact 16692015191 existente, conteúdo não inspecionado. Render V004 diagnóstico pendente; G2 aberto.

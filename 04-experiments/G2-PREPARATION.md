@@ -22,3 +22,5 @@ Uso exclusivamente pessoal informado pelo proprietário. A pendência de elegibi
 
 ## V003/V004
 V003 parcial: run B01 falhou antes do render, upload bloqueado; orquestrador autorizou instalação oficial Ubuntu ffmpeg no runner efêmero e nova execução limitada. V004 desenvolve primitivas e PoC Remotion sem esperar benchmark. ADR-0007 resolve elegibilidade pessoal. G2 continua aberto.
+
+V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-motion-primitives/REVIEW.md). [V005](../agents/visual-lab-agent/missions/V005-kinetic-typography/MISSION.md) liberada; B01 remoto run 49150815473 success, artifact 16692015191 existente, conteúdo não inspecionado. Render V004 diagnóstico pendente; G2 aberto.

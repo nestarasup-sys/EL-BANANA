@@ -27,3 +27,5 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [V003 — Auditoria de determinismo e infraestrutura](../agents/visual-lab-agent/missions/V003-reproducible-render/REVIEW.md), aceite parcial; hash LF/CRLF resolvido, render remoto pendente.
 
 - [R006 — Animação 2D, rigging e 42 técnicas](animation-2d-R006.md), com ressalvas; contrato candidato e caso analítico, sem render.
+
+V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-motion-primitives/REVIEW.md). [V005](../agents/visual-lab-agent/missions/V005-kinetic-typography/MISSION.md) liberada; B01 remoto run 49150815473 success, artifact 16692015191 existente, conteúdo não inspecionado. Render V004 diagnóstico pendente; G2 aberto.

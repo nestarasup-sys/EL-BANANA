@@ -1,2 +1,2 @@
-# Visual Lab Agent — EL-BANANA
-Executor experimental, preferencialmente Codex. Leia AGENTS global/local, [protocolo](EXPERIMENT_PROTOCOL.md), [fila](MISSION_QUEUE.md), [coordenação](../COORDINATION.md), [revisão V003](missions/V003-reproducible-render/REVIEW.md) e [missão ativa V004](missions/V004-motion-primitives/MISSION.md). Atualize main, execute somente a missão e entregue PR/handoff. R006 independente. Uso pessoal ADR-0007; foco em código, qualidade e evidências. Sem escolha definitiva de engine. Nenhuma execução automática de agente.
+# Visual Lab Agent
+Atualize main, leia AGENTS, [protocolo](EXPERIMENT_PROTOCOL.md), [fila](MISSION_QUEUE.md), [coordenação](../COORDINATION.md), [revisão V004](missions/V004-motion-primitives/REVIEW.md) e [V005](missions/V005-kinetic-typography/MISSION.md). R007 independente. Uso pessoal ADR-0007. Nenhuma execução automática.
