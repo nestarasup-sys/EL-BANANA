@@ -1,5 +1,5 @@
 # Handoff R005
-Estado submitted | review pending | Issue #19 aberta | branch research/R005-kinetic-typography. Base 8e876d6791eea9902028a0c5bcd59cb30b16c8f0. PR a registrar após abertura. Não fechar issue nem merge.
+Estado submitted | review pending | Issue #19 aberta | branch research/R005-kinetic-typography. Base 8e876d6791eea9902028a0c5bcd59cb30b16c8f0. PR de revisão: https://github.com/nestarasup-sys/EL-BANANA/pull/22. Commit do dossiê: ccf41440ca38587987a8a1feed96bfdd829d9d2d; handoff registra a PR em commit posterior. Não fechar issue nem merge.
 ## Achados
 39 registros (34 documented, 3 inferred, 2 unknown), 38 técnicas. Texto semântico + shaping/layout antes de motion, glyph run íntegro, máscaras e safe groups, leitura conservadora distinta de atenção medida. R002/R003/R004 preservados.
 ## Fontes e gates
@@ -16,3 +16,6 @@ Lupton livro não integral, site inacessível; algumas fontes abstracts, normas 
 Nenhum renderer, benchmark, smoke, estudo humano, instalação, CI manual, artifact de vídeo ou alteração de Visual Lab. R006 não iniciada. Nenhum gate/ADR aprovado.
 ## Decisões solicitadas
 Auditar fontes e fórmulas, manifesto/variações/contrato, aceitar documentalmente ou pedir revisão. Propor Inter/Source Sans para aquisição e teste só por agente autorizado após gates; promover índice separado se aprovado. R008 atenção, R010 gosto; R006 aguarda autorização.
+
+## Concorrência
+Durante a pesquisa, main avançou quatro commits até a0eb712e33786fa9343f7b89e683a1c51c30af9d, incluindo aceite V002 e preparação V003. Comparação confirmou nenhum caminho da R005 alterado por esses commits. Branch nasceu da main atualizada no início; não rebasear/mesclar main ou acionar workflows nesta submissão, preservar frente do Lab. PR aberta; API mergeable=false, causa não determinada. Orquestrador pode integrar/reconciliar durante revisão.
