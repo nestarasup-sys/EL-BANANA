@@ -246,7 +246,7 @@
         "type": "rect",
         "bounds": [
           160,
-          285,
+          300,
           780,
           8
         ],
@@ -308,7 +308,12 @@
             174
           ],
           "progressProperty": "reveal"
-        }
+        },
+        "semanticRole": "informative",
+        "rawText": "OBSERVAÇÃO",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
       },
       "base": {
         "position": [
@@ -372,7 +377,12 @@
             190
           ],
           "progressProperty": "reveal"
-        }
+        },
+        "semanticRole": "informative",
+        "rawText": "A informação orienta a decisão.",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
       },
       "base": {
         "position": [
@@ -435,7 +445,12 @@
             174
           ],
           "progressProperty": "reveal"
-        }
+        },
+        "semanticRole": "informative",
+        "rawText": "AÇÃO COM DIREÇÃO.",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
       },
       "base": {
         "position": [
@@ -485,7 +500,8 @@
           "eventId": "e-open",
           "minOffsetFrames": 30
         }
-      ]
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
     },
     {
       "eventId": "e-travel",
@@ -527,7 +543,8 @@
           "eventId": "e-observed",
           "minOffsetFrames": 30
         }
-      ]
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
     },
     {
       "eventId": "e-decision",
@@ -569,7 +586,8 @@
           "eventId": "e-arrive",
           "minOffsetFrames": 30
         }
-      ]
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
     },
     {
       "eventId": "e-cue",
@@ -1052,7 +1070,11 @@
       449
     ],
     "fontGate": "blocked_pending_exact_asset",
-    "visibilityStatus": "planned_not_verified"
+    "visibilityStatus": "planned_not_verified",
+    "analyticalReview": {
+      "status": "checked_data_only",
+      "note": "No renderer/font; planned reveal/alpha, intervals and state checks, not actual legibility."
+    }
   },
   "evidenceIds": [
     "EVD-R005-004",
