@@ -4,7 +4,7 @@
   "agent": "research-agent",
   "gate": "G1",
   "issue": 19,
-  "status": "ready",
+  "status": "submitted",
   "reviewStatus": "pending",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,

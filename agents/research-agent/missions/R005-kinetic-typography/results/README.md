@@ -1,2 +1,2 @@
 # Resultados R005
-Aguardando execução. Nenhuma pesquisa, render ou benchmark desta missão realizado.
+Onze entregáveis submetidos, manifesto conceitual proposed/not_rendered. Nenhum render, benchmark, fonte distribuída ou LAB executado. Ver HANDOFF.md.

@@ -1,0 +1,1096 @@
+{
+  "specVersion": "R005-TypographicLayerSpec-v0.3-candidate",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "caseId": "KT-R005-01",
+  "title": "Da observação à ação",
+  "message": "A informação orienta a decisão e a ação ganha direção.",
+  "fps": 30,
+  "durationInFrames": 450,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "pixelAspect": 1,
+    "colorSpace": "sRGB",
+    "graphicsSafeMarginFraction": 0.05
+  },
+  "seed": 709,
+  "audio": {
+    "status": "absent"
+  },
+  "sequenceId": "seq-observe",
+  "sceneId": "scene-observe",
+  "shot": {
+    "shotId": "shot-observe",
+    "startFrame": 0,
+    "durationInFrames": 450,
+    "type": "living",
+    "shotCountPolicy": "auto",
+    "familyDominant": "kinetic-typography",
+    "familiesSecondary": [
+      "animation-2d",
+      "motion-graphics"
+    ],
+    "visualDNA": {
+      "style": "editorial assimétrico em duas zonas; fonte candidata sem serifa",
+      "composition": "textos à esquerda e trajetória à direita",
+      "palette": [
+        "#14212b",
+        "#f7f4e9",
+        "#f4d35e",
+        "#7898a4"
+      ],
+      "camera": "fixed",
+      "narrativeFunction": "informação→decisão→ação"
+    }
+  },
+  "fontAssets": [
+    {
+      "fontId": "font-inter-candidate",
+      "family": "Inter",
+      "candidateVersion": "4.1",
+      "source": "https://github.com/rsms/inter/releases/tag/v4.1",
+      "license": "OFL-1.1",
+      "licenseSource": "https://github.com/rsms/inter/blob/v4.1/LICENSE.txt",
+      "status": "candidate_not_acquired",
+      "fileSha256": null,
+      "assetPath": null,
+      "cmapStatus": "unverified",
+      "shapingStatus": "unverified",
+      "fallbackPolicy": "reject_unapproved"
+    }
+  ],
+  "objects": [
+    {
+      "objectId": "o-route",
+      "meaning": "route"
+    },
+    {
+      "objectId": "o-nodes",
+      "meaning": "nodes"
+    },
+    {
+      "objectId": "o-token",
+      "meaning": "mesmo sinal abstrato percorrendo três nós"
+    },
+    {
+      "objectId": "o-title",
+      "meaning": "title"
+    },
+    {
+      "objectId": "o-explanation",
+      "meaning": "explanation"
+    },
+    {
+      "objectId": "o-summary",
+      "meaning": "summary"
+    }
+  ],
+  "beats": [
+    {
+      "beatId": "b01",
+      "startFrame": 0,
+      "endFrame": 90,
+      "intent": "Observação como ponto de partida",
+      "focusLayerId": "title",
+      "handoff": "reveal e leitura; token ainda imóvel"
+    },
+    {
+      "beatId": "b02",
+      "startFrame": 90,
+      "endFrame": 180,
+      "intent": "A observação percorre uma relação",
+      "focusLayerId": "token",
+      "handoff": "linha guia o olhar; título permanece"
+    },
+    {
+      "beatId": "b03",
+      "startFrame": 180,
+      "endFrame": 270,
+      "intent": "Explicitar a relação informação→decisão",
+      "focusLayerId": "explanation",
+      "handoff": "token parado no nó; texto toma foco"
+    },
+    {
+      "beatId": "b04",
+      "startFrame": 270,
+      "endFrame": 330,
+      "intent": "Decisão se converte em direção",
+      "focusLayerId": "token",
+      "handoff": "trajetória rumo ao destino"
+    },
+    {
+      "beatId": "b05",
+      "startFrame": 330,
+      "endFrame": 450,
+      "intent": "Concluir com ação orientada",
+      "focusLayerId": "summary",
+      "handoff": "texto integral após reveal; repouso final"
+    }
+  ],
+  "layers": [
+    {
+      "layerId": "bg",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "screen",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 0,
+      "geometry": {
+        "type": "rect",
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "fill": "#14212b"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "route",
+      "objectId": "o-route",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 10,
+      "geometry": {
+        "type": "polyline",
+        "points": [
+          [
+            1260,
+            540
+          ],
+          [
+            1460,
+            540
+          ],
+          [
+            1660,
+            540
+          ]
+        ],
+        "stroke": 8,
+        "color": "#7898a4"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "nodes",
+      "objectId": "o-nodes",
+      "family": "animation-2d",
+      "role": "secondary",
+      "space": "world",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 11,
+      "geometry": {
+        "type": "rings",
+        "centers": [
+          [
+            1260,
+            540
+          ],
+          [
+            1460,
+            540
+          ],
+          [
+            1660,
+            540
+          ]
+        ],
+        "radius": 48,
+        "stroke": 6,
+        "color": "#7898a4"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "token",
+      "objectId": "o-token",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 12,
+      "geometry": {
+        "type": "circle",
+        "radius": 25,
+        "fill": "#f4d35e"
+      },
+      "base": {
+        "position": [
+          1260,
+          540
+        ]
+      }
+    },
+    {
+      "layerId": "underline",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "screen",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 20,
+      "geometry": {
+        "type": "rect",
+        "bounds": [
+          160,
+          300,
+          780,
+          8
+        ],
+        "fill": "#f4d35e"
+      },
+      "base": {
+        "progress": 0
+      }
+    },
+    {
+      "layerId": "title",
+      "objectId": "o-title",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": 30,
+      "geometry": {
+        "type": "typographic-layer",
+        "text": "OBSERVAÇÃO",
+        "lines": [
+          "OBSERVAÇÃO"
+        ],
+        "language": "pt-BR",
+        "normalization": "NFC",
+        "direction": "ltr",
+        "script": "Latn",
+        "fontRef": "font-inter-candidate",
+        "fontSizePx": 104,
+        "weight": 700,
+        "baseline": [
+          160,
+          260
+        ],
+        "lineHeightPx": 130,
+        "alignment": "left",
+        "plannedInkEnvelope": [
+          128,
+          112,
+          1010,
+          174
+        ],
+        "inkBoundsStatus": "unknown_until_shaping",
+        "glyphRunStatus": "pending",
+        "layoutPolicy": "fixed_lines",
+        "features": {
+          "kern": 1,
+          "liga": 1
+        },
+        "fill": "#f7f4e9",
+        "mask": {
+          "type": "left-to-right-clip",
+          "space": "screen",
+          "bounds": [
+            128,
+            112,
+            1010,
+            174
+          ],
+          "progressProperty": "reveal"
+        },
+        "semanticRole": "informative",
+        "rawText": "OBSERVAÇÃO",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "reveal": 0,
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "explanation",
+      "objectId": "o-explanation",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "startFrame": 180,
+      "endFrame": 450,
+      "zIndex": 31,
+      "geometry": {
+        "type": "typographic-layer",
+        "text": "A informação orienta a decisão.",
+        "lines": [
+          "A informação orienta",
+          "a decisão."
+        ],
+        "language": "pt-BR",
+        "normalization": "NFC",
+        "direction": "ltr",
+        "script": "Latn",
+        "fontRef": "font-inter-candidate",
+        "fontSizePx": 60,
+        "weight": 500,
+        "baseline": [
+          160,
+          440
+        ],
+        "lineHeightPx": 75,
+        "alignment": "left",
+        "plannedInkEnvelope": [
+          128,
+          348,
+          1010,
+          190
+        ],
+        "inkBoundsStatus": "unknown_until_shaping",
+        "glyphRunStatus": "pending",
+        "layoutPolicy": "fixed_lines",
+        "features": {
+          "kern": 1,
+          "liga": 1
+        },
+        "fill": "#f7f4e9",
+        "mask": {
+          "type": "left-to-right-clip",
+          "space": "screen",
+          "bounds": [
+            128,
+            348,
+            1010,
+            190
+          ],
+          "progressProperty": "reveal"
+        },
+        "semanticRole": "informative",
+        "rawText": "A informação orienta a decisão.",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "reveal": 0,
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "summary",
+      "objectId": "o-summary",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "startFrame": 330,
+      "endFrame": 450,
+      "zIndex": 32,
+      "geometry": {
+        "type": "typographic-layer",
+        "text": "AÇÃO COM DIREÇÃO.",
+        "lines": [
+          "AÇÃO COM DIREÇÃO."
+        ],
+        "language": "pt-BR",
+        "normalization": "NFC",
+        "direction": "ltr",
+        "script": "Latn",
+        "fontRef": "font-inter-candidate",
+        "fontSizePx": 76,
+        "weight": 700,
+        "baseline": [
+          160,
+          850
+        ],
+        "lineHeightPx": 95,
+        "alignment": "left",
+        "plannedInkEnvelope": [
+          128,
+          710,
+          1050,
+          174
+        ],
+        "inkBoundsStatus": "unknown_until_shaping",
+        "glyphRunStatus": "pending",
+        "layoutPolicy": "fixed_lines",
+        "features": {
+          "kern": 1,
+          "liga": 1
+        },
+        "fill": "#f4d35e",
+        "mask": {
+          "type": "left-to-right-clip",
+          "space": "screen",
+          "bounds": [
+            128,
+            710,
+            1050,
+            174
+          ],
+          "progressProperty": "reveal"
+        },
+        "semanticRole": "informative",
+        "rawText": "AÇÃO COM DIREÇÃO.",
+        "offsetUnit": "unicode_code_point",
+        "layoutStatus": "planned",
+        "axisPolicy": "fixed instance; optical size pending confirmation"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "reveal": 0,
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "cam",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "camera",
+      "space": "logical",
+      "startFrame": 0,
+      "endFrame": 450,
+      "zIndex": -1,
+      "geometry": null,
+      "base": {
+        "center": [
+          960,
+          540
+        ],
+        "zoom": 1,
+        "thetaDeg": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "eventId": "e-open",
+      "frame": 0,
+      "anchorFrame": 0,
+      "after": []
+    },
+    {
+      "eventId": "e-title-complete",
+      "frame": 30,
+      "derive": {
+        "eventId": "e-open",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-open",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
+    },
+    {
+      "eventId": "e-travel",
+      "frame": 90,
+      "derive": {
+        "eventId": "e-title-complete",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-title-complete",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-observed",
+      "frame": 180,
+      "derive": {
+        "eventId": "e-travel",
+        "offsetFrames": 90
+      },
+      "after": [
+        {
+          "eventId": "e-travel",
+          "minOffsetFrames": 90
+        }
+      ]
+    },
+    {
+      "eventId": "e-explanation-complete",
+      "frame": 210,
+      "derive": {
+        "eventId": "e-observed",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-observed",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
+    },
+    {
+      "eventId": "e-decision",
+      "frame": 270,
+      "derive": {
+        "eventId": "e-explanation-complete",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-explanation-complete",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-arrive",
+      "frame": 330,
+      "derive": {
+        "eventId": "e-decision",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-decision",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-summary-complete",
+      "frame": 360,
+      "derive": {
+        "eventId": "e-arrive",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-arrive",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "Fronteira nominal de conclusão do reveal V0/V2; V1 texto completo desde cue, evento narrativo mantido."
+    },
+    {
+      "eventId": "e-cue",
+      "frame": 15,
+      "derive": {
+        "eventId": "e-open",
+        "offsetFrames": 15
+      },
+      "after": [
+        {
+          "eventId": "e-open",
+          "minOffsetFrames": 15
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "a-title",
+      "layerId": "title",
+      "property": "reveal",
+      "startFrame": 0,
+      "endFrame": 30,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-open",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-line",
+      "layerId": "underline",
+      "property": "progress",
+      "startFrame": 15,
+      "endFrame": 60,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-cue",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-token-in",
+      "layerId": "token",
+      "property": "position",
+      "startFrame": 90,
+      "endFrame": 180,
+      "from": [
+        1260,
+        540
+      ],
+      "to": [
+        1460,
+        540
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-travel",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-explain",
+      "layerId": "explanation",
+      "property": "reveal",
+      "startFrame": 180,
+      "endFrame": 210,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-observed",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-token-out",
+      "layerId": "token",
+      "property": "position",
+      "startFrame": 270,
+      "endFrame": 330,
+      "from": [
+        1460,
+        540
+      ],
+      "to": [
+        1660,
+        540
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-decision",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-summary",
+      "layerId": "summary",
+      "property": "reveal",
+      "startFrame": 330,
+      "endFrame": 360,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-arrive",
+        "offsetFrames": 0
+      }
+    }
+  ],
+  "readingWindows": [
+    {
+      "layerId": "title",
+      "startFrame": 30,
+      "endFrame": 90,
+      "status": "planned_not_verified",
+      "requires": {
+        "reveal": 1,
+        "alpha": 1,
+        "stableLayout": true,
+        "focus": true,
+        "unoccluded": true,
+        "adequateContrast": true
+      }
+    },
+    {
+      "layerId": "explanation",
+      "startFrame": 210,
+      "endFrame": 270,
+      "status": "planned_not_verified",
+      "requires": {
+        "reveal": 1,
+        "alpha": 1,
+        "stableLayout": true,
+        "focus": true,
+        "unoccluded": true,
+        "adequateContrast": true
+      }
+    },
+    {
+      "layerId": "summary",
+      "startFrame": 360,
+      "endFrame": 450,
+      "status": "planned_not_verified",
+      "requires": {
+        "reveal": 1,
+        "alpha": 1,
+        "stableLayout": true,
+        "focus": true,
+        "unoccluded": true,
+        "adequateContrast": true
+      }
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "V0",
+      "description": "reveal por clip de run inteiro",
+      "removeActionIds": [],
+      "baseOverrides": [],
+      "geometryOverrides": [],
+      "readingWindows": [
+        {
+          "layerId": "title",
+          "startFrame": 30,
+          "endFrame": 90,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "explanation",
+          "startFrame": 210,
+          "endFrame": 270,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "summary",
+          "startFrame": 360,
+          "endFrame": 450,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        }
+      ]
+    },
+    {
+      "variantId": "V1",
+      "description": "controle tipográfico estático: texto integral desde cue; mundo igual",
+      "removeActionIds": [
+        "a-title",
+        "a-explain",
+        "a-summary"
+      ],
+      "baseOverrides": [
+        {
+          "layerId": "title",
+          "property": "reveal",
+          "value": 1
+        },
+        {
+          "layerId": "explanation",
+          "property": "reveal",
+          "value": 1
+        },
+        {
+          "layerId": "summary",
+          "property": "reveal",
+          "value": 1
+        }
+      ],
+      "geometryOverrides": [],
+      "readingWindows": [
+        {
+          "layerId": "title",
+          "startFrame": 0,
+          "endFrame": 90,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "explanation",
+          "startFrame": 180,
+          "endFrame": 270,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "summary",
+          "startFrame": 330,
+          "endFrame": 450,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        }
+      ]
+    },
+    {
+      "variantId": "V2",
+      "description": "reveal por fade de run inteiro, clip sempre aberto; mundo igual",
+      "removeActionIds": [
+        "a-title",
+        "a-explain",
+        "a-summary"
+      ],
+      "baseOverrides": [
+        {
+          "layerId": "title",
+          "property": "reveal",
+          "value": 1
+        },
+        {
+          "layerId": "title",
+          "property": "alpha",
+          "value": 0
+        },
+        {
+          "layerId": "explanation",
+          "property": "reveal",
+          "value": 1
+        },
+        {
+          "layerId": "explanation",
+          "property": "alpha",
+          "value": 0
+        },
+        {
+          "layerId": "summary",
+          "property": "reveal",
+          "value": 1
+        },
+        {
+          "layerId": "summary",
+          "property": "alpha",
+          "value": 0
+        }
+      ],
+      "geometryOverrides": [],
+      "additionalActions": [
+        {
+          "actionId": "a-title-fade",
+          "layerId": "title",
+          "property": "alpha",
+          "startFrame": 0,
+          "endFrame": 30,
+          "from": 0,
+          "to": 1,
+          "curve": "smoothstep",
+          "blend": "replace",
+          "post": "hold",
+          "trigger": {
+            "eventId": "e-open",
+            "offsetFrames": 0
+          }
+        },
+        {
+          "actionId": "a-explain-fade",
+          "layerId": "explanation",
+          "property": "alpha",
+          "startFrame": 180,
+          "endFrame": 210,
+          "from": 0,
+          "to": 1,
+          "curve": "smoothstep",
+          "blend": "replace",
+          "post": "hold",
+          "trigger": {
+            "eventId": "e-observed",
+            "offsetFrames": 0
+          }
+        },
+        {
+          "actionId": "a-summary-fade",
+          "layerId": "summary",
+          "property": "alpha",
+          "startFrame": 330,
+          "endFrame": 360,
+          "from": 0,
+          "to": 1,
+          "curve": "smoothstep",
+          "blend": "replace",
+          "post": "hold",
+          "trigger": {
+            "eventId": "e-arrive",
+            "offsetFrames": 0
+          }
+        }
+      ],
+      "readingWindows": [
+        {
+          "layerId": "title",
+          "startFrame": 30,
+          "endFrame": 90,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "explanation",
+          "startFrame": 210,
+          "endFrame": 270,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        },
+        {
+          "layerId": "summary",
+          "startFrame": 360,
+          "endFrame": 450,
+          "status": "planned_not_verified",
+          "requires": {
+            "reveal": 1,
+            "alpha": 1,
+            "stableLayout": true,
+            "focus": true,
+            "unoccluded": true,
+            "adequateContrast": true
+          }
+        }
+      ]
+    }
+  ],
+  "semanticConstraints": [
+    {
+      "eventId": "e-observed",
+      "layerId": "token",
+      "property": "position",
+      "equals": [
+        1460,
+        540
+      ]
+    },
+    {
+      "eventId": "e-arrive",
+      "layerId": "token",
+      "property": "position",
+      "equals": [
+        1660,
+        540
+      ]
+    }
+  ],
+  "plannedChecks": {
+    "pauseInterval": [
+      360,
+      450
+    ],
+    "expectedShotCount": 1,
+    "expectedCutCount": 0,
+    "criticalFrames": [
+      0,
+      14,
+      15,
+      29,
+      30,
+      59,
+      60,
+      89,
+      90,
+      134,
+      179,
+      180,
+      209,
+      210,
+      269,
+      270,
+      299,
+      329,
+      330,
+      359,
+      360,
+      449
+    ],
+    "fontGate": "blocked_pending_exact_asset",
+    "visibilityStatus": "planned_not_verified",
+    "analyticalReview": {
+      "status": "checked_data_only",
+      "note": "No renderer/font; planned reveal/alpha, intervals and state checks, not actual legibility."
+    }
+  },
+  "evidenceIds": [
+    "EVD-R005-004",
+    "EVD-R005-005",
+    "EVD-R005-009",
+    "EVD-R005-010",
+    "EVD-R005-011",
+    "EVD-R005-014",
+    "EVD-R005-020",
+    "EVD-R005-023",
+    "EVD-R005-024",
+    "EVD-R005-029",
+    "EVD-R005-030",
+    "EVD-R005-033",
+    "EVD-R005-035",
+    "EVD-R005-036",
+    "EVD-R005-037"
+  ]
+}
