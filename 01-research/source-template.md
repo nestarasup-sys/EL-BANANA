@@ -1,0 +1,12 @@
+# Ficha de evidência
+- ID / frente de pesquisa:
+- Pergunta:
+- Fonte / URL / autor:
+- Data de publicação / acesso:
+- Versão / commit / licença:
+- Afirmação verificável e trecho curto:
+- Evidência ou experimento reproduzível:
+- Limitações e vieses:
+- Impacto para EL-BANANA:
+- Status: hipótese | verificado | refutado | inconclusivo
+- ADR associado:

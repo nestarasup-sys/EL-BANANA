@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1",
+  "theme": "Evolução da inteligência artificial",
+  "durationSeconds": 60,
+  "fps": 30,
+  "shotCount": 25,
+  "width": 1920,
+  "height": 1080,
+  "visualMode": "code-only",
+  "audio": "optional",
+  "creativeControls": {
+    "diversity": 90,
+    "continuity": 75,
+    "complexity": 80,
+    "energy": 65,
+    "distribution": "auto"
+  }
+}

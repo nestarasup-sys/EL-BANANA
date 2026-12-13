@@ -1,0 +1,759 @@
+{
+  "schemaVersion": "0.1",
+  "title": "Evolução da inteligência artificial (exemplo conceitual)",
+  "fps": 30,
+  "durationInFrames": 1800,
+  "shotCount": 25,
+  "shots": [
+    {
+      "id": "shot-01",
+      "startFrame": 0,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "texto-monumental",
+      "narrativeRole": "hook",
+      "visualDNA": {
+        "aesthetic": "editorial",
+        "composition": "centered",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "texto-monumental",
+        "density": "minimal",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 701
+    },
+    {
+      "id": "shot-02",
+      "startFrame": 60,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "fragmentacao-de-letras",
+      "narrativeRole": "question",
+      "visualDNA": {
+        "aesthetic": "constructivist",
+        "composition": "diagonal",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "fragmentacao-de-letras",
+        "density": "medium",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 702
+    },
+    {
+      "id": "shot-03",
+      "startFrame": 120,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "ilustracao-de-cerebro",
+      "narrativeRole": "metaphor",
+      "visualDNA": {
+        "aesthetic": "flat-vector",
+        "composition": "asymmetric",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "ilustracao-de-cerebro",
+        "density": "dense",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 703
+    },
+    {
+      "id": "shot-04",
+      "startFrame": 210,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "rede-neural-procedural",
+      "narrativeRole": "explain",
+      "visualDNA": {
+        "aesthetic": "technical",
+        "composition": "radial",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "rede-neural-procedural",
+        "density": "minimal",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 704
+    },
+    {
+      "id": "shot-05",
+      "startFrame": 270,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "personagem-minimalista",
+      "narrativeRole": "humanize",
+      "visualDNA": {
+        "aesthetic": "minimalist",
+        "composition": "rule-of-thirds",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "personagem-minimalista",
+        "density": "medium",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 705
+    },
+    {
+      "id": "shot-06",
+      "startFrame": 360,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "sistema-de-particulas",
+      "narrativeRole": "concept",
+      "visualDNA": {
+        "aesthetic": "abstract",
+        "composition": "field",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "sistema-de-particulas",
+        "density": "dense",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 706
+    },
+    {
+      "id": "shot-07",
+      "startFrame": 420,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "deformacao-elastica",
+      "narrativeRole": "emphasis",
+      "visualDNA": {
+        "aesthetic": "neo-brutalism",
+        "composition": "asymmetric",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "deformacao-elastica",
+        "density": "minimal",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 707
+    },
+    {
+      "id": "shot-08",
+      "startFrame": 480,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "cenario-isometrico",
+      "narrativeRole": "context",
+      "visualDNA": {
+        "aesthetic": "isometric",
+        "composition": "isometric-grid",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "cenario-isometrico",
+        "density": "medium",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 708
+    },
+    {
+      "id": "shot-09",
+      "startFrame": 570,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "parallax-ilustrado",
+      "narrativeRole": "development",
+      "visualDNA": {
+        "aesthetic": "illustrative",
+        "composition": "layered",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "parallax-ilustrado",
+        "density": "dense",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 709
+    },
+    {
+      "id": "shot-10",
+      "startFrame": 660,
+      "durationInFrames": 30,
+      "family": "motion-graphics",
+      "technique": "coreografia-geometrica",
+      "narrativeRole": "beat",
+      "visualDNA": {
+        "aesthetic": "geometric",
+        "composition": "centered",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "coreografia-geometrica",
+        "density": "minimal",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 710
+    },
+    {
+      "id": "shot-11",
+      "startFrame": 690,
+      "durationInFrames": 90,
+      "family": "motion-graphics",
+      "technique": "grafico-de-crescimento",
+      "narrativeRole": "illustrative-trend",
+      "visualDNA": {
+        "aesthetic": "data-editorial",
+        "composition": "split",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "grafico-de-crescimento",
+        "density": "medium",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 711
+    },
+    {
+      "id": "shot-12",
+      "startFrame": 780,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "estetica-brutalista",
+      "narrativeRole": "contrast",
+      "visualDNA": {
+        "aesthetic": "brutalist",
+        "composition": "oversized",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "estetica-brutalista",
+        "density": "dense",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 712
+    },
+    {
+      "id": "shot-13",
+      "startFrame": 840,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "line-art-animado",
+      "narrativeRole": "explain",
+      "visualDNA": {
+        "aesthetic": "line-art",
+        "composition": "diagonal",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "line-art-animado",
+        "density": "minimal",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 713
+    },
+    {
+      "id": "shot-14",
+      "startFrame": 930,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "interface-futurista",
+      "narrativeRole": "concept",
+      "visualDNA": {
+        "aesthetic": "interface",
+        "composition": "modular",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "interface-futurista",
+        "density": "medium",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 714
+    },
+    {
+      "id": "shot-15",
+      "startFrame": 990,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "texto-em-trajetoria",
+      "narrativeRole": "emphasis",
+      "visualDNA": {
+        "aesthetic": "expressive",
+        "composition": "path",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "texto-em-trajetoria",
+        "density": "dense",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 715
+    },
+    {
+      "id": "shot-16",
+      "startFrame": 1050,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "ondas-procedurais",
+      "narrativeRole": "flow",
+      "visualDNA": {
+        "aesthetic": "organic",
+        "composition": "horizontal",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "ondas-procedurais",
+        "density": "minimal",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 716
+    },
+    {
+      "id": "shot-17",
+      "startFrame": 1110,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "morphing-de-objetos",
+      "narrativeRole": "transformation",
+      "visualDNA": {
+        "aesthetic": "surreal",
+        "composition": "centered",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "morphing-de-objetos",
+        "density": "medium",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 717
+    },
+    {
+      "id": "shot-18",
+      "startFrame": 1200,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "revelacao-por-mascara",
+      "narrativeRole": "reveal",
+      "visualDNA": {
+        "aesthetic": "swiss",
+        "composition": "masked",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "revelacao-por-mascara",
+        "density": "dense",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 718
+    },
+    {
+      "id": "shot-19",
+      "startFrame": 1260,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "silhuetas-animadas",
+      "narrativeRole": "humanize",
+      "visualDNA": {
+        "aesthetic": "silhouette",
+        "composition": "silhouette",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "silhuetas-animadas",
+        "density": "minimal",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 719
+    },
+    {
+      "id": "shot-20",
+      "startFrame": 1350,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "padroes-generativos",
+      "narrativeRole": "complexity",
+      "visualDNA": {
+        "aesthetic": "generative",
+        "composition": "tiled",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "padroes-generativos",
+        "density": "medium",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 720
+    },
+    {
+      "id": "shot-21",
+      "startFrame": 1410,
+      "durationInFrames": 60,
+      "family": "motion-graphics",
+      "technique": "diagrama-radial",
+      "narrativeRole": "synthesis",
+      "visualDNA": {
+        "aesthetic": "diagrammatic",
+        "composition": "radial",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "diagrama-radial",
+        "density": "dense",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 721
+    },
+    {
+      "id": "shot-22",
+      "startFrame": 1470,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "colagem-vetorial",
+      "narrativeRole": "context",
+      "visualDNA": {
+        "aesthetic": "cutout",
+        "composition": "collage",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "colagem-vetorial",
+        "density": "minimal",
+        "energy": 0.8
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 722
+    },
+    {
+      "id": "shot-23",
+      "startFrame": 1560,
+      "durationInFrames": 60,
+      "family": "kinetic-typography",
+      "technique": "composicao-editorial",
+      "narrativeRole": "reflection",
+      "visualDNA": {
+        "aesthetic": "editorial-grid",
+        "composition": "grid",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "clean",
+        "camera": "pan",
+        "motion": "composicao-editorial",
+        "density": "medium",
+        "energy": 0.65
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "circular-shape"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 723
+    },
+    {
+      "id": "shot-24",
+      "startFrame": 1620,
+      "durationInFrames": 90,
+      "family": "animation-2d",
+      "technique": "metafora-visual",
+      "narrativeRole": "future",
+      "visualDNA": {
+        "aesthetic": "metaphorical",
+        "composition": "negative-space",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "sans-serif",
+        "texture": "clean",
+        "camera": "zoom",
+        "motion": "metafora-visual",
+        "density": "dense",
+        "energy": 0.9
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "accent-color"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 724
+    },
+    {
+      "id": "shot-25",
+      "startFrame": 1710,
+      "durationInFrames": 90,
+      "family": "kinetic-typography",
+      "technique": "manifesto-de-encerramento",
+      "narrativeRole": "close",
+      "visualDNA": {
+        "aesthetic": "monumental",
+        "composition": "centered",
+        "palette": [
+          "#F4F1E8",
+          "#111111",
+          "#FF4500"
+        ],
+        "typography": "condensed-bold",
+        "texture": "procedural-grain",
+        "camera": "static",
+        "motion": "manifesto-de-encerramento",
+        "density": "minimal",
+        "energy": 0.55
+      },
+      "continuity": {
+        "inherit": "accent-color",
+        "handoff": "none"
+      },
+      "transitionIn": "hard-cut",
+      "transitionOut": "hard-cut",
+      "seed": 725
+    }
+  ]
+}

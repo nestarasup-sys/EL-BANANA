@@ -1,0 +1,12 @@
+# Knowledge Base
+
+Base de conhecimento curada para agentes. Só promover notas de 01-research depois de conferir origem e versão. Usar verbetes com definição, quando aplicar, implementação, anti-padrões, exemplo autoral, evidência e limitações.
+
+## Conhecimento inicial (diretrizes de projeto, a validar)
+- Animação: frame determinístico, easing, spring, stagger, antecipação, settle, camadas, morph, câmera virtual.
+- Tipografia: hierarquia, escala, contraste, espaçamento, tempo de leitura, máscaras, texto em trajetória.
+- Motion: geometria, gráficos, partículas, redes, ondas, padrões, ruído com seed.
+- Cinema: propósito por plano, ritmo, contraste, staging, match cuts e continuidade.
+- Engenharia: contratos, componentes, schemas, QA, isolamento, reprodução.
+
+Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-research/README.md). Não copiar material de terceiros sem licença.

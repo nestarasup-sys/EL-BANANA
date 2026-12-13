@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+artifacts/
+output/
+out/
+dist/
+*.mp4
+*.mov
+*.webm
+*.wav
+.DS_Store

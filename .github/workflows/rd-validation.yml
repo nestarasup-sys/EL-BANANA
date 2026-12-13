@@ -1,0 +1,29 @@
+name: R&D validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate R&D structure
+        if: always()
+        run: python3 scripts/validate_rd.py
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rd-validation
+          path: artifacts/rd-validation.json
+          retention-days: 14
+          if-no-files-found: error
