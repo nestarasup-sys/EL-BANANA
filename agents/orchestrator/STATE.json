@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.0",
+  "observedDate": "2026-12-13",
+  "repository": "nestarasup-sys/EL-BANANA",
+  "observedMainSha": "3ac4ca8090b37e90fefc144d09be4a6d8d3d47a6",
+  "sourceOfTruth": "main + accepted ADR/REVIEW + live GitHub metadata + owner orders; snapshot non-authoritative",
+  "purpose": "personal",
+  "directionVersion": "0.2",
+  "engineDecision": "pending",
+  "engineCandidate": "Remotion 4.0.549",
+  "gates": {
+    "G1": "open",
+    "G2": "open",
+    "G3": "future",
+    "G4": "future",
+    "G5": "future"
+  },
+  "research": {
+    "accepted": [
+      "R001",
+      "R002",
+      "R003",
+      "R004",
+      "R005"
+    ],
+    "active": {
+      "id": "R006",
+      "mainStatus": "ready",
+      "branchStatus": "submitted",
+      "reviewStatus": "pending",
+      "branch": "research/R006-animation-2d",
+      "issue": 24,
+      "pr": 26,
+      "head": "e7eb51848e2aefffe586f962213205747b37f0c8",
+      "merged": false,
+      "mergeable": false,
+      "mergeabilityCause": "unknown"
+    },
+    "future": [
+      "R007",
+      "R008",
+      "R009",
+      "R010",
+      "R011",
+      "R012"
+    ]
+  },
+  "visualLab": {
+    "acceptedWithReservations": [
+      "V001"
+    ],
+    "acceptedPartial": [
+      "V002",
+      "V003"
+    ],
+    "active": {
+      "id": "V004",
+      "mainStatus": "ready",
+      "issue": 25,
+      "expectedBranch": "lab/V004-motion-primitives",
+      "openPrObserved": null,
+      "executionStatus": "unknown",
+      "experimentalInstallAllowed": true,
+      "activeWorkflowChangesAllowed": false
+    },
+    "future": [
+      "V005",
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010"
+    ]
+  },
+  "orchestratorTasks": [
+    {
+      "id": "AUDIT-R006",
+      "state": "pending_independent_review",
+      "pr": 26
+    },
+    {
+      "id": "B01-REMOTE-RETRY",
+      "state": "verify_latest_before_action",
+      "historicalRun": 49148959272,
+      "reviewPath": "agents/visual-lab-agent/missions/V003-reproducible-render/REVIEW.md"
+    }
+  ],
+  "constraints": {
+    "productionEngineImplementationAllowed": false,
+    "fullBenchmarkAllowed": false,
+    "paidServicesAllowedWithoutOwner": false,
+    "autoAgentsConfigured": false
+  },
+  "next": "reconcile live state, audit R006 and check V004/B01; no automatic release"
+}
