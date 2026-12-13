@@ -1,5 +1,5 @@
 # Handoff R003
-Estado: submitted | review pending | Issue #13 aberta | branch research/R003-cinematography-pacing. Base d5a837278c8c0503ef5c1a1750c2e2bc9ff5ccde. PR a registrar após abertura; sem merge, closing keyword ou decisão unilateral.
+Estado: submitted | review pending | Issue #13 aberta | branch research/R003-cinematography-pacing. Base d5a837278c8c0503ef5c1a1750c2e2bc9ff5ccde. PR de revisão: https://github.com/nestarasup-sys/EL-BANANA/pull/14. Commit do dossiê: 799de382667241eb8755079eb717eb378f763d53; handoff registra a PR em commit posterior. Sem merge, closing keyword ou decisão unilateral.
 ## Achados e evidências
 32 registros (27 documented, 3 inferred, 2 unknown). Continuidade de ação/expectativa distinta de continuidade de pixels (012–014); ritmo multidimensional (007,009–011,015–016); som e leitura (018–023); proposta de decisões auditáveis (028–030). Não confundir prática profissional ou corpus com causalidade e não transformar a Regra de Seis em pesos.
 ## Arquivos e caso temporal
