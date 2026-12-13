@@ -12,3 +12,5 @@ PoC descartável não é produto. Cada experimento: hipótese, controles, datase
 | E07 | 60s/25 planos, regressão explícita da R001 | Planejado |
 | E08 | 60s direção dinâmica e planos vivos | Planejado |
 E07 preserva benchmark original R001; E08 complementa a visão. Ver [artifacts](artifacts.md), [template](experiment-template.md), [Visual Lab](../12-visual-lab/README.md). E00 não renderiza vídeo.
+
+Preparação após R001: [G2-PREPARATION.md](G2-PREPARATION.md). Execução completa pendente de autorização.

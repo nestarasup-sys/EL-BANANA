@@ -2,9 +2,9 @@
 ## G0 — Fundação
 Estrutura, backlog, contratos iniciais, CI; expansão aprovada para direção dinâmica.
 ## G1 — Pesquisa
-R001 permanece ativa conforme proprietário; escopo original preservado. R002–R012 em fila, só liberadas pelo orquestrador após revisão. Evidências e recomendações, sem presumir resultados.
+R001 aceita como pesquisa documental com ressalvas; R002 liberada; R003–R012 em fila. Gate G1 permanece aberto. Evidências e recomendações, sem presumir resultados.
 ## G2 — Viabilidade
-PoCs E01–E04 e E06, licença, determinismo, desempenho, fontes, áudio. ADR de engine aceito após evidência. Visual Lab inicia estudos técnicos autorizados.
+Preparação em 04-experiments/G2-PREPARATION.md; execução depende de revisão de licença e ambiente. PoCs E01–E04 e E06, licença, determinismo, desempenho, fontes, áudio. ADR de engine aceito após evidência. Visual Lab inicia estudos técnicos autorizados.
 ## G3 — Direção e arquitetura
 Contratos completos, skills experimentadas, design system curado, estudos LAB-001–010 conforme dependências. PoC de 30s com contagem automática, rajada de cortes e plano vivo multicamadas; QA.
 ## G4 — MVP

@@ -17,6 +17,6 @@ A partir de “Crie um vídeo de 1 minuto sobre [tema]”, criar roteiro, direç
 - [Decisões](09-decisions/README.md) · [Roadmap](10-roadmap/README.md)
 - [Desenvolvimento futuro](11-development/README.md)
 
-Leia [AGENTS.md](AGENTS.md). Execute `python3 -m unittest discover -s tests -v`, `python3 scripts/validate_rd.py` e `python3 scripts/validate_dynamic.py` para validar a base. A fixture de 25 planos permanece como caso de contagem explícita e compatibilidade v0.1; o exemplo v0.2 de direção automática é o padrão conceitual. R001 mantém seu escopo e critérios congelados.
+Leia [AGENTS.md](AGENTS.md). Execute `python3 -m unittest discover -s tests -v`, `python3 scripts/validate_rd.py` e `python3 scripts/validate_dynamic.py` para validar a base. A fixture de 25 planos permanece como caso de contagem explícita e compatibilidade v0.1; o exemplo v0.2 de direção automática é o padrão conceitual. R001 aceita como pesquisa documental com ressalvas; R002 liberada. Ver [fila de missões](agents/research-agent/MISSION_QUEUE.md). Engine ainda não escolhida.
 
 Nenhuma credencial, documento privado ou mídia sensível deve entrar no repositório público. A licença do projeto permanece pendente.
