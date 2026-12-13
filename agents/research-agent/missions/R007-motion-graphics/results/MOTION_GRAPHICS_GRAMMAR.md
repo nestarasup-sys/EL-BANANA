@@ -1,0 +1,40 @@
+# Gramática de direção Motion Graphics — R007
+Proposta documental, neutra de engine. v0.2 continua autoridade. EVD-R007-001–006,022–027,033–038; catálogo TEC-R007-001–052. Reas/LeWitt/Maeda são referências de sistemas e regras, não artes a copiar. After Effects e TouchDesigner documentam operadores usados profissionalmente (repeater, trim, instancing); extrair conceito, não depender de produto proprietário.
+
+## 1. Da ideia ao sistema
+Entrada = proposições, relações, grau de literalidade, tarefa do espectador, duração/locução, emoção, dados e proveniência, restrições. Saída = composição com gramática e justificativa, não coleção de efeitos.
+1. Escrever o que precisa ser entendido: ex. “um total permanece mesmo quando se distribui”. Marcar factual, fictício ou metafórico; inventar dados apenas como exemplo rotulado. Separar objetos significativos (unidade, destino, relação, medida) dos ambientais (poeira, textura, glow).
+2. Extrair verbos (agrupar, dividir, conectar, propagar, comparar, revelar, dissipar), relações (ordem, magnitude, topologia, causa, oposição, parte/todo) e invariantes. Selecionar encoding correspondente. Se dado exige precisão, posição/length comum primeiro; área somente quando adequada. Se abstrato, liberdade de forma; declarar relação em vez de inferir causalidade física.
+3. Definir uma regra visual e uma exceção motivada. Ex. conceito “seleção”: grid de marcas idênticas → uma fileira recebe espaço, não todas pulsam. “Convergência”: três curvas aproximam ponto comum, IDs persistentes; não falsificar contagem. “Fragilidade”: contorno com gaps e fragmentos decorativos; se dado, não apagar unidades.
+4. Bloquear key poses/estados sem movimento: hierarquia, silhouette, figura-fundo, margens, posição, baseline, legendas, densidade. Testar thumbnail, grayscale e crop; são proxies, não evidência de gaze. Variar massa/escala/espaço, não só cor.
+5. Escolher beat e foco; cada operador tem intenção, antecedente, efeito, duração e repouso. Transformar quando continuidade esclarece; cortar quando contraste/tempo/espaço exigem ou transformação engana; manter se necessário ler. R003 CUT/KEEP/TRANSFORM/PAUSE. Não forçar Living Shot universal.
+6. Derivar geometria e timing a partir de constraints, escolher famílias por função. Adicionar movimento secundário somente se explica contexto, dá profundidade ou prepara evento. Se dois focos competem, mover o segundo para outro beat, diminuir contraste/amplitude, reduzir área/quantidade ou desligar. Foco do plano é intenção, não medida.
+7. Produzir alternativas: trocar organização (radial, grid, percurso, assimétrica), encoding (dots, bars, topology, shape), dinâmica (fluxo contínuo, impulsos, etapas), mas congelar mensagem/duração em testes. A escolha deve responder à intenção, não sorteio de seed.
+8. Validar constraints e revisar vídeo normal + frames extremos; se falha, simplificar sem apagar semântica. Visual DNA é descrição de escolhas: paleta, forma, composição, textura, câmera, movimento, densidade, energia. Igual DNA textual não garante unidade nem diversidade.
+
+## 2. Gramática de composição
+| Variável | Operação / sentido | Contraexemplo |
+|---|---|---|
+| forma | círculos para unidades, linhas para vínculos, regiões para agrupamento; contraste angular/orgânico como hipótese | forma não tem significado emocional universal; círculo não significa quantidade sem legenda |
+| grid | colunas para comparar, diagonal para percurso, modular para sistema | alinhar tudo por obrigação elimina hierarquia; eixo falso engana |
+| massa/espaço | bloco pesado versus região vazia, foco por isolamento | massa proporcional a valor exige área/length mapeada |
+| escala | contraste entre elemento central e apoio | zoom altera escala de dados sem eixo; tamanho decorativo não deve codificar valor |
+| cor | papéis estáveis: fundo, dados, foco, apoio, alerta; contraste luminância e redundância | cor por grupo não é magnitude; não confiar só em vermelho/verde |
+| repetição/variação | ritmo de módulos; uma exceção semântica indica mudança | randomizar todos por frame destrói identidade; copiar template e trocar texto não é variedade |
+| densidade | clusters, frequência espacial, ocupação ROI, vizinhos, contagem de movimentos | número de partículas não mede sofisticação; alta densidade pode ser intenção, não falha automática |
+| profundidade | overlap, escala, parallax, plano de fundo mais silencioso | separar elementos em contato em depth diferentes cria deslocamento falso |
+| textura | field, grain, hatching, padrões de baixa amplitude | cintilação, moiré, ruído de compressão, falsa medida |
+| timing | fase, stagger, release, settle, pausa; continuidade R002/R004 | sincronizar todos os picos com música; áudio ainda hipotético |
+Sem paleta, quantidade, proporção áurea, tamanho ou faixa de duração ótima universal. Regra de composição é hipótese condicional e revisável. Métricas de ocupação, contraste, velocidade e concorrência são diagnóstico, não nota de gosto.
+
+## 3. Quatro direções autorais (não presets)
+- Minimalista: uma massa de 24 pontos passa de unidade visual para 3 grupos; espaço livre dá leitura. Contraprova: se mensagem pede topologia detalhada, reduzir pontos apaga relações.
+- Editorial: grid tipográfico, valor central e sublinha que acompanha transformação de dado; R005 layout/shaping. Ex. três categorias com barras comparáveis, título discreto, sem palavra por letra. Contraprova: movimento de câmera e reflow de texto simultâneos.
+- Diagramática: nós, arestas, direção de fluxo; nó/edge IDs semânticos e topologia congelada. Revelar conexão após evento. Contraprova: layout force aproxima nós e parece inferir correlação inexistente.
+- Abstrata: bandas de ondas e campo de partículas; deformação tem envelope de energia, formas persistentes. Ex. representar “hesitação” com expansão interrompida seguida de repouso, não atribuir emoção universal ao operador. Textura procedural não é dado. Contraprova: fundo de alta frequência compete com narração, contraste ou compressão.
+Uma sequência pode mudar organização e técnicas mantendo paleta/motivo sem repetir composição. Visual Metaphor Engine recebe verbos/invariantes e propostas rivais; R009 valida relação. Visual Taste Library recebe regras e contraprovas, não ranking automático R010.
+
+## 4. Coreografia, famílias e efeitos
+R004: separar beat partition, event DAG, transform tree, same-frame read DAG, paint order. ID objeto ≠ motivo ≠ layer ≠ dado. Efeitos read-only de estado (trail, glow, ripple) não escrever canal primário. Geradores recebem parâmetros por frame; não consultar relógio. Câmera K= T(centerScreen) S(z) R(-theta) T(-centerWorld) com y-down; HUD não recebe K, elementos que se tocam usam mesmo depth. Pan/tracking só quando melhora foco e não distorce comparação; se chart usa escala px/unit na tela, manter screen-space ou eixo e marcas no mesmo transform. R006 usar rig/attachment para objeto 2D, não duplicar posição; morph somente com correspondência, winding, buracos e semântica. R005 texto semântico raw/NFC, run shaping e baseline estáveis, exposição íntegra, máscara não corta tinta. Dados: cores categóricas, labels PT-BR e unidade; texto não vira partículas informativas sem chave. 
+Efeitos: gradiente com stops e espaço de interpolação explícitos, blur em decoração com filter region ampliada, mask/clip declarados, displacement apenas em geometria não informativa salvo mapa válido, trails analíticos com comprimento finito; source-over ordem fixa, grupos isolados. Não usar blur/glow para esconder erro; evitar flashes de grande área e padrões de alto contraste rápidos; referência WCAG, validação de vídeo real necessária. Sem feedback de frame anterior salvo precompute/replay.
+Integração com oito sistemas: Pacing escolhe operação; Metaphor mapeia conceito/invariante; Attention planeja ROI e subordinação; Choreography organiza tracks e DAG; Camera resolve projeção; Continuity preserva identidade/encodings; Motion Language fornece curvas; Taste compara alternativas com rubrica. Nenhum sistema implementado por R007.
