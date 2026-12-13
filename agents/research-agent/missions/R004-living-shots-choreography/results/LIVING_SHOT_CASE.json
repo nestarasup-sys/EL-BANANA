@@ -1,0 +1,1241 @@
+{
+  "specVersion": "R004-LivingShotSpec-v0.3-candidate",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "missionId": "R004",
+  "caseId": "LS-R004-01",
+  "title": "A oficina de uma peça",
+  "message": "Neste cenário ilustrativo, a peça só é liberada depois de verificar forma e disponibilidade da rota.",
+  "audio": {
+    "status": "absent",
+    "note": "Sem locução gravada ou marca real."
+  },
+  "durationInFrames": 600,
+  "fps": 30,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "pixelAspect": 1,
+    "colorSpace": "sRGB",
+    "actionSafeMarginFraction": 0.035,
+    "graphicsSafeMarginFraction": 0.05,
+    "screenCenter": [
+      960,
+      540
+    ]
+  },
+  "seed": 709,
+  "seedPolicy": {
+    "status": "proposed",
+    "algorithm": "counter-based candidate, versão a fixar",
+    "keys": [
+      "shotId",
+      "seed",
+      "layerId",
+      "channel",
+      "sampleIndex"
+    ],
+    "note": "Fixture geométrica não usa sorteio; seed reservado."
+  },
+  "fontAssets": [
+    {
+      "fontId": "font-pending",
+      "status": "unselected",
+      "language": "pt-BR",
+      "license": null,
+      "sha256": null
+    }
+  ],
+  "sequenceId": "seq-workshop",
+  "sceneId": "scene-workshop",
+  "shot": {
+    "shotId": "shot-workshop",
+    "startFrame": 0,
+    "durationInFrames": 600,
+    "type": "living",
+    "familyDominant": "animation-2d",
+    "familiesSecondary": [
+      "motion-graphics",
+      "kinetic-typography"
+    ],
+    "shotCountPolicy": "auto",
+    "visualDNA": {
+      "palette": [
+        "#14212b",
+        "#496b7c",
+        "#7898a4",
+        "#f4d35e",
+        "#f7f4e9"
+      ],
+      "style": "oficina geométrica editorial",
+      "composition": "mundo contínuo e painel estável",
+      "camera": "affine 2D motivated",
+      "narrativeFunction": "transformação, verificação e consequência"
+    }
+  },
+  "groups": [
+    {
+      "groupId": "world-root",
+      "parentId": null,
+      "space": "world",
+      "position": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "rotationDeg": 0,
+      "scale": [
+        1,
+        1
+      ]
+    },
+    {
+      "groupId": "press-rig",
+      "parentId": "world-root",
+      "space": "world",
+      "position": [
+        920,
+        430
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "rotationDeg": 0,
+      "scale": [
+        1,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "objectId": "o-feed",
+      "meaning": "origem",
+      "motifId": null
+    },
+    {
+      "objectId": "o-piece",
+      "meaning": "mesma peça; muda posição e raio",
+      "motifId": "motif-rounded-square"
+    },
+    {
+      "objectId": "o-station",
+      "meaning": "prensa",
+      "motifId": null
+    },
+    {
+      "objectId": "o-rail",
+      "meaning": "trilho",
+      "motifId": null
+    },
+    {
+      "objectId": "o-tray",
+      "meaning": "bandeja",
+      "motifId": null
+    },
+    {
+      "objectId": "o-checks",
+      "meaning": "condições fictícias",
+      "motifId": null
+    },
+    {
+      "objectId": "o-summary",
+      "meaning": "mensagem",
+      "motifId": "motif-rounded-square"
+    }
+  ],
+  "clips": [
+    {
+      "clipId": "rail-clip",
+      "space": "world",
+      "parentId": "world-root",
+      "bounds": [
+        400,
+        510,
+        1080,
+        120
+      ],
+      "units": "world-px"
+    }
+  ],
+  "beats": [
+    {
+      "beatId": "b01",
+      "startFrame": 0,
+      "endFrame": 75,
+      "intent": "Estabelecer oficina",
+      "focusLayerId": "feed",
+      "handoff": "peça já visível ao lado da origem; trilho conduz à estação",
+      "energy": "curiosidade"
+    },
+    {
+      "beatId": "b02",
+      "startFrame": 75,
+      "endFrame": 180,
+      "intent": "Levar mesma peça à prensa",
+      "focusLayerId": "piece",
+      "handoff": "direção direita; contato próximo",
+      "energy": "cresce"
+    },
+    {
+      "beatId": "b03",
+      "startFrame": 180,
+      "endFrame": 270,
+      "intent": "Transformar a peça",
+      "focusLayerId": "piece",
+      "handoff": "mordente toca; cantos arredondam",
+      "energy": "concentração"
+    },
+    {
+      "beatId": "b04",
+      "startFrame": 270,
+      "endFrame": 360,
+      "intent": "Verificar forma e rota",
+      "focusLayerId": "checks",
+      "handoff": "dois estados categóricos de pendente a OK",
+      "energy": "clareza"
+    },
+    {
+      "beatId": "b05",
+      "startFrame": 360,
+      "endFrame": 465,
+      "intent": "Liberar e acompanhar",
+      "focusLayerId": "piece",
+      "handoff": "mesmo ID e forma, até bandeja",
+      "energy": "retoma"
+    },
+    {
+      "beatId": "b06",
+      "startFrame": 465,
+      "endFrame": 525,
+      "intent": "Mostrar chegada",
+      "focusLayerId": "tray",
+      "handoff": "repouso na bandeja, realce após chegada",
+      "energy": "alívio"
+    },
+    {
+      "beatId": "b07",
+      "startFrame": 525,
+      "endFrame": 600,
+      "intent": "Fixar conclusão",
+      "focusLayerId": "summary",
+      "handoff": "texto íntegro, oficina permanece estável",
+      "energy": "repouso"
+    }
+  ],
+  "layers": [
+    {
+      "layerId": "bg",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "screen",
+      "zIndex": 0,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "rect",
+        "size": [
+          1920,
+          1080
+        ],
+        "fill": "#14212b"
+      },
+      "base": {
+        "position": [
+          960,
+          540
+        ],
+        "alpha": 1
+      },
+      "safeAreaPolicy": "background"
+    },
+    {
+      "layerId": "grid",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 1,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "procedural-dot-grid",
+        "bounds": [
+          -400,
+          -300,
+          2720,
+          1680
+        ],
+        "spacing": 120,
+        "radius": 2,
+        "color": "#7898a4"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "alpha": 0.15,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      "depthFactor": 0.35,
+      "safeAreaPolicy": "background"
+    },
+    {
+      "layerId": "rail",
+      "objectId": "o-rail",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 10,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "line",
+        "from": [
+          430,
+          570
+        ],
+        "to": [
+          1450,
+          570
+        ],
+        "stroke": 10,
+        "color": "#7898a4"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "alpha": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "feed",
+      "objectId": "o-feed",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 20,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "roundedRect",
+        "size": [
+          128,
+          160
+        ],
+        "radius": 18,
+        "fill": "#496b7c"
+      },
+      "base": {
+        "position": [
+          340,
+          570
+        ],
+        "alpha": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "station",
+      "objectId": "o-station",
+      "family": "animation-2d",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 22,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "frame-outline",
+        "size": [
+          220,
+          270
+        ],
+        "stroke": 8,
+        "color": "#7898a4"
+      },
+      "base": {
+        "position": [
+          920,
+          530
+        ],
+        "alpha": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "tray",
+      "objectId": "o-tray",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 23,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "roundedRect",
+        "size": [
+          176,
+          142
+        ],
+        "radius": 20,
+        "fill": "#496b7c"
+      },
+      "base": {
+        "position": [
+          1450,
+          570
+        ],
+        "alpha": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "trail",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 24,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "line",
+        "from": [
+          430,
+          570
+        ],
+        "to": [
+          920,
+          570
+        ],
+        "stroke": 16,
+        "color": "#f4d35e"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "alpha": 0
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action",
+      "clipId": "rail-clip"
+    },
+    {
+      "layerId": "jaw",
+      "objectId": "o-station",
+      "family": "animation-2d",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 30,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "roundedRect",
+        "size": [
+          130,
+          48
+        ],
+        "radius": 6,
+        "fill": "#bdcbd1"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "alpha": 1
+      },
+      "parentId": "press-rig",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "piece",
+      "objectId": "o-piece",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 31,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "roundedRect",
+        "size": [
+          96,
+          96
+        ],
+        "radiusProperty": "cornerRadius",
+        "fill": "#f4d35e"
+      },
+      "base": {
+        "position": [
+          430,
+          570
+        ],
+        "cornerRadius": 8,
+        "alpha": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "halo",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 32,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "ring",
+        "radius": 92,
+        "stroke": 4,
+        "color": "#f4d35e"
+      },
+      "base": {
+        "position": [
+          1450,
+          570
+        ],
+        "alpha": 0,
+        "scale": 1
+      },
+      "parentId": "world-root",
+      "depthFactor": 1,
+      "safeAreaPolicy": "action"
+    },
+    {
+      "layerId": "checks",
+      "objectId": "o-checks",
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 40,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "categorical-panel",
+        "bounds": [
+          1230,
+          90,
+          530,
+          180
+        ],
+        "labels": [
+          "Forma",
+          "Rota"
+        ],
+        "stateLabels": {
+          "pending": "PENDENTE",
+          "ok": "OK"
+        },
+        "dataKeys": [
+          "form",
+          "route"
+        ],
+        "fontRef": "font-pending"
+      },
+      "base": {
+        "position": [
+          0,
+          0
+        ],
+        "alpha": 1,
+        "form": "pending",
+        "route": "pending"
+      },
+      "safeAreaPolicy": "graphics"
+    },
+    {
+      "layerId": "summary",
+      "objectId": "o-summary",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 50,
+      "startFrame": 525,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "text": "Verificar antes de liberar.",
+        "fontRef": "font-pending",
+        "fontSize": 64,
+        "anchor": "center",
+        "plannedBounds": [
+          280,
+          825,
+          1360,
+          100
+        ],
+        "fill": "#f7f4e9"
+      },
+      "base": {
+        "position": [
+          960,
+          875
+        ],
+        "alpha": 1
+      },
+      "safeAreaPolicy": "graphics"
+    },
+    {
+      "layerId": "cam",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "camera",
+      "space": "logical",
+      "zIndex": -1,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": null,
+      "base": {
+        "center": [
+          960,
+          540
+        ],
+        "zoom": 1,
+        "thetaDeg": 0
+      },
+      "safeAreaPolicy": "none"
+    }
+  ],
+  "events": [
+    {
+      "eventId": "e-ready",
+      "frame": 0,
+      "anchorFrame": 0,
+      "after": [],
+      "meaning": "peça em repouso"
+    },
+    {
+      "eventId": "e-dispatch",
+      "frame": 75,
+      "derive": {
+        "eventId": "e-ready",
+        "offsetFrames": 75
+      },
+      "after": [
+        {
+          "eventId": "e-ready",
+          "minOffsetFrames": 75
+        }
+      ],
+      "meaning": "envio iniciado"
+    },
+    {
+      "eventId": "e-station",
+      "frame": 180,
+      "derive": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 105
+      },
+      "after": [
+        {
+          "eventId": "e-dispatch",
+          "minOffsetFrames": 105
+        }
+      ],
+      "meaning": "peça chegou à estação"
+    },
+    {
+      "eventId": "e-contact",
+      "frame": 195,
+      "derive": {
+        "eventId": "e-station",
+        "offsetFrames": 15
+      },
+      "after": [
+        {
+          "eventId": "e-station",
+          "minOffsetFrames": 15
+        }
+      ],
+      "meaning": "mordente toca peça"
+    },
+    {
+      "eventId": "e-shaped",
+      "frame": 240,
+      "derive": {
+        "eventId": "e-contact",
+        "offsetFrames": 45
+      },
+      "after": [
+        {
+          "eventId": "e-contact",
+          "minOffsetFrames": 45
+        }
+      ],
+      "meaning": "forma concluída"
+    },
+    {
+      "eventId": "e-check-form",
+      "frame": 270,
+      "derive": {
+        "eventId": "e-shaped",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-shaped",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "forma OK no cenário"
+    },
+    {
+      "eventId": "e-check-route",
+      "frame": 315,
+      "derive": {
+        "eventId": "e-check-form",
+        "offsetFrames": 45
+      },
+      "after": [
+        {
+          "eventId": "e-check-form",
+          "minOffsetFrames": 45
+        }
+      ],
+      "meaning": "rota disponível no cenário"
+    },
+    {
+      "eventId": "e-release",
+      "frame": 360,
+      "derive": {
+        "eventId": "e-check-route",
+        "offsetFrames": 45
+      },
+      "after": [
+        {
+          "eventId": "e-check-route",
+          "minOffsetFrames": 45
+        },
+        {
+          "eventId": "e-check-form",
+          "minOffsetFrames": 0
+        }
+      ],
+      "meaning": "ambos checks OK; liberação"
+    },
+    {
+      "eventId": "e-arrive",
+      "frame": 465,
+      "derive": {
+        "eventId": "e-release",
+        "offsetFrames": 105
+      },
+      "after": [
+        {
+          "eventId": "e-release",
+          "minOffsetFrames": 105
+        }
+      ],
+      "meaning": "chegada à bandeja"
+    },
+    {
+      "eventId": "e-summary",
+      "frame": 525,
+      "derive": {
+        "eventId": "e-arrive",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-arrive",
+          "minOffsetFrames": 60
+        }
+      ],
+      "meaning": "síntese e repouso"
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "a-grid",
+      "layerId": "grid",
+      "property": "offset",
+      "startFrame": 0,
+      "endFrame": 180,
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        18,
+        0
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-ready",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-piece-in",
+      "layerId": "piece",
+      "property": "position",
+      "startFrame": 75,
+      "endFrame": 180,
+      "from": [
+        430,
+        570
+      ],
+      "to": [
+        920,
+        570
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-cam-pan",
+      "layerId": "cam",
+      "property": "center",
+      "startFrame": 75,
+      "endFrame": 180,
+      "from": [
+        960,
+        540
+      ],
+      "to": [
+        1000,
+        540
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-cam-zoom",
+      "layerId": "cam",
+      "property": "zoom",
+      "startFrame": 75,
+      "endFrame": 180,
+      "from": 1,
+      "to": 1.08,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-trail-on",
+      "layerId": "trail",
+      "property": "alpha",
+      "startFrame": 87,
+      "endFrame": 120,
+      "from": 0,
+      "to": 0.24,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 12
+      }
+    },
+    {
+      "actionId": "a-trail-off",
+      "layerId": "trail",
+      "property": "alpha",
+      "startFrame": 150,
+      "endFrame": 180,
+      "from": 0.24,
+      "to": 0,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-dispatch",
+        "offsetFrames": 75
+      }
+    },
+    {
+      "actionId": "a-jaw-down",
+      "layerId": "jaw",
+      "property": "position",
+      "startFrame": 180,
+      "endFrame": 196,
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        68
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-station",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-shape",
+      "layerId": "piece",
+      "property": "cornerRadius",
+      "startFrame": 195,
+      "endFrame": 240,
+      "from": 8,
+      "to": 34,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-contact",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-jaw-up",
+      "layerId": "jaw",
+      "property": "position",
+      "startFrame": 240,
+      "endFrame": 270,
+      "from": [
+        0,
+        68
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-shaped",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-form-ok",
+      "layerId": "checks",
+      "property": "form",
+      "startFrame": 270,
+      "endFrame": 271,
+      "from": "pending",
+      "to": "ok",
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-check-form",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-route-ok",
+      "layerId": "checks",
+      "property": "route",
+      "startFrame": 315,
+      "endFrame": 316,
+      "from": "pending",
+      "to": "ok",
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-check-route",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-piece-out",
+      "layerId": "piece",
+      "property": "position",
+      "startFrame": 360,
+      "endFrame": 465,
+      "from": [
+        920,
+        570
+      ],
+      "to": [
+        1450,
+        570
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-cam-back",
+      "layerId": "cam",
+      "property": "center",
+      "startFrame": 360,
+      "endFrame": 465,
+      "from": [
+        1000,
+        540
+      ],
+      "to": [
+        960,
+        540
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-cam-unzoom",
+      "layerId": "cam",
+      "property": "zoom",
+      "startFrame": 360,
+      "endFrame": 465,
+      "from": 1.08,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-halo-on",
+      "layerId": "halo",
+      "property": "alpha",
+      "startFrame": 465,
+      "endFrame": 480,
+      "from": 0,
+      "to": 0.32,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-arrive",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-halo-expand",
+      "layerId": "halo",
+      "property": "scale",
+      "startFrame": 465,
+      "endFrame": 505,
+      "from": 1,
+      "to": 1.15,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-arrive",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-halo-off",
+      "layerId": "halo",
+      "property": "alpha",
+      "startFrame": 480,
+      "endFrame": 505,
+      "from": 0.32,
+      "to": 0,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-arrive",
+        "offsetFrames": 15
+      }
+    }
+  ],
+  "semanticConstraints": [
+    {
+      "id": "sc-release",
+      "eventId": "e-release",
+      "atFrame": 360,
+      "requires": [
+        {
+          "layerId": "checks",
+          "property": "form",
+          "equals": "ok"
+        },
+        {
+          "layerId": "checks",
+          "property": "route",
+          "equals": "ok"
+        }
+      ]
+    },
+    {
+      "id": "sc-contact",
+      "eventId": "e-contact",
+      "atFrame": 195,
+      "requires": [
+        {
+          "layerId": "piece",
+          "property": "position",
+          "equals": [
+            920,
+            570
+          ]
+        },
+        {
+          "layerId": "jaw",
+          "property": "position",
+          "equals": [
+            0,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-arrive",
+      "eventId": "e-arrive",
+      "atFrame": 465,
+      "requires": [
+        {
+          "layerId": "piece",
+          "property": "position",
+          "equals": [
+            1450,
+            570
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "V0",
+      "description": "Base",
+      "removeActionIds": [],
+      "removeLayerIds": [],
+      "baseOverrides": []
+    },
+    {
+      "variantId": "V1",
+      "description": "Câmera fixa; conteúdo preservado",
+      "removeActionIds": [
+        "a-cam-pan",
+        "a-cam-zoom",
+        "a-cam-back",
+        "a-cam-unzoom"
+      ],
+      "removeLayerIds": [],
+      "baseOverrides": []
+    },
+    {
+      "variantId": "V2",
+      "description": "Menor concorrência decorativa; grade estática",
+      "removeActionIds": [
+        "a-grid",
+        "a-trail-on",
+        "a-trail-off",
+        "a-halo-on",
+        "a-halo-expand",
+        "a-halo-off"
+      ],
+      "removeLayerIds": [
+        "trail",
+        "halo"
+      ],
+      "baseOverrides": []
+    }
+  ],
+  "plannedChecks": {
+    "criticalFrames": [
+      0,
+      74,
+      75,
+      87,
+      119,
+      120,
+      149,
+      150,
+      179,
+      180,
+      194,
+      195,
+      196,
+      239,
+      240,
+      269,
+      270,
+      271,
+      314,
+      315,
+      316,
+      359,
+      360,
+      464,
+      465,
+      479,
+      480,
+      504,
+      505,
+      524,
+      525,
+      599
+    ],
+    "pauseInterval": [
+      525,
+      600
+    ],
+    "expectedCutCount": 0,
+    "expectedShotCount": 1,
+    "visibilityStatus": "planned_not_verified",
+    "noExternalVisualMedia": true
+  },
+  "evidenceIds": [
+    "EVD-R004-028",
+    "EVD-R004-029",
+    "EVD-R004-030",
+    "EVD-R004-031",
+    "EVD-R004-032",
+    "EVD-R004-033",
+    "EVD-R004-034",
+    "EVD-R004-035"
+  ]
+}
