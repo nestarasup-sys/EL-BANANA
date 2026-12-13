@@ -4,7 +4,7 @@
   "agent": "visual-lab-agent",
   "gate": "G2-partial",
   "issue": 18,
-  "status": "ready_conditional",
+  "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "lab/V002-rendering-poc",
   "allowedPaths": [
@@ -18,5 +18,11 @@
   "fullBenchmarkAllowed": false,
   "activeWorkflowChangesAllowed": false,
   "productionImplementationAllowed": false,
-  "approvedBy": null
+  "approvedBy": null,
+  "results": {
+    "custom": "blocked_security_license; source adapter and stdlib tests completed",
+    "remotion": "blocked_license_security; not installed or executed",
+    "render": "not_run",
+    "ciProposal": "corrected_fail_closed_inactive"
+  }
 }

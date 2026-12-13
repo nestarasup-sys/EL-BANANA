@@ -1,0 +1,312 @@
+{
+  "status": "measured",
+  "capturedAtUtc": "2026-12-13T18:33:19.522842Z",
+  "revisionAtCapture": "f1b1dab7d2ac04a9d0d07df7d4f958108521eceb",
+  "branchAtCapture": "lab/V002-rendering-poc",
+  "workingTreeState": "may contain V001 work in progress; this is an inventory snapshot, not a clean-checkout assertion",
+  "environment": {
+    "osFamily": "Windows",
+    "osVersion": "11",
+    "architecture": "AMD64",
+    "pythonRuntime": "3.12.10",
+    "shell": "7.6.9",
+    "cpu": {
+      "logicalThreads": 12,
+      "model": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+      "physicalCores": null
+    },
+    "memory": {
+      "status": "measured",
+      "totalBytes": 16526802944,
+      "availableBytes": 2915581952,
+      "source": "Windows GlobalMemoryStatusEx"
+    },
+    "diskForWorkspaceVolume": {
+      "status": "measured",
+      "totalBytes": 476950880256,
+      "availableBytes": 16589488128
+    },
+    "gpu": {
+      "status": "not_detected",
+      "description": null,
+      "probeCommand": "nvidia-smi --query-gpu=name --format=csv,noheader"
+    }
+  },
+  "tools": [
+    {
+      "name": "git",
+      "status": "available",
+      "command": [
+        "git",
+        "--version"
+      ],
+      "exitCode": 0,
+      "version": "git version 2.55.0.windows.2"
+    },
+    {
+      "name": "gh",
+      "status": "available",
+      "command": [
+        "gh",
+        "--version"
+      ],
+      "exitCode": 0,
+      "version": "gh version 2.96.0 (2026-07-02)"
+    },
+    {
+      "name": "node",
+      "status": "available",
+      "command": [
+        "node",
+        "--version"
+      ],
+      "exitCode": 0,
+      "version": "v24.22.3"
+    },
+    {
+      "name": "docker",
+      "status": "not_available",
+      "command": [
+        "docker"
+      ],
+      "exitCode": null,
+      "version": null
+    },
+    {
+      "name": "podman",
+      "status": "not_available",
+      "command": [
+        "podman"
+      ],
+      "exitCode": null,
+      "version": null
+    },
+    {
+      "name": "powershell",
+      "status": "available",
+      "command": [
+        "pwsh",
+        "-NoProfile",
+        "-Command",
+        "$PSVersionTable.PSVersion.ToString()"
+      ],
+      "exitCode": 0,
+      "version": "7.6.9"
+    },
+    {
+      "name": "ffmpeg",
+      "status": "available",
+      "command": [
+        "ffmpeg",
+        "-version"
+      ],
+      "exitCode": 0,
+      "version": "ffmpeg version 8.1.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "build": {
+        "buildConfExitCode": 0,
+        "buildConfigurationFlags": [
+          "--disable-autodetect",
+          "--disable-w32threads",
+          "--enable-amf",
+          "--enable-avisynth",
+          "--enable-bzlib",
+          "--enable-cairo",
+          "--enable-chromaprint",
+          "--enable-cuda-llvm",
+          "--enable-cuvid",
+          "--enable-d3d11va",
+          "--enable-d3d12va",
+          "--enable-dxva2",
+          "--enable-ffnvcodec",
+          "--enable-fontconfig",
+          "--enable-frei0r",
+          "--enable-gmp",
+          "--enable-gnutls",
+          "--enable-gpl",
+          "--enable-iconv",
+          "--enable-ladspa",
+          "--enable-lcms2",
+          "--enable-libaom",
+          "--enable-libaribb24",
+          "--enable-libaribcaption",
+          "--enable-libass",
+          "--enable-libbluray",
+          "--enable-libbs2b",
+          "--enable-libcaca",
+          "--enable-libcdio",
+          "--enable-libcodec2",
+          "--enable-libdav1d",
+          "--enable-libdavs2",
+          "--enable-libdvdnav",
+          "--enable-libdvdread",
+          "--enable-libflite",
+          "--enable-libfreetype",
+          "--enable-libfribidi",
+          "--enable-libgme",
+          "--enable-libgsm",
+          "--enable-libharfbuzz",
+          "--enable-libilbc",
+          "--enable-libjxl",
+          "--enable-liblc3",
+          "--enable-liblensfun",
+          "--enable-libmodplug",
+          "--enable-libmp3lame",
+          "--enable-libmysofa",
+          "--enable-liboapv",
+          "--enable-libopencore-amrnb",
+          "--enable-libopencore-amrwb",
+          "--enable-libopenjpeg",
+          "--enable-libopenmpt",
+          "--enable-libopus",
+          "--enable-libplacebo",
+          "--enable-libqrencode",
+          "--enable-libquirc",
+          "--enable-librav1e",
+          "--enable-librist",
+          "--enable-librubberband",
+          "--enable-libshaderc",
+          "--enable-libshine",
+          "--enable-libsnappy",
+          "--enable-libsoxr",
+          "--enable-libspeex",
+          "--enable-libsrt",
+          "--enable-libssh",
+          "--enable-libsvtav1",
+          "--enable-libsvtjpegxs",
+          "--enable-libtheora",
+          "--enable-libtwolame",
+          "--enable-libuavs3d",
+          "--enable-libvidstab",
+          "--enable-libvmaf",
+          "--enable-libvo-amrwbenc",
+          "--enable-libvorbis",
+          "--enable-libvpl",
+          "--enable-libvpx",
+          "--enable-libvvenc",
+          "--enable-libwebp",
+          "--enable-libx264",
+          "--enable-libx265",
+          "--enable-libxavs2",
+          "--enable-libxevd",
+          "--enable-libxeve",
+          "--enable-libxml2",
+          "--enable-libxvid",
+          "--enable-libzimg",
+          "--enable-libzmq",
+          "--enable-libzvbi",
+          "--enable-lzma",
+          "--enable-mediafoundation",
+          "--enable-nvdec",
+          "--enable-nvenc",
+          "--enable-openal",
+          "--enable-opencl",
+          "--enable-sdl2",
+          "--enable-static",
+          "--enable-vaapi",
+          "--enable-version3",
+          "--enable-vulkan",
+          "--enable-whisper",
+          "--enable-zlib"
+        ],
+        "flags": {
+          "gpl": true,
+          "nonfree": false,
+          "libx264": true,
+          "libfdk-aac": false
+        },
+        "licenseLines": [
+          "ffmpeg is free software; you can redistribute it and/or modify",
+          "it under the terms of the GNU General Public License as published by",
+          "GNU General Public License for more details.",
+          "You should have received a copy of the GNU General Public License"
+        ],
+        "licenseProbeExitCode": 0
+      }
+    },
+    {
+      "name": "ffprobe",
+      "status": "available",
+      "command": [
+        "ffprobe",
+        "-version"
+      ],
+      "exitCode": 0,
+      "version": "ffprobe version 8.1.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    {
+      "name": "chromium",
+      "status": "not_available",
+      "command": [
+        "chromium"
+      ],
+      "exitCode": null,
+      "version": null
+    },
+    {
+      "name": "chrome",
+      "status": "available",
+      "command": [
+        "chrome",
+        "--version"
+      ],
+      "exitCode": 0,
+      "version": "Google Chrome 159.0.8154.58"
+    },
+    {
+      "name": "edge",
+      "status": "available",
+      "command": [
+        "msedge",
+        "--version"
+      ],
+      "exitCode": 0,
+      "version": "Microsoft Edge 159.0.4402.55"
+    },
+    {
+      "name": "firefox",
+      "status": "not_available",
+      "command": [
+        "firefox"
+      ],
+      "exitCode": null,
+      "version": null
+    },
+    {
+      "name": "nvidia-smi",
+      "status": "not_available",
+      "command": [
+        "nvidia-smi"
+      ],
+      "exitCode": null,
+      "version": null
+    }
+  ],
+  "executionBoundary": {
+    "adminOrRoot": false,
+    "sandbox": "not independently verified by this inventory",
+    "network": "not probed; this script makes no network requests",
+    "cgroupLimits": {
+      "status": "not_applicable",
+      "cpu": null,
+      "memoryBytes": null,
+      "pids": null
+    },
+    "runner": "local task environment; no equivalence to a future CI runner is inferred"
+  },
+  "smokeLimits": {
+    "timeoutSecondsPerProcess": 120,
+    "width": 640,
+    "height": 360,
+    "durationSeconds": 2,
+    "fps": 30,
+    "workers": 1,
+    "scratchMaxBytes": 100000000
+  },
+  "privacy": "No hostname, username, environment dump, executable path, IP, token, or credential is recorded.",
+  "limitations": [
+    "CPU model may be unavailable and physical core count is not queried.",
+    "GPU detection is best-effort through nvidia-smi only; absence does not prove absence of a GPU.",
+    "Disk availability is measured for the workspace volume, not a separate temporary directory.",
+    "Windows sandbox/job-object resource limits and general egress are not independently verified."
+  ]
+}
