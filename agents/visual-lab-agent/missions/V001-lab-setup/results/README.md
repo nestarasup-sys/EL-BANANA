@@ -1,2 +1,12 @@
 # Resultados V001
-Aguardando execução. Nenhum ambiente, smoke, artifact ou teste foi produzido por este agente ainda.
+
+Estado: **submitted**, aguardando revisão. [PR #16](https://github.com/nestarasup-sys/EL-BANANA/pull/16). A Issue #12 permanece aberta.
+
+1. [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md)
+2. [ENVIRONMENT.json](ENVIRONMENT.json)
+3. [DEPENDENCIES_AND_LICENSES.md](DEPENDENCIES_AND_LICENSES.md)
+4. [SECURITY_AND_RESOURCE_PLAN.md](SECURITY_AND_RESOURCE_PLAN.md)
+5. [FIXTURE_REPORT.md](FIXTURE_REPORT.md)
+6. [TEST_REPORT.md](TEST_REPORT.md)
+7. [CI_AND_ARTIFACT_PLAN.md](CI_AND_ARTIFACT_PLAN.md)
+8. [HANDOFF.md](HANDOFF.md)

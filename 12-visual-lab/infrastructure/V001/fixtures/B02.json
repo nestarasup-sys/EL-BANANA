@@ -1,0 +1,39 @@
+{
+  "fixtureId": "B02",
+  "purpose": "Portuguese kinetic typography with a reveal mask and stagger",
+  "status": "engine_agnostic_specification_only",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 150,
+  "frameRange": {
+    "startInclusive": 0,
+    "endExclusive": 150
+  },
+  "seed": 709,
+  "words": [
+    {"text": "AÇÃO", "baseline": [200, 300]},
+    {"text": "CIÊNCIA", "baseline": [200, 540]},
+    {"text": "VOCÊ", "baseline": [200, 780]}
+  ],
+  "type": {
+    "fontSizePx": 100,
+    "weight": 600,
+    "staggerFramesPerWord": 6,
+    "font": {
+      "family": null,
+      "version": null,
+      "license": null,
+      "fileSha256": null,
+      "status": "blocked_until_license_and_font_file_are_fixed"
+    }
+  },
+  "mask": {
+    "shape": "rectangle",
+    "bounds": [0, 0, 1920, 1080],
+    "revealDurationFrames": 30,
+    "direction": "left_to_right"
+  },
+  "lastWordPath": "M200 700 C400 200 800 900 1500 300",
+  "textRequirements": ["NFC", "PT-BR diacritics", "preserve shaping and ligatures"]
+}

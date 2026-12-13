@@ -1,0 +1,49 @@
+{
+  "fixtureId": "B04",
+  "purpose": "10-second montage with one overlap and synthetic PCM audio",
+  "status": "engine_agnostic_specification_only",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 300,
+  "frameRange": {
+    "startInclusive": 0,
+    "endExclusive": 300
+  },
+  "seed": 709,
+  "shots": [
+    {"id": "A", "startFrame": 0, "endFrameExclusive": 120},
+    {"id": "B", "startFrame": 120, "endFrameExclusive": 225},
+    {"id": "C", "startFrame": 210, "endFrameExclusive": 300}
+  ],
+  "transitions": [
+    {"from": "A", "to": "B", "type": "hard_cut", "frame": 120},
+    {
+      "from": "B",
+      "to": "C",
+      "type": "linear_crossfade",
+      "startFrame": 210,
+      "endFrameExclusive": 225,
+      "inclusiveSampleFrames": [210, 224],
+      "opacityFormula": "incoming=(frame-210)/14; outgoing=1-incoming"
+    }
+  ],
+  "audio": {
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "sampleFormat": "signed_16_bit_pcm",
+    "samplesPerVideoFrame": 1600,
+    "totalSamples": 480000,
+    "durationSeconds": 10,
+    "music": {"type": "sine", "frequencyHz": 440, "peakAmplitude": 0.2},
+    "soundEffect": {"type": "sine", "frequencyHz": 660, "peakAmplitude": 0.05},
+    "impulses": {
+      "atVideoFrames": [0, 120, 210, 225, 299],
+      "lengthMilliseconds": 10,
+      "lengthSamples": 480,
+      "peakAmplitude": 0.1
+    },
+    "mixPeakBound": 0.35,
+    "clippingThreshold": 1.0
+  }
+}

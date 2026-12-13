@@ -4,7 +4,7 @@
   "agent": "visual-lab-agent",
   "gate": "G2-preparation",
   "issue": 12,
-  "status": "ready",
+  "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "lab/V001-lab-setup",
   "allowedPaths": [
