@@ -1,5 +1,5 @@
 # EL-BANANA Visual Lab
-Laboratório artístico/técnico de estudos isolados. Objetivo: formar repertório de técnicas comprovadas por código, não uma galeria de templates. Nenhum vídeo produzido ainda. Executar depois de autorização por gate e dependências; estudos conceituais podem ser pesquisados antes.
+Laboratório artístico/técnico de estudos isolados. Objetivo: formar repertório de técnicas comprovadas por código, não uma galeria de templates. Primeiro preview geométrico independente produzido pelo orquestrador; estudos artísticos ainda não executados. Executar depois de autorização por gate e dependências; estudos conceituais podem ser pesquisados antes.
 
 Cada estudo: hipótese, intenção narrativa, código autoral e dependências fixadas, seed, parâmetros, comandos, preview/MP4, frames, rubrica artística, métricas de desempenho e limitações. Publicar outputs via GitHub Actions artifacts (retensão proposta 14 dias) e guardar manifestos/relatórios versionados. Sem segredos, conteúdo privado ou mídia sem licença; limites de custo e tempo; revisão antes de executar código externo.
 - [Backlog](BACKLOG.md)
@@ -15,3 +15,5 @@ R002 aceita: [protocolos propostos LAB-001/003/006 e interface 007](../agents/re
 R003 aceita: [protocolos propostos LAB-002/005/008](../agents/research-agent/missions/R003-cinematography-pacing/results/QA_AND_LAB_PROTOCOLS.md). V002 permite apenas B01 condicionado aos gates; estudos artísticos permanecem planejados.
 
 R004 aceita: [refinamentos LAB-002/006/007](../agents/research-agent/missions/R004-living-shots-choreography/results/QA_AND_LAB_PROTOCOLS.md) e caso de 600f, sem render; fonte pendente. V002 continua limitada a B01 após preflight.
+
+V002 aceita parcialmente; [auditoria](../agents/visual-lab-agent/missions/V002-rendering-poc/REVIEW.md). [V003](../agents/visual-lab-agent/missions/V003-reproducible-render/MISSION.md) liberada para reprodução B01. Mídia do orquestrador entregue na conversa, não GitHub.

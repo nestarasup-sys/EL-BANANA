@@ -1,28 +1,15 @@
 {
   "missionId": "V002",
-  "title": "Primeiros PoCs controlados de renderização por código",
-  "agent": "visual-lab-agent",
-  "gate": "G2-partial",
+  "status": "accepted_partial",
+  "reviewStatus": "accepted_with_limitations",
   "issue": 18,
-  "status": "submitted",
-  "reviewStatus": "pending",
-  "deliveryBranch": "lab/V002-rendering-poc",
-  "allowedPaths": [
-    "agents/visual-lab-agent/missions/V002-rendering-poc/results/",
-    "agents/visual-lab-agent/missions/V002-rendering-poc/STATUS.json",
-    "12-visual-lab/infrastructure/V002/"
-  ],
-  "engineInstallAllowed": "conditional per-component preflight",
-  "technicalRenderAllowed": "B01 only, 640x360, up to 150 frames, conditional",
-  "remotionAllowed": "only with verified license and security gates",
-  "fullBenchmarkAllowed": false,
-  "activeWorkflowChangesAllowed": false,
+  "pullRequest": 20,
+  "reviewFile": "REVIEW.md",
+  "approvedBy": "orquestrador geral",
+  "reviewDate": "2026-12-13",
+  "agentRenderStatus": "blocked",
+  "independentOrchestratorPreview": "rendered_alternate_backend",
+  "engineDecision": "pending",
   "productionImplementationAllowed": false,
-  "approvedBy": null,
-  "results": {
-    "custom": "blocked_security_license; source adapter and stdlib tests completed",
-    "remotion": "blocked_license_security; not installed or executed",
-    "render": "not_run",
-    "ciProposal": "corrected_fail_closed_inactive"
-  }
+  "fullBenchmarkAllowed": false
 }

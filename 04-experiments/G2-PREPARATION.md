@@ -13,3 +13,6 @@ V001 liberada ao Visual Lab Agent: agents/visual-lab-agent/missions/V001-lab-set
 
 ## Revisão V001 e missão V002
 [V001 aceita com ressalvas](../agents/visual-lab-agent/missions/V001-lab-setup/REVIEW.md). G-SEC/G-LICENSE/G-CI ainda pendentes para execução/ativação experimental. [V002](../agents/visual-lab-agent/missions/V002-rendering-poc/MISSION.md) autoriza PoCs B01 limitados após preflight por componente; sem benchmark completo. Backend independente primeiro; Remotion somente com licença verificada. R004 independente.
+
+## V002 / V003
+V002 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V002-rendering-poc/REVIEW.md). Prova independente CairoSVG/FFmpeg 150f/5s verificada, sem engine definitiva. [V003](../agents/visual-lab-agent/missions/V003-reproducible-render/MISSION.md) reproduz B01 no runner hospedado via fluxo CLI revisado. G2 e licença comercial pendentes.

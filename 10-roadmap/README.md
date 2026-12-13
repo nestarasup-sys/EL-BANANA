@@ -14,4 +14,4 @@ Escalar duração, complexidade, densidade e quantidade opcional de planos; cust
 Cada entrega exige evidência, critérios e testes. Nenhuma estimativa é promessa.
 
 ## Estado G2
-V001 aceita com ressalvas. V002 liberada condicionalmente para PoC B01 após preflight; G2 não fechado.
+V001 aceita com ressalvas. V002 aceita parcialmente; prova independente do orquestrador B01 renderizada. V003 liberada para reprodução em runner efêmero; G2 não fechado.

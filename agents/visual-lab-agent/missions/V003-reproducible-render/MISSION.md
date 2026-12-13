@@ -1,0 +1,12 @@
+# V003 — Render reproduzível em ambiente efêmero e determinismo B01
+Orquestrador Geral → Visual Lab Agent | G2 parcial | ready | Issue #21
+## Objetivo
+Consolidar uma rota de render real, sem depender de Remotion nem do computador pessoal. Reproduzir a prova geométrica B01 com fonte Git exata, ambiente de CI, checagem de pixels entre processos independentes, vídeo verificável e artifacts. V002 aceita parcialmente; prova independente CairoSVG registrada em infrastructure/V003/orchestrator-preview.json. Não escolher engine.
+## Leitura
+AGENTS global/local, EXPERIMENT_PROTOCOL, COORDINATION, V001/V002 REVIEW, R001 REVIEW/EXPERIMENT_PLAN, workspace V001/V002 e prova do orquestrador; TASKS, SECURITY_AND_GATES, DELIVERABLES, ACCEPTANCE. R005 independente.
+## Execução
+Usar fluxo do orquestrador .github/workflows/lab-b01-preview.yml na main revisada, não modificar nem executar workflow da sua branch. Conferir run já disparado pela publicação; se não houver run ou se necessário, no máximo um dispatch manual adicional na main por GitHub CLI/API se tiver permissão. O runner é Ubuntu hospedado padrão. Fluxo usa somente Python stdlib, FFmpeg/librsvg/FFV1 preexistentes, sem instalação, com preflight, source autoral e artifact fail-closed. Caso decoder/encoder ou executor não esteja disponível, registrar bloqueio específico e propor alternativa revisável (CairoSVG em ambiente efêmero autorizado, com dependências/licenças exatas). Não repetir execução bloqueada no host Windows.
+Consolidar verificação de hash de fixture (Git blob e CRLF), código e teste dos cinco estados; analisar determinismo raw em ordem forward/reverse em processos distintos; 150f/5s/640x360, sem áudio, ffprobe e revisão de frames, relatório de diferenças. Se artifact disponível, inspecionar realmente e registrar ID/run/digest/expiração. Não declarar aprovação artística sem observar preview.
+## Limites
+Autorização estreita do fluxo CLI revisado em VM hospedada; Remotion, Playwright/Chromium e instalações permanecem bloqueados até preflight completo. Sem E02 benchmark comparativo, B02–B07, áudio, produto ou serviços pagos. E01 apenas smoke B01, não performance. Não alterar workflows ativos, histórico V001/V002 ou pesquisa; propostas em workspace. Se bloqueado, entregar achados e patch revisável.
+Branch lab/V003-reproducible-render; escrever somente results/ e STATUS.json da missão e 12-visual-lab/infrastructure/V003/ (não editar arquivos do orquestrador; adições separadas). PR referenciando #21, sem fechar; aguardar revisão antes de V004.

@@ -20,6 +20,8 @@ jobs:
         run: python3 -B 12-visual-lab/infrastructure/V001/validate_fixtures.py
       - name: Visual Lab V001 unit tests
         run: python3 -B -m unittest discover -s 12-visual-lab/infrastructure/V001/tests -v
+      - name: Visual Lab V002 unit tests
+        run: python3 -B -m unittest discover -s 12-visual-lab/infrastructure/V002/tests -v
       - name: Validate legacy R&D structure
         if: always()
         run: python3 scripts/validate_rd.py

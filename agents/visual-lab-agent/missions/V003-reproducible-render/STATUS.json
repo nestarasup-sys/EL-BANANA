@@ -1,0 +1,13 @@
+{
+  "missionId": "V003",
+  "title": "Render reproduzível em ambiente efêmero e determinismo B01",
+  "issue": 21,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V003-reproducible-render",
+  "fullBenchmarkAllowed": false,
+  "productionImplementationAllowed": false,
+  "engineInstallAllowed": false,
+  "approvedWorkflow": ".github/workflows/lab-b01-preview.yml",
+  "approvedBy": null
+}

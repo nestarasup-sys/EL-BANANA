@@ -19,3 +19,5 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [V001 — Infraestrutura e fixtures experimentais](lab-V001.md), aceite parcial, sem benchmark.
 
 - [R004 — Living Shots, câmera e coreografia](living-shots-R004.md), com ressalvas; contrato v0.3 candidato, não aprovado.
+
+- [V002 — Auditoria e prova independente B01](../agents/visual-lab-agent/missions/V002-rendering-poc/REVIEW.md), aceite parcial; sem engine aprovada.

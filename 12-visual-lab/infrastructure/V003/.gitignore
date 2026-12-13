@@ -1,0 +1,7 @@
+scratch/
+outputs/
+*.mkv
+*.mp4
+*.png
+__pycache__/
+.env*

@@ -1,0 +1,2 @@
+# V003 — infraestrutura
+Orchestrator-preview.json registra a prova independente CairoSVG realizada fora do GitHub. b01_cli_preview.py é rota separada, baseada no adapter V002 e FFmpeg/librsvg preexistente, execução restrita pelo workflow main revisada. Não é engine definitiva nem comparação. [Missão V003](../../../agents/visual-lab-agent/missions/V003-reproducible-render/MISSION.md). Não alterar arquivos do orquestrador sem revisão.
