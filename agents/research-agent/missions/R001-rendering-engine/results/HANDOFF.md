@@ -2,7 +2,7 @@
 Estado: submitted (não accepted). Issue #1 aberta; branch research/R001-rendering-engine. PR de submissão deve referenciar #1, sem usar closing keyword. Base 47f82d5dfd5c1762823e2c0e92b4f4990b3ab6e4. O commit de entrega é identificável pela árvore/aba Files changed da PR; não inserir hash autorreferente impossível no próprio commit. 
  
 ## Recomendação e evidências
-Remotion primeiro PoC (EVD-001–013); custom headless como controle (EVD-030–040,057); Motion Canvas spike headless (EVD-014–022,059); Manim especializado (EVD-023–029,060); Pixi para B03, Three se justificativa (EVD-041–051,058). Não aprovar ADR-0002. 
+Remotion primeiro PoC (EVD-001–013); custom headless como controle (EVD-030–040,058); Motion Canvas spike headless (EVD-014–022,060); Manim especializado (EVD-023–029,061); Pixi para B03, Three se justificativa (EVD-041–051,059). Não aprovar ADR-0002. 
 ## Entregáveis
 EXECUTIVE_SUMMARY.md, TECHNICAL_REPORT.md, EVIDENCE.csv, COMPARISON.csv, LICENSES.md, EXPERIMENT_PLAN.md, HANDOFF.md. Todos na pasta results. 
 ## Testes reais / lacunas
