@@ -1,0 +1,1331 @@
+{
+  "specVersion": "R006-Animation2DLayerSpec-v0.3-candidate",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "caseId": "A2D-R006-01",
+  "title": "O sinal encontra seu lugar",
+  "message": "Uma transferência cuidadosa permite uma confirmação; modelo ilustrativo, não processo industrial.",
+  "fps": 30,
+  "durationInFrames": 540,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "colorSpace": "sRGB",
+    "actionSafeMarginFraction": 0.035
+  },
+  "seed": 709,
+  "seedPolicy": "no random in case; procedural grid regular",
+  "audio": {
+    "status": "absent"
+  },
+  "fontAssets": [],
+  "sequenceId": "seq-signal",
+  "sceneId": "scene-station",
+  "shot": {
+    "shotId": "shot-station",
+    "startFrame": 0,
+    "durationInFrames": 540,
+    "type": "living",
+    "familyDominant": "animation-2d",
+    "familiesSecondary": [
+      "motion-graphics"
+    ],
+    "shotCountPolicy": "auto",
+    "visualDNA": {
+      "style": "mecanismo vetorial arredondado, editorial abstrato",
+      "palette": [
+        "#14212b",
+        "#52798b",
+        "#7ba4b2",
+        "#f4d35e",
+        "#37b6a0"
+      ],
+      "staging": "estação de origem inferior, destino elevado, arco livre",
+      "camera": "pan/zoom modesto; fixed control"
+    }
+  },
+  "objects": [
+    {
+      "objectId": "o-arm",
+      "meaning": "mecanismo articulado persistente"
+    },
+    {
+      "objectId": "o-station",
+      "meaning": "duas plataformas fixas"
+    },
+    {
+      "objectId": "o-signal",
+      "meaning": "mesmo sinal, posição e raio transformam; estado categórico"
+    },
+    {
+      "objectId": "o-confirm",
+      "meaning": "anel decorativo, não dado"
+    }
+  ],
+  "rigs": [
+    {
+      "rigId": "rig-2r",
+      "layerId": "rig",
+      "space": "world",
+      "rootPosition": [
+        720,
+        500
+      ],
+      "rootScale": [
+        1,
+        1
+      ],
+      "rootRotationDeg": 0,
+      "angleConvention": "y-down clockwise positive, local relative, radians internal",
+      "joints": [
+        {
+          "jointId": "shoulder",
+          "parentJointId": null,
+          "pivot": [
+            0,
+            0
+          ],
+          "lengthPx": 220,
+          "limitsDeg": [
+            -150,
+            90
+          ]
+        },
+        {
+          "jointId": "elbow",
+          "parentJointId": "shoulder",
+          "pivot": [
+            220,
+            0
+          ],
+          "lengthPx": 180,
+          "limitsDeg": [
+            20,
+            155
+          ]
+        },
+        {
+          "jointId": "wrist",
+          "parentJointId": "elbow",
+          "pivot": [
+            180,
+            0
+          ],
+          "lengthPx": 0,
+          "kind": "terminal-anchor"
+        }
+      ],
+      "solver": {
+        "type": "analytic-2r",
+        "targetChannel": "rig.target",
+        "bendSign": 1,
+        "unreachablePolicy": "reject_contact_replan",
+        "singularPolicy": "reject_near_sin_zero",
+        "epsilonPx": 0.000001,
+        "minAbsSin": 0.05,
+        "writeChannels": [
+          "shoulder.angle",
+          "elbow.angle"
+        ],
+        "orientationPolicy": "grip counter-rotates to world-down"
+      },
+      "poseTargets": [
+        {
+          "poseId": "rest",
+          "target": [
+            780,
+            720
+          ],
+          "expectedAnglesDeg": [
+            27.411131255870295,
+            111.32368626349793
+          ],
+          "expectedElbowWorld": [
+            915.2997116661538,
+            601.2818968183217
+          ]
+        },
+        {
+          "poseId": "anticipation",
+          "target": [
+            770,
+            700
+          ],
+          "expectedAnglesDeg": [
+            26.123754688717536,
+            118.91986319197403
+          ],
+          "expectedElbowWorld": [
+            917.525922195974,
+            596.8685194510065
+          ]
+        },
+        {
+          "poseId": "approach",
+          "target": [
+            840,
+            580
+          ],
+          "expectedAnglesDeg": [
+            -20.865449535647436,
+            139.25094562252963
+          ],
+          "expectedElbowWorld": [
+            925.5722733624832,
+            421.64158995627525
+          ]
+        },
+        {
+          "poseId": "grasp",
+          "target": [
+            920,
+            620
+          ],
+          "expectedAnglesDeg": [
+            -15.722386809643435,
+            109.4712206344907
+          ],
+          "expectedElbowWorld": [
+            931.7689074558449,
+            440.38515424025843
+          ]
+        },
+        {
+          "poseId": "arc-high",
+          "target": [
+            950,
+            320
+          ],
+          "expectedAnglesDeg": [
+            -76.02168343644308,
+            86.74280383898812
+          ],
+          "expectedElbowWorld": [
+            773.1420279343758,
+            286.5148134717024
+          ]
+        },
+        {
+          "poseId": "arc-low",
+          "target": [
+            950,
+            390
+          ],
+          "expectedAnglesDeg": [
+            -69.33481706952489,
+            101.507426615366
+          ],
+          "expectedElbowWorld": [
+            797.639393686615,
+            294.155095890195
+          ]
+        },
+        {
+          "poseId": "deposit",
+          "target": [
+            1060,
+            440
+          ],
+          "expectedAnglesDeg": [
+            -37.13579365387509,
+            60.99745397332927
+          ],
+          "expectedElbowWorld": [
+            895.3855265494019,
+            367.1846504466104
+          ]
+        },
+        {
+          "poseId": "retract-waypoint",
+          "target": [
+            900,
+            380
+          ],
+          "expectedAnglesDeg": [
+            -82.40872072977766,
+            115.42269602798703
+          ],
+          "expectedElbowWorld": [
+            749.0632144705274,
+            281.9281550391245
+          ]
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "beatId": "b01",
+      "startFrame": 0,
+      "endFrame": 90,
+      "intent": "Estabelecer a estação e a intenção",
+      "focusLayerId": "rig",
+      "handoff": "sensor antecipa; sinal repousa"
+    },
+    {
+      "beatId": "b02",
+      "startFrame": 90,
+      "endFrame": 180,
+      "intent": "Alcançar e estabelecer contato",
+      "focusLayerId": "rig",
+      "handoff": "approach via waypoint f120; grip closes f150; support remains"
+    },
+    {
+      "beatId": "b03",
+      "startFrame": 180,
+      "endFrame": 300,
+      "intent": "Transferir sinal pela trajetória",
+      "focusLayerId": "signal",
+      "handoff": "wrist e âncora coincidem"
+    },
+    {
+      "beatId": "b04",
+      "startFrame": 300,
+      "endFrame": 390,
+      "intent": "Depositar, liberar, transformar",
+      "focusLayerId": "signal",
+      "handoff": "release before retract via waypoint f360; morph and confirmation"
+    },
+    {
+      "beatId": "b05",
+      "startFrame": 390,
+      "endFrame": 540,
+      "intent": "Confirmar consequência e repousar",
+      "focusLayerId": "signal",
+      "handoff": "sensor settle até f419; pausa [420,540)"
+    }
+  ],
+  "layers": [
+    {
+      "layerId": "bg",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "screen",
+      "zIndex": 0,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "rect",
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "fill": "#14212b"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "grid",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 1,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "dot-grid",
+        "bounds": [
+          -300,
+          -300,
+          2520,
+          1680
+        ],
+        "step": 90,
+        "radius": 2,
+        "fill": "#36515d",
+        "depthFactor": 0.35
+      },
+      "base": {}
+    },
+    {
+      "layerId": "stands",
+      "objectId": "o-station",
+      "family": "animation-2d",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 10,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "two-platforms",
+        "platforms": [
+          {
+            "id": "source",
+            "centerX": 920,
+            "topY": 680,
+            "width": 100,
+            "height": 24
+          },
+          {
+            "id": "destination",
+            "centerX": 1060,
+            "topY": 500,
+            "width": 100,
+            "height": 24
+          }
+        ],
+        "fill": "#426576"
+      },
+      "base": {}
+    },
+    {
+      "layerId": "rig",
+      "objectId": "o-arm",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 20,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "articulated-mechanism",
+        "rigId": "rig-2r",
+        "baseHousing": {
+          "bounds": [
+            650,
+            480,
+            90,
+            340
+          ],
+          "cornerRadius": 45,
+          "fill": "#52798b"
+        },
+        "boneStyle": {
+          "width": 46,
+          "cap": "round",
+          "fill": "#7ba4b2"
+        },
+        "jointStyle": {
+          "radius": 25,
+          "fill": "#e6efe9"
+        },
+        "gripStyle": {
+          "anchor": "wrist",
+          "orientation": "world-down",
+          "width": 48,
+          "openGap": 44,
+          "closedGap": 18,
+          "stroke": 8,
+          "anchorDefinition": "wrist at signal top; visual overlap at gripper permitted, not a collision-free physical model",
+          "visualEnvelopeRadiusPx": 25
+        },
+        "sensorStyle": {
+          "center": [
+            680,
+            535
+          ],
+          "radius": 14,
+          "indicatorLength": 26
+        }
+      },
+      "base": {
+        "target": [
+          780,
+          720
+        ],
+        "grip": "open",
+        "sensorDeg": 0
+      }
+    },
+    {
+      "layerId": "signal",
+      "objectId": "o-signal",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 21,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "rounded-rect",
+        "anchor": "top-center",
+        "width": 64,
+        "height": 60,
+        "fillByState": {
+          "inactive": "#f4d35e",
+          "active": "#37b6a0"
+        },
+        "gripAnchorLocal": [
+          0,
+          0
+        ]
+      },
+      "base": {
+        "cornerRadius": 8,
+        "state": "inactive"
+      }
+    },
+    {
+      "layerId": "confirm",
+      "objectId": "o-confirm",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 15,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": {
+        "type": "ring",
+        "center": [
+          1060,
+          470
+        ],
+        "radius": 62,
+        "stroke": 4,
+        "fill": "none",
+        "color": "#37b6a0"
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "cam",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "camera",
+      "space": "logical",
+      "zIndex": -1,
+      "startFrame": 0,
+      "endFrame": 540,
+      "geometry": null,
+      "base": {
+        "center": [
+          960,
+          540
+        ],
+        "zoom": 1,
+        "thetaDeg": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "eventId": "e-open",
+      "frame": 0,
+      "anchorFrame": 0,
+      "after": []
+    },
+    {
+      "eventId": "e-anticipate",
+      "frame": 30,
+      "derive": {
+        "eventId": "e-open",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-open",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-reach",
+      "frame": 90,
+      "derive": {
+        "eventId": "e-anticipate",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-anticipate",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-approach-waypoint",
+      "frame": 120,
+      "derive": {
+        "eventId": "e-reach",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-reach",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-grasp",
+      "frame": 150,
+      "derive": {
+        "eventId": "e-reach",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-reach",
+          "minOffsetFrames": 60
+        },
+        {
+          "eventId": "e-approach-waypoint",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-lift",
+      "frame": 180,
+      "derive": {
+        "eventId": "e-grasp",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-grasp",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-arc",
+      "frame": 240,
+      "derive": {
+        "eventId": "e-lift",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-lift",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-place",
+      "frame": 300,
+      "derive": {
+        "eventId": "e-arc",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-arc",
+          "minOffsetFrames": 60
+        }
+      ]
+    },
+    {
+      "eventId": "e-release",
+      "frame": 330,
+      "derive": {
+        "eventId": "e-place",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-place",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-active",
+      "frame": 360,
+      "derive": {
+        "eventId": "e-release",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-release",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-retract-waypoint",
+      "frame": 360,
+      "derive": {
+        "eventId": "e-release",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-release",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-settle",
+      "frame": 390,
+      "derive": {
+        "eventId": "e-active",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-active",
+          "minOffsetFrames": 30
+        },
+        {
+          "eventId": "e-retract-waypoint",
+          "minOffsetFrames": 30
+        }
+      ]
+    },
+    {
+      "eventId": "e-rest",
+      "frame": 420,
+      "derive": {
+        "eventId": "e-settle",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-settle",
+          "minOffsetFrames": 30
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "a-anticipate",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 30,
+      "endFrame": 60,
+      "from": [
+        780,
+        720
+      ],
+      "to": [
+        770,
+        700
+      ],
+      "eventId": "e-anticipate",
+      "trigger": {
+        "eventId": "e-anticipate",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-sensor-cue",
+      "layerId": "rig",
+      "property": "sensorDeg",
+      "startFrame": 30,
+      "endFrame": 60,
+      "from": 0,
+      "to": 25,
+      "eventId": "e-anticipate",
+      "trigger": {
+        "eventId": "e-anticipate",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-reach",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 90,
+      "endFrame": 120,
+      "from": [
+        770,
+        700
+      ],
+      "to": [
+        840,
+        580
+      ],
+      "eventId": "e-reach",
+      "trigger": {
+        "eventId": "e-reach",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-reach-final",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 120,
+      "endFrame": 150,
+      "from": [
+        840,
+        580
+      ],
+      "to": [
+        920,
+        620
+      ],
+      "eventId": "e-approach-waypoint",
+      "trigger": {
+        "eventId": "e-approach-waypoint",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-grasp",
+      "layerId": "rig",
+      "property": "grip",
+      "startFrame": 150,
+      "endFrame": 151,
+      "from": "open",
+      "to": "closed",
+      "eventId": "e-grasp",
+      "trigger": {
+        "eventId": "e-grasp",
+        "offsetFrames": 0
+      },
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-cam-pan",
+      "layerId": "cam",
+      "property": "center",
+      "startFrame": 180,
+      "endFrame": 240,
+      "from": [
+        960,
+        540
+      ],
+      "to": [
+        1000,
+        520
+      ],
+      "eventId": "e-lift",
+      "trigger": {
+        "eventId": "e-lift",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-cam-zoom",
+      "layerId": "cam",
+      "property": "zoom",
+      "startFrame": 180,
+      "endFrame": 240,
+      "from": 1,
+      "to": 1.08,
+      "eventId": "e-lift",
+      "trigger": {
+        "eventId": "e-lift",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-lift",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 180,
+      "endFrame": 240,
+      "from": [
+        920,
+        620
+      ],
+      "to": [
+        950,
+        320
+      ],
+      "eventId": "e-lift",
+      "trigger": {
+        "eventId": "e-lift",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-place",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 240,
+      "endFrame": 300,
+      "from": [
+        950,
+        320
+      ],
+      "to": [
+        1060,
+        440
+      ],
+      "eventId": "e-arc",
+      "trigger": {
+        "eventId": "e-arc",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-cam-back",
+      "layerId": "cam",
+      "property": "center",
+      "startFrame": 330,
+      "endFrame": 390,
+      "from": [
+        1000,
+        520
+      ],
+      "to": [
+        960,
+        540
+      ],
+      "eventId": "e-release",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-cam-unzoom",
+      "layerId": "cam",
+      "property": "zoom",
+      "startFrame": 330,
+      "endFrame": 390,
+      "from": 1.08,
+      "to": 1,
+      "eventId": "e-release",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-morph",
+      "layerId": "signal",
+      "property": "cornerRadius",
+      "startFrame": 330,
+      "endFrame": 360,
+      "from": 8,
+      "to": 30,
+      "eventId": "e-release",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-release",
+      "layerId": "rig",
+      "property": "grip",
+      "startFrame": 330,
+      "endFrame": 331,
+      "from": "closed",
+      "to": "open",
+      "eventId": "e-release",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      },
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-retract",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 330,
+      "endFrame": 360,
+      "from": [
+        1060,
+        440
+      ],
+      "to": [
+        900,
+        380
+      ],
+      "eventId": "e-release",
+      "trigger": {
+        "eventId": "e-release",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-active",
+      "layerId": "signal",
+      "property": "state",
+      "startFrame": 360,
+      "endFrame": 361,
+      "from": "inactive",
+      "to": "active",
+      "eventId": "e-active",
+      "trigger": {
+        "eventId": "e-active",
+        "offsetFrames": 0
+      },
+      "curve": "step",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-confirm-on",
+      "layerId": "confirm",
+      "property": "alpha",
+      "startFrame": 360,
+      "endFrame": 375,
+      "from": 0,
+      "to": 0.45,
+      "eventId": "e-active",
+      "trigger": {
+        "eventId": "e-active",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-retract-final",
+      "layerId": "rig",
+      "property": "target",
+      "startFrame": 360,
+      "endFrame": 390,
+      "from": [
+        900,
+        380
+      ],
+      "to": [
+        780,
+        720
+      ],
+      "eventId": "e-retract-waypoint",
+      "trigger": {
+        "eventId": "e-retract-waypoint",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-confirm-off",
+      "layerId": "confirm",
+      "property": "alpha",
+      "startFrame": 375,
+      "endFrame": 390,
+      "from": 0.45,
+      "to": 0,
+      "eventId": "e-active",
+      "trigger": {
+        "eventId": "e-active",
+        "offsetFrames": 15
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    },
+    {
+      "actionId": "a-sensor-settle",
+      "layerId": "rig",
+      "property": "sensorDeg",
+      "startFrame": 390,
+      "endFrame": 420,
+      "from": 25,
+      "to": 0,
+      "eventId": "e-settle",
+      "trigger": {
+        "eventId": "e-settle",
+        "offsetFrames": 0
+      },
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold"
+    }
+  ],
+  "attachments": [
+    {
+      "attachmentId": "signal-on-source",
+      "objectId": "o-signal",
+      "startFrame": 0,
+      "endFrame": 150,
+      "owner": "world",
+      "anchorWorld": [
+        920,
+        620
+      ]
+    },
+    {
+      "attachmentId": "signal-in-grip",
+      "objectId": "o-signal",
+      "startFrame": 150,
+      "endFrame": 330,
+      "owner": "rig",
+      "jointId": "wrist",
+      "offsetWorld": [
+        0,
+        0
+      ]
+    },
+    {
+      "attachmentId": "signal-on-destination",
+      "objectId": "o-signal",
+      "startFrame": 330,
+      "endFrame": 540,
+      "owner": "world",
+      "anchorWorld": [
+        1060,
+        440
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "contactId": "grip",
+      "startFrame": 150,
+      "endFrame": 330,
+      "anchorA": "rig.wrist",
+      "anchorB": "signal.top",
+      "tolerancePx": 0.000001
+    },
+    {
+      "contactId": "source-support",
+      "startFrame": 0,
+      "endFrame": 180,
+      "anchorA": "signal.bottom",
+      "anchorB": "stands.source.top",
+      "tolerancePx": 0.000001
+    },
+    {
+      "contactId": "destination-support",
+      "startFrame": 300,
+      "endFrame": 540,
+      "anchorA": "signal.bottom",
+      "anchorB": "stands.destination.top",
+      "tolerancePx": 0.000001
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "V0",
+      "description": "arco alto e câmera motivada",
+      "removeActionIds": [],
+      "actionOverrides": []
+    },
+    {
+      "variantId": "V1",
+      "description": "câmera fixa, mesma coreografia",
+      "removeActionIds": [
+        "a-cam-pan",
+        "a-cam-zoom",
+        "a-cam-back",
+        "a-cam-unzoom"
+      ],
+      "actionOverrides": []
+    },
+    {
+      "variantId": "V2",
+      "description": "arco baixo, mesma câmera e endpoints",
+      "removeActionIds": [],
+      "actionOverrides": [
+        {
+          "actionId": "a-lift",
+          "to": [
+            950,
+            390
+          ]
+        },
+        {
+          "actionId": "a-place",
+          "from": [
+            950,
+            390
+          ]
+        }
+      ]
+    }
+  ],
+  "semanticConstraints": [
+    {
+      "eventId": "e-grasp",
+      "expected": {
+        "grip": "closed",
+        "signalTop": [
+          920,
+          620
+        ]
+      }
+    },
+    {
+      "eventId": "e-place",
+      "expected": {
+        "grip": "closed",
+        "signalTop": [
+          1060,
+          440
+        ]
+      }
+    },
+    {
+      "eventId": "e-release",
+      "expected": {
+        "grip": "open",
+        "signalTop": [
+          1060,
+          440
+        ]
+      }
+    },
+    {
+      "eventId": "e-active",
+      "expected": {
+        "grip": "open",
+        "signalTop": [
+          1060,
+          440
+        ],
+        "cornerRadius": 30,
+        "state": "active"
+      }
+    }
+  ],
+  "plannedChecks": {
+    "pauseInterval": [
+      420,
+      540
+    ],
+    "expectedShotCount": 1,
+    "expectedCutCount": 0,
+    "criticalFrames": [
+      0,
+      29,
+      30,
+      59,
+      60,
+      89,
+      90,
+      119,
+      120,
+      149,
+      150,
+      179,
+      180,
+      239,
+      240,
+      299,
+      300,
+      329,
+      330,
+      359,
+      360,
+      374,
+      375,
+      389,
+      390,
+      419,
+      420,
+      539
+    ],
+    "visibilityStatus": "planned_not_verified",
+    "geometryStatus": "analytical_only",
+    "dataReview": {
+      "status": "checked_data_only",
+      "samplesPerVariant": 540,
+      "variantStats": [
+        {
+          "variant": "V0",
+          "maxErr": 1.6077746776921858e-13,
+          "contactErr": 1.1368683772161603e-13,
+          "minSin": 0.5899790695210937,
+          "minQ1": -82.40872072977766,
+          "maxQ1": 27.411131255870295,
+          "minQ2": 60.99745397332927,
+          "maxQ2": 143.84447707510552,
+          "maxStep": 8.199260781543728,
+          "peak": 5,
+          "actions": 19,
+          "minPlatformClearance": 4.292448998360488,
+          "maxSignalOverlap": 0,
+          "maxSeam": 1.1368683772161603e-13
+        },
+        {
+          "variant": "V1",
+          "maxErr": 1.6077746776921858e-13,
+          "contactErr": 1.1368683772161603e-13,
+          "minSin": 0.5899790695210937,
+          "minQ1": -82.40872072977766,
+          "maxQ1": 27.411131255870295,
+          "minQ2": 60.99745397332927,
+          "maxQ2": 143.84447707510552,
+          "maxStep": 8.199260781543728,
+          "peak": 3,
+          "actions": 15,
+          "minPlatformClearance": 4.292448998360488,
+          "maxSignalOverlap": 0,
+          "maxSeam": 1.1368683772161603e-13
+        },
+        {
+          "variant": "V2",
+          "maxErr": 1.6077746776921858e-13,
+          "contactErr": 1.1368683772161603e-13,
+          "minSin": 0.5899790695210937,
+          "minQ1": -82.40872072977766,
+          "maxQ1": 27.411131255870295,
+          "minQ2": 60.99745397332927,
+          "maxQ2": 143.84447707510552,
+          "maxStep": 8.199260781543728,
+          "peak": 5,
+          "actions": 19,
+          "minPlatformClearance": 4.292448998360488,
+          "maxSignalOverlap": 0,
+          "maxSeam": 1.1368683772161603e-13
+        }
+      ],
+      "limits": "point IK; capsule radius25 vs two platform rectangles; signal AABB vs platforms; attachment seams; no collision test for housing/grip/signal interactions, between-frame sweep or raster"
+    }
+  },
+  "evidenceIds": [
+    "EVD-R006-001",
+    "EVD-R006-002",
+    "EVD-R006-003",
+    "EVD-R006-007",
+    "EVD-R006-008",
+    "EVD-R006-012",
+    "EVD-R006-013",
+    "EVD-R006-014",
+    "EVD-R006-015",
+    "EVD-R006-019",
+    "EVD-R006-022",
+    "EVD-R006-024",
+    "EVD-R006-025",
+    "EVD-R006-026",
+    "EVD-R006-028",
+    "EVD-R006-029",
+    "EVD-R006-030",
+    "EVD-R006-031"
+  ]
+}

@@ -1,2 +1,2 @@
 # Resultados R006
-Aguardando execução. Nenhum relatório, render ou benchmark desta missão realizado.
+Onze entregáveis submetidos à revisão. Manifesto proposed/not_rendered. Conferências analíticas de dados, nenhum render/engine/benchmark/LAB executado. Ver HANDOFF.md.
