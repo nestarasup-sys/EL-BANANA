@@ -1,5 +1,5 @@
 # Handoff R002
-Estado: submitted | review pending | Issue #10 (aberta) | branch research/R002-animation-principles. Base main 3c57474bca0f2e8e09f9e10add7a301c9075d85a. PR a registrar após abertura; não fechar issue nem merge. 
+Estado: submitted | review pending | Issue #10 (aberta) | branch research/R002-animation-principles. Base main 3c57474bca0f2e8e09f9e10add7a301c9075d85a. PR de revisão: https://github.com/nestarasup-sys/EL-BANANA/pull/11. Commit do dossiê submetido: 7bf57528853c7b1fa5449b8cd08e8eeb614e98fa. Este handoff registra a PR em commit posterior. Não fechar issue nem merge. 
 ## Achados
 12 princípios contextualizados; diferença histórica de 11 itens em Lasseter e 12 na tradição pedagógica (EVD-R002-001–014). Curvas e física por frame (015–018), texto e dados íntegros (019–022,025–026), atenção não reduzida a saliência (023–024), conforto (027–028), requisitos v0.2 (030–032). Gramática e catálogo são inferências, não desempenho comprovado (033–038).
 ## Entregáveis
