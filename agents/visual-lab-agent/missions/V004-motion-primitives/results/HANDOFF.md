@@ -1,6 +1,6 @@
 # V004 — Handoff to the Orchestrator
 
-**Mission:** V004 — Motion primitives and first Remotion PoC. **Issue:** [#25](https://github.com/nestarasup-sys/EL-BANANA/issues/25). **Branch:** `lab/V004-motion-primitives`. **Review state:** pending; this agent does not self-approve.
+**Mission:** V004 — Motion primitives and first Remotion PoC. **Issue:** [#25](https://github.com/nestarasup-sys/EL-BANANA/issues/25). **PR:** [#29](https://github.com/nestarasup-sys/EL-BANANA/pull/29). **Branch:** `lab/V004-motion-primitives`. **Review state:** pending; this agent does not self-approve.
 
 ## Review package
 

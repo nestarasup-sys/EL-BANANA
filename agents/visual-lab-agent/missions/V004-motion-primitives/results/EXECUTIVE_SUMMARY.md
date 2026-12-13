@@ -1,6 +1,6 @@
 # V004 — Executive summary
 
-**Status:** submitted; Orchestrator review pending. **Issue:** #25. **Branch:** `lab/V004-motion-primitives`.
+**Status:** submitted; Orchestrator review pending. **Issue:** [#25](https://github.com/nestarasup-sys/EL-BANANA/issues/25). **PR:** [#29](https://github.com/nestarasup-sys/EL-BANANA/pull/29). **Branch:** `lab/V004-motion-primitives`.
 
 ## Delivered
 

@@ -1,6 +1,6 @@
 # V004 results
 
-Mission V004 was submitted for Orchestrator review. The eight required artifacts are:
+Mission V004 was submitted for Orchestrator review via [PR #29](https://github.com/nestarasup-sys/EL-BANANA/pull/29), linked to [Issue #25](https://github.com/nestarasup-sys/EL-BANANA/issues/25). The eight required artifacts are:
 
 1. [Executive summary](EXECUTIVE_SUMMARY.md)
 2. [Primitive catalog](PRIMITIVE_CATALOG.md)
