@@ -1,0 +1,28 @@
+{
+  "name": "el-banana-v004-motion-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "description": "Disposable experimental motion primitive and Remotion proof of concept",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/motion.test.ts src/studies.test.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.tsx V004Motion outputs/v004-motion.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "hash:state": "node --experimental-strip-types scripts/state-hash.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}

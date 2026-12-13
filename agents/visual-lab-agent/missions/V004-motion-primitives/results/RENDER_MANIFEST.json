@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "mission": "V004",
+  "renderStatus": "not_run",
+  "branch": "lab/V004-motion-primitives",
+  "issue": 25,
+  "composition": {
+    "id": "V004Motion",
+    "source": "12-visual-lab/infrastructure/V004/src/Root.tsx",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "durationFrames": 360,
+    "durationSeconds": 12,
+    "audio": false,
+    "externalFontFiles": false,
+    "liveShot": {
+      "globalStartFrame": 120,
+      "durationFrames": 180,
+      "durationSeconds": 6,
+      "beats": [
+        { "localFrames": "[0,60)", "focus": "packet" },
+        { "localFrames": "[60,120)", "focus": "route" },
+        { "localFrames": "[120,180)", "focus": "destination" }
+      ],
+      "arrivalEventLocalFrame": 120,
+      "restFromLocalFrame": 160
+    },
+    "timeline": [
+      { "frames": "[0,30)", "shot": "weight-anticipation" },
+      { "frames": "[30,60)", "shot": "reaction-settle" },
+      { "frames": "[60,90)", "shot": "parallax-layers" },
+      { "frames": "[90,120)", "shot": "compatible-morph" },
+      { "frames": "[120,300)", "shot": "layered-choreography" },
+      { "frames": "[300,360)", "shot": "resolution-hold" }
+    ]
+  },
+  "environment": {
+    "os": "Windows personal host",
+    "node": "v24.22.3",
+    "npm": "12.2.2",
+    "python": "3.12.10",
+    "ffmpeg": "available, not used for V004 media",
+    "ffprobe": "available, not used for V004 media",
+    "docker": "not available",
+    "podman": "not available",
+    "attachedDisposableRunner": false,
+    "nodeModulesInstalled": false,
+    "remotionBrowserInstalled": false
+  },
+  "stateVerification": {
+    "status": "passed",
+    "framesEvaluated": 360,
+    "orders": ["sequential", "reverse", "permuted-random-access", "fresh-process"],
+    "hashAlgorithm": "SHA-256 over JSON-serialized state only",
+    "timelineStateSha256": "419f74c06127958d19d991218361aba96f6af829486424f0a03eb4daab2fc7f3",
+    "pixelHash": null,
+    "pixelHashStatus": "not_computed",
+    "perShotStateSha256": {
+      "weight-anticipation": "da7fdee9873187d2a8f7d049abfb71d261253a49b5f7a26f4a7fdcc42964f2ee",
+      "reaction-settle": "4db8e9349f8f728adf88765949b51f469b8a7a56d79e6c6be1884716e7fda08c",
+      "parallax-layers": "016b1f4c37d115206a0eb3237a2ac7f0c26653e5c0e6c4cc238d836fd8940b38",
+      "compatible-morph": "156b3f3d6bc2db53d168a2663eebf842ad773172ea459b76c340fb8525911302",
+      "layered-choreography": "0fd4b3ef0810e6dc679bce4d8a12b58bf71164091167107abfc8d0121bfd33e3",
+      "resolution-hold": "7fd332ae0d0bba47debda8df556d1c357b4b1eaf07595e292ebbe0bb433ce187"
+    }
+  },
+  "mediaValidation": {
+    "status": "not_run",
+    "expectedVideo": "outputs/v004-motion.mp4",
+    "expectedKeyframes": [
+      "outputs/frames/frame-001.png",
+      "outputs/frames/frame-002.png",
+      "outputs/frames/frame-003.png"
+    ],
+    "expectedContactSheet": "outputs/contact-sheet.png",
+    "expectedFrameCount": 360,
+    "expectedDurationSeconds": 12,
+    "expectedDimensions": "640x360",
+    "expectedFps": 30,
+    "ffprobe": null,
+    "decodedFrames": null,
+    "videoSha256": null,
+    "visualReview": "not_observed",
+    "reason": "No disposable isolated executor is attached. Docker and Podman are unavailable on the Windows personal host; the Remotion workflow proposal is inactive. No host-side Remotion installation or media render was attempted."
+  },
+  "testEvidence": {
+    "nodeTests": { "passed": 19, "failed": 0, "exitCode": 0 },
+    "pythonValidatorUnitTests": { "passed": 7, "failed": 0, "exitCode": 0, "fixture": "synthetic files and mocked ffprobe/ffmpeg responses; not media evidence" }
+  },
+  "outputs": [],
+  "inactiveWorkflowProposal": "12-visual-lab/infrastructure/V004/render-proposal.yml"
+}
