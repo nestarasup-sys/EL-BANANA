@@ -4,12 +4,16 @@
   "agent": "research-agent",
   "gate": "G1",
   "issue": 19,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
   "smokeTestsAllowed": false,
   "deliveryBranch": "research/R005-kinetic-typography",
   "deliverableDirectory": "results",
-  "approvedBy": null
+  "approvedBy": "orquestrador geral",
+  "reviewDate": "2026-12-13",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 22,
+  "reviewedHead": "dc38dcd545279151adfe67ec04e4020a21ae12bc"
 }

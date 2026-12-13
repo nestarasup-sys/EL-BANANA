@@ -1,0 +1,15 @@
+{
+  "missionId": "R006",
+  "title": "Animação 2D avançada e direção procedural",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 24,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false,
+  "deliveryBranch": "research/R006-animation-2d",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}

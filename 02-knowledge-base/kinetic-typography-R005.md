@@ -1,0 +1,8 @@
+# R005 — conhecimento curado: tipografia cinética
+Status: pesquisa documental aceita com ressalvas. [Auditoria](../agents/research-agent/missions/R005-kinetic-typography/REVIEW.md).
+- [Gramática](../agents/research-agent/missions/R005-kinetic-typography/results/TYPOGRAPHY_GRAMMAR.md), [38 técnicas](../agents/research-agent/missions/R005-kinetic-typography/results/TECHNIQUES.csv).
+- [Fontes e shaping PT-BR](../agents/research-agent/missions/R005-kinetic-typography/results/FONTS_AND_SHAPING.md): Inter 4.1 candidata inicial, Source Sans 3 3.052R controle; OFL 1.1. Arquivos e shaping pendentes.
+- [TypographicLayerSpec candidato](../agents/research-agent/missions/R005-kinetic-typography/results/TYPOGRAPHIC_LAYER_SPEC.md), [caso 450f](../agents/research-agent/missions/R005-kinetic-typography/results/TYPOGRAPHY_CASE.md) e [JSON](../agents/research-agent/missions/R005-kinetic-typography/results/TYPOGRAPHY_CASE.json).
+- [QA/LAB-001](../agents/research-agent/missions/R005-kinetic-typography/results/QA_AND_LAB_PROTOCOLS.md), [evidências](../agents/research-agent/missions/R005-kinetic-typography/results/EVIDENCE.csv).
+## Aplicação
+Preservar string semântica e raw, NFC e mapeamento; shape run contextual antes de motion, não animar code units arbitrariamente. Animar maior unidade adequada, usar máscaras quando fragmentação ameaça marcas/ligaduras. Layout e baseline estáveis, métricas de tinta distintas de advance. Reservar exposição íntegra com foco e repouso, sem taxa universal. Texto dominante/secundário/híbrido por intenção. Fontes exatas e hashes, no fallback não aprovado, validação visual PT-BR. Candidatos não são schema aceito, legibilidade medida ou engine escolhida. Uso pessoal conforme ADR-0007; sem estudo comercial adicional.
