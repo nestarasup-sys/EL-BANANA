@@ -10,8 +10,10 @@ Contratos completos, skills experimentadas, design system curado, estudos LAB-00
 ## G4 — MVP
 Engine, timeline hierárquica, direção dinâmica, três famílias, primitivas, Visual DNA, montagem, áudio, QA. Demonstrar 60s com quantidade decidida pela narrativa, planos vivos e cortes rápidos, MP4 reproduzível. Caso separado de 25 planos se explicitamente solicitado.
 ## G5 — Evolução
-Escalar duração, complexidade, densidade e quantidade opcional de planos; custos e performance; avaliar SaaS/UI e licença. Não antecipar.
+Escalar duração, complexidade, densidade e quantidade opcional de planos; custos e performance; avaliar interface e conveniência para uso pessoal. Não antecipar.
 Cada entrega exige evidência, critérios e testes. Nenhuma estimativa é promessa.
 
 ## Estado G2
 V001 aceita com ressalvas. V002 aceita parcialmente; prova independente do orquestrador B01 renderizada. V003 liberada para reprodução em runner efêmero; G2 não fechado.
+
+Finalidade aprovada: uso pessoal (ADR-0007). Não planejar comercialização, SaaS ou análise jurídica extensa. Remotion elegível à licença individual; decisão da engine ainda técnica. Missões ativas preservadas.

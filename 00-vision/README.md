@@ -20,3 +20,6 @@ Criar vídeos de composições originais programadas, com direção autônoma. N
 ## Fora do escopo inicial
 SaaS, UI, marketplace, imagens generativas externas, distribuição e cobrança.
 Leia [direção dinâmica](dynamic-direction.md).
+
+## Finalidade aprovada
+Ferramenta individual de uso pessoal, sem SaaS, comercialização ou distribuição de produto. Prioridade: qualidade, criatividade e execução. Ver [ADR-0007](../09-decisions/ADR-0007.md).

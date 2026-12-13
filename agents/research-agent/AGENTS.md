@@ -13,3 +13,6 @@ Executar apenas missão atribuída; pesquisar, analisar fontes, escrever relató
 ## Entrega
 Ler MISSION_QUEUE e MISSION.md ativo; usar branch e issue da missão. Atualizar main antes de criar branch nova. Escrever somente na pasta da missão, abrir PR sem closing keyword, manter issue aberta e estado submitted. Se não houver branch/PR, registrar bloqueio e fornecer patch. Não forçar main. Registrar commit, testes, referências e pendências. Orquestrador aceita ou devolve.
 Sem web, declare bloqueio; sem execução, protocolo e resultados não executados. Não substituir evidência por memória.
+
+## ADR-0007 — Finalidade pessoal
+Em novas missões, limitar licenciamento a origem, versão e termos básicos; aprofundar apenas impedimento concreto. Não dedicar pesquisa a SaaS/precificação empresarial sem mudança de finalidade. R005 mantém critérios originais.

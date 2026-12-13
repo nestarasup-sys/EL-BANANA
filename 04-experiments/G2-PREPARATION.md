@@ -16,3 +16,6 @@ V001 liberada ao Visual Lab Agent: agents/visual-lab-agent/missions/V001-lab-set
 
 ## V002 / V003
 V002 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V002-rendering-poc/REVIEW.md). Prova independente CairoSVG/FFmpeg 150f/5s verificada, sem engine definitiva. [V003](../agents/visual-lab-agent/missions/V003-reproducible-render/MISSION.md) reproduz B01 no runner hospedado via fluxo CLI revisado. G2 e licença comercial pendentes.
+
+## Atualização ADR-0007
+Uso exclusivamente pessoal informado pelo proprietário. A pendência de elegibilidade individual Remotion da V002 está resolvida (licença tag v4.0.549: https://github.com/remotion-dev/remotion/blob/v4.0.549/LICENSE.md). Licenciamento comercial/SaaS fora de escopo. Registrar licença/origem básica de ferramentas e ativos, aprofundar somente impedimentos concretos. V003 segue sem alteração; próximos PoCs podem incluir Remotion após autorização técnica proporcional. Não confundir elegibilidade com instalação, render ou escolha da engine.

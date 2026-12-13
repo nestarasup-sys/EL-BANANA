@@ -11,3 +11,6 @@ Visual code-only; imagens/vídeos externos proibidos, fontes/áudio licenciados 
 
 ## Git e entrega
 Atualizar main antes de iniciar, branch e issue definidas na missão. Mudanças apenas nos caminhos permitidos; não forçar push, não alterar trabalho de outros agentes, não autoaprovar ou fazer merge. Binários em artifacts temporários, não Git. Logs sanitizados, manifests e checksums versionados. Submeter PR com refs à issue (sem closing keyword), status submitted ou blocked, handoff e evidências. Se não houver ferramenta/execução, documentar e entregar o possível; não simular sucesso.
+
+## Simplificação ADR-0007
+Para missões futuras, registrar versão/origem/licença básica, sem estudos comerciais ou confirmação redundante de operador. Remotion elegível ao uso pessoal declarado. Preflight proporcional ao risco; dependências e execução somente no escopo autorizado. Manter segurança técnica, reprodução e QA. V003 não muda.

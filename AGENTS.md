@@ -30,4 +30,7 @@ Mudanças pequenas e verificáveis; não sobrescrever trabalho existente. Regist
 Contagem automática por padrão; não impor quotas de família nem cortes artificiais. Sequências/cenas/planos/visual beats/camadas; planos vivos com ações simultâneas, hierarquia, câmera e continuidade de objetos. Frequência de cortes e densidade interna são independentes. Pausas motivadas são válidas. Validar foco e intervalos de beats/camadas; inspecionar vídeo em movimento. Ver 00-vision/dynamic-direction.md e ADR-0005. Preservar R001 aceita com ressalvas; seu protocolo e fixture v0.1 não mudam. Não executar missões futuras nem render de produção antes de autorização/gates.
 
 ## Coordenação operacional
-Research Agent R002 e Visual Lab Agent V001 podem trabalhar em paralelo, uma missão por agente, branches e diretórios separados. Ver agents/COORDINATION.md. V001 autoriza preparação e smoke técnico limitado, não instalação de engines, benchmark completo ou produto. Não alterar workflows ativos sem aprovação específica.
+Research Agent e Visual Lab Agent podem trabalhar em paralelo, uma missão por agente, branches e diretórios separados. Ver agents/COORDINATION.md para o estado corrente. Não alterar workflows ativos sem aprovação específica.
+
+## Uso pessoal — ADR-0007
+Projeto exclusivamente de uso pessoal do proprietário. Licenças: registro básico de origem/versão e respeito a termos aplicáveis; não exigir análise comercial/SaaS ou comprovação redundante de categoria individual. Remotion gratuito para o uso pessoal declarado. Priorizar experimentação e qualidade; manter controles técnicos essenciais e evitar burocracia. Missões ativas R005/V003 não mudam; novas autorizações proporcionais ao risco.

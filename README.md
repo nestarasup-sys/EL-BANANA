@@ -2,6 +2,8 @@
 
 Diretor audiovisual autônomo: vídeo visualmente 100% produzido por código, com direção narrativa e artística, não preenchimento de templates.
 
+**Finalidade: uso pessoal do proprietário.** Sem SaaS ou produto comercial. [ADR-0007](09-decisions/ADR-0007.md).
+
 **Fase atual: Discovery e R&D.** Remotion é hipótese, não escolha definitiva. Nenhuma engine funcional implementada.
 
 ## Meta atual (v0.2)
@@ -19,4 +21,4 @@ A partir de “Crie um vídeo de 1 minuto sobre [tema]”, criar roteiro, direç
 
 Leia [AGENTS.md](AGENTS.md). Execute `python3 -m unittest discover -s tests -v`, `python3 scripts/validate_rd.py` e `python3 scripts/validate_dynamic.py` para validar a base. A fixture de 25 planos permanece como caso de contagem explícita e compatibilidade v0.1; o exemplo v0.2 de direção automática é o padrão conceitual. R001 aceita como pesquisa documental com ressalvas; R002 aceita documentalmente; R003 aceita documentalmente; R004 aceita documentalmente; R005 liberada. Ver [fila de missões](agents/research-agent/MISSION_QUEUE.md). Engine ainda não escolhida.
 
-Nenhuma credencial, documento privado ou mídia sensível deve entrar no repositório público. A licença do projeto permanece pendente.
+Nenhuma credencial, documento privado ou mídia sensível deve entrar no repositório público. Não há plano de distribuição do produto; respeitar licenças básicas de dependências e ativos.
