@@ -1,11 +1,11 @@
 # Fila de missões
-R001 aprovada como pesquisa documental com ressalvas; [revisão](missions/R001-rendering-engine/REVIEW.md). R002 aprovada documentalmente com ressalvas; R003 liberada; nenhuma posterior liberada.
+R001 aprovada como pesquisa documental com ressalvas; [revisão](missions/R001-rendering-engine/REVIEW.md). R002 aprovada documentalmente com ressalvas; R003 aprovada documentalmente com ressalvas; R004 liberada; nenhuma posterior liberada.
 | ID | Missão | Estado |
 |---|---|---|
 | R001 | [Engines e renderização](missions/R001-rendering-engine/MISSION.md) | accepted |
 | R002 | [Princípios profissionais de animação](missions/R002-animation-principles/MISSION.md) | accepted |
-| R003 | [Cinematografia, decupagem e ritmo](missions/R003-cinematography-pacing/MISSION.md) | ready |
-| R004 | [Planos contínuos e coreografia multicamadas](planned/R004.md) | planned |
+| R003 | [Cinematografia, decupagem e ritmo](missions/R003-cinematography-pacing/MISSION.md) | accepted |
+| R004 | [Planos contínuos e coreografia multicamadas](missions/R004-living-shots-choreography/MISSION.md) | ready |
 | R005 | [Tipografia cinética avançada](planned/R005.md) | planned |
 | R006 | [Animação 2D avançada](planned/R006.md) | planned |
 | R007 | [Motion graphics e design generativo](planned/R007.md) | planned |

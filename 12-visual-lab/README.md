@@ -11,3 +11,5 @@ Não confundir plano de experimentos com resultados. CI atual valida contratos; 
 [Visual Lab Agent](../agents/visual-lab-agent/README.md) é responsável pelos experimentos autorizados. [V001](../agents/visual-lab-agent/missions/V001-lab-setup/MISSION.md) prepara infraestrutura; estudos LAB-001–010 permanecem planejados.
 
 R002 aceita: [protocolos propostos LAB-001/003/006 e interface 007](../agents/research-agent/missions/R002-animation-principles/results/LAB_PROTOCOLS.md). Não executar antes de missão V correspondente; V001 mantém escopo de preparação.
+
+R003 aceita: [protocolos propostos LAB-002/005/008](../agents/research-agent/missions/R003-cinematography-pacing/results/QA_AND_LAB_PROTOCOLS.md). V001 mantém escopo; render depende de missão V autorizada.

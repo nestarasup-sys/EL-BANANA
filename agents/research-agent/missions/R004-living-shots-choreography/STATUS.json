@@ -1,0 +1,15 @@
+{
+  "missionId": "R004",
+  "title": "Living Shots, coreografia multicamadas e câmera virtual",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 15,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false,
+  "deliveryBranch": "research/R004-living-shots-choreography",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}
