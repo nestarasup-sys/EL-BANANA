@@ -1,6 +1,6 @@
 # Resultados V001
 
-Estado: **submitted**, aguardando revisão. A Issue #12 permanece aberta.
+Estado: **submitted**, aguardando revisão. [PR #16](https://github.com/nestarasup-sys/EL-BANANA/pull/16). A Issue #12 permanece aberta.
 
 1. [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md)
 2. [ENVIRONMENT.json](ENVIRONMENT.json)

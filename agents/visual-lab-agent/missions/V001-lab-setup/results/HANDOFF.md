@@ -4,9 +4,9 @@ Estado: **submitted**, aguardando revisão do Orquestrador Geral. A Issue #12 pe
 
 Branch: `lab/V001-lab-setup`
 
-PR: será adicionada ao handoff após abrir a solicitação vinculada à Issue #12 (sem closing keyword).
+PR: [#16](https://github.com/nestarasup-sys/EL-BANANA/pull/16), vinculada à Issue #12 sem closing keyword.
 
-Commit: conferir o head da PR ao revisar.
+Commit inicial de entrega: `6447db69193033c3081440cb0b3c9987d598612e`. O head mais recente está na PR.
 
 ## Entregáveis
 
