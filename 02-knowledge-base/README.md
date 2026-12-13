@@ -10,3 +10,6 @@ Base de conhecimento curada para agentes. Só promover notas de 01-research depo
 - Engenharia: contratos, componentes, schemas, QA, isolamento, reprodução.
 
 Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-research/README.md). Não copiar material de terceiros sem licença.
+
+## Pesquisa aceita
+- [R002 — Gramática de movimento e 46 técnicas](motion-language-R002.md), com ressalvas e protocolos ainda não executados.

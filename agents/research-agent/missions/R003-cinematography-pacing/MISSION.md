@@ -1,0 +1,13 @@
+# R003 — Cinematografia, decupagem e ritmo audiovisual dinâmico
+Orquestrador geral → Research Agent | Gate G1 | ready | Issue #13
+## Objetivo
+Criar uma gramática operacional de montagem e direção temporal para o EL-BANANA, capaz de decidir quando cortar, manter um plano vivo, trocar foco internamente, acelerar, desacelerar e usar repouso. Não confundir riqueza visual com quantidade de planos. Integrar 2D, tipografia e motion graphics por função narrativa, não rotação fixa.
+## Leitura obrigatória
+AGENTS global/local, RESEARCH_PROTOCOL, fila, 00-vision/dynamic-direction.md, 05-architecture/dynamic-systems.md, 06-specifications/dynamic-timeline.md, creative-controls.md, qa.md, 08-design-system/attention-continuity.md, 02-knowledge-base/motion-language-R002.md, revisão R002 e gramática, 12-visual-lab/PROTOCOL.md e LAB-002/005/008, ADR-0005/0006.
+## Escopo
+Investigar fundamentos de montagem, continuidade, decupagem, staging e ritmo; relações entre tamanho/duração de planos, intenção, complexidade, legibilidade e ação; cortes motivados, match cut, contraste, montagem associativa, corte em ação, direção de movimento, raccord, elipse, transições e pausa. Traduzir princípios do cinema para composição procedural, sem copiar cenas ou impor convenções de filmagem a motion graphics. Pesquisar atenção e expectativa entre cortes, ritmo de locução/música/silêncio e relação com eventos internos. Distinguir regras narrativas, técnicas e perceptuais; câmera em nível de decisão, aprofundamento R004. Responder QUESTIONS.md; entregar arquivos conforme DELIVERABLES.md.
+## Exemplo obrigatório
+Storyboard conceitual autoral de 60s/1800f/30fps, número de planos escolhido pela narrativa, pelo menos uma rajada e um plano vivo, pausas motivadas, beats e handoffs, arco de energia e marcas de áudio hipotéticas claramente rotuladas. Comparar alternativa com mais cortes e alternativa com menos cortes para a mesma mensagem e duração; justificar escolhas, sem inventar preferência do público. Não usar contagem como objetivo. Exemplo não é padrão universal.
+## Método e limites
+Fontes primárias/profissionais reconhecidas, autores, artigos, estudos, documentação; verificar data/edição, localização, acesso e licença. Evidência EVD-R003-XXX. Separar documented/inferred/unknown; procurar contraprovas. Sem reproduzir filmes, stills ou material protegido; exemplos e diagramas autorais. Nenhum render, benchmark, engine, instalação, mudança de CI/ADR ou trabalho de R004. V001 segue independente; não alterar sua pasta.
+Branch research/R003-cinematography-pacing; resultados em results/ e STATUS.json; PR referenciando #13, sem fechar issue. Não iniciar R004.

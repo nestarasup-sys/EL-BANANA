@@ -1,0 +1,15 @@
+{
+  "missionId": "R003",
+  "title": "Cinematografia, decupagem e ritmo audiovisual dinâmico",
+  "agent": "research-agent",
+  "gate": "G1",
+  "issue": 13,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false,
+  "deliveryBranch": "research/R003-cinematography-pacing",
+  "deliverableDirectory": "results",
+  "approvedBy": null
+}
