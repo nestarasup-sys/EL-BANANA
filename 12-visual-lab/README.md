@@ -6,3 +6,6 @@ Cada estudo: hipótese, intenção narrativa, código autoral e dependências fi
 - [Protocolo e entregáveis](PROTOCOL.md)
 - [Estudos](studies/)
 Não confundir plano de experimentos com resultados. CI atual valida contratos; render real depende da escolha de engine.
+
+## Executor
+[Visual Lab Agent](../agents/visual-lab-agent/README.md) é responsável pelos experimentos autorizados. [V001](../agents/visual-lab-agent/missions/V001-lab-setup/MISSION.md) prepara infraestrutura; estudos LAB-001–010 permanecem planejados.

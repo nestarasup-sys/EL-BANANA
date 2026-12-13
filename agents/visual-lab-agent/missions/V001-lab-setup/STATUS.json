@@ -1,0 +1,21 @@
+{
+  "missionId": "V001",
+  "title": "Preparação do ambiente experimental do Visual Lab",
+  "agent": "visual-lab-agent",
+  "gate": "G2-preparation",
+  "issue": 12,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V001-lab-setup",
+  "allowedPaths": [
+    "agents/visual-lab-agent/missions/V001-lab-setup/results/",
+    "agents/visual-lab-agent/missions/V001-lab-setup/STATUS.json",
+    "12-visual-lab/infrastructure/V001/"
+  ],
+  "engineInstallAllowed": false,
+  "engineBenchmarkAllowed": false,
+  "technicalSmokeAllowed": "optional, preexisting tools only, bounded",
+  "activeWorkflowChangesAllowed": false,
+  "productionImplementationAllowed": false,
+  "approvedBy": null
+}

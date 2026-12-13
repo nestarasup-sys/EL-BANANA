@@ -1,0 +1,12 @@
+scratch/
+outputs/
+artifacts/
+*.mp4
+*.png
+*.wav
+*.log
+.venv/
+node_modules/
+__pycache__/
+.env
+.env.*

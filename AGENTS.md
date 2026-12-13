@@ -27,4 +27,7 @@ As skills em .agents/skills são rascunhos versionados de instruções, não age
 Mudanças pequenas e verificáveis; não sobrescrever trabalho existente. Registrar escopo, evidências, testes, riscos e decisão pendente. Não usar push forçado.
 
 ## Direção v0.2 (aprovada)
-Contagem automática por padrão; não impor quotas de família nem cortes artificiais. Sequências/cenas/planos/visual beats/camadas; planos vivos com ações simultâneas, hierarquia, câmera e continuidade de objetos. Frequência de cortes e densidade interna são independentes. Pausas motivadas são válidas. Validar foco e intervalos de beats/camadas; inspecionar vídeo em movimento. Ver 00-vision/dynamic-direction.md e ADR-0005. Preservar R001 em andamento; seu protocolo e fixture v0.1 não mudam. Não executar missões futuras nem render de produção antes de autorização/gates.
+Contagem automática por padrão; não impor quotas de família nem cortes artificiais. Sequências/cenas/planos/visual beats/camadas; planos vivos com ações simultâneas, hierarquia, câmera e continuidade de objetos. Frequência de cortes e densidade interna são independentes. Pausas motivadas são válidas. Validar foco e intervalos de beats/camadas; inspecionar vídeo em movimento. Ver 00-vision/dynamic-direction.md e ADR-0005. Preservar R001 aceita com ressalvas; seu protocolo e fixture v0.1 não mudam. Não executar missões futuras nem render de produção antes de autorização/gates.
+
+## Coordenação operacional
+Research Agent R002 e Visual Lab Agent V001 podem trabalhar em paralelo, uma missão por agente, branches e diretórios separados. Ver agents/COORDINATION.md. V001 autoriza preparação e smoke técnico limitado, não instalação de engines, benchmark completo ou produto. Não alterar workflows ativos sem aprovação específica.

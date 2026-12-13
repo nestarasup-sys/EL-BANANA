@@ -1,0 +1,22 @@
+{
+  "status": "template_not_measured",
+  "utc": null,
+  "commit": null,
+  "environment": {
+    "os": null,
+    "architecture": null,
+    "cpu": null,
+    "ramBytes": null,
+    "diskBytes": null,
+    "gpu": null
+  },
+  "tools": [],
+  "limits": {
+    "cpu": null,
+    "memory": null,
+    "disk": null,
+    "network": null
+  },
+  "commands": [],
+  "limitations": []
+}

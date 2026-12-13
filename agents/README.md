@@ -1,7 +1,6 @@
 # Central de agentes — EL-BANANA
-Proprietário delegou planejamento, missões e revisão ao orquestrador geral. Research Agent investiga, não aprova seu trabalho nem escolhe arquitetura definitiva.
-- [Research Agent](research-agent/README.md)
-- [Fila R001–R012](research-agent/MISSION_QUEUE.md)
-- [Auditoria R001](research-agent/missions/R001-rendering-engine/REVIEW.md)
-- [Missão ativa R002](research-agent/missions/R002-animation-principles/MISSION.md)
-Fluxo: missão versionada → execução → PR com evidência → revisão → decisão/gate. Uma missão por vez, salvo autorização. Nenhuma execução automática de IA configurada.
+Proprietário delegou planejamento, missões e revisão ao orquestrador geral. Agentes executam missões especializadas; não aprovam seu trabalho nem escolhem arquitetura definitiva.
+- [Research Agent](research-agent/README.md) — pesquisa e evidências; [fila R001–R012](research-agent/MISSION_QUEUE.md); [auditoria R001](research-agent/missions/R001-rendering-engine/REVIEW.md); R002 liberada.
+- [Visual Lab Agent](visual-lab-agent/README.md) — experimentação prática; [fila V001–V010](visual-lab-agent/MISSION_QUEUE.md); [V001 liberada](visual-lab-agent/missions/V001-lab-setup/MISSION.md).
+- [Coordenação e fronteiras](COORDINATION.md)
+Fluxo: missão versionada → execução → PR com evidência → revisão → decisão/gate. Uma missão ativa por agente; duas frentes paralelas autorizadas. V001 é preparação G2, não autorização de benchmark completo. Nenhuma execução automática de IA configurada.

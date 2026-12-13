@@ -7,3 +7,6 @@ Status: planejado; autorização de benchmark completo pendente. Não iniciar pr
 5. Acrescentar B06 (20s plano vivo) e B07 (60s direção dinâmica) após baseline. B05 25 planos permanece stress/regressão.
 6. Propor workflow e orçamento operacional, enviar para revisão. Somente após liberação: executar, publicar artifacts, comparar qualidade antes de desempenho e registrar ADR. G1 e G2 abertos.
 Fonte: [REVIEW R001](../agents/research-agent/missions/R001-rendering-engine/REVIEW.md).
+
+## Execução da preparação
+V001 liberada ao Visual Lab Agent: agents/visual-lab-agent/missions/V001-lab-setup/MISSION.md. Preparação e smoke técnico limitado, sem engine, em paralelo à R002. O orquestrador revisará gates antes de V002. Estado de execução ainda não verificado.
