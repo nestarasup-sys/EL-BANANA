@@ -8,5 +8,6 @@
   "activeWorkflowChangesAllowed": false,
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
-  "deliveryNote": "Local alternate renderer executed; Remotion install/full typecheck/render blocked by DNS and unavailable dependencies; partial submission for audit."
+  "pullRequest": "https://github.com/nestarasup-sys/EL-BANANA/pull/43",
+  "deliveryNote": "Remotion 4.0.549 installed in the isolated V008 workspace; typecheck, deterministic state checks, tests and five local renders passed. PR #43 remains pending independent review."
 }
