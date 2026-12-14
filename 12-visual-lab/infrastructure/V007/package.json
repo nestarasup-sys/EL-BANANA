@@ -1,0 +1,31 @@
+{
+  "name": "el-banana-v007-motion-graphics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "description": "Disposable deterministic motion-graphics laboratory for V007",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "test:python": "python -m unittest scripts.test_validate_output -v",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/index.tsx",
+    "state-hash": "node --experimental-strip-types scripts/state-hash.mjs",
+    "render": "remotion render src/index.tsx V007SignalTakesForm outputs/v007-v0-signal-form.mp4 --codec=h264 --crf=19 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:v1": "remotion render src/index.tsx V007SignalTakesFormV1 outputs/v007-v1-low-concurrency.mp4 --codec=h264 --crf=19 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:v2": "remotion render src/index.tsx V007SignalTakesFormV2 outputs/v007-v2-contours.mp4 --codec=h264 --crf=19 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:gallery": "remotion render src/index.tsx V007Lab004Gallery outputs/v007-lab004-gallery.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1 --is-production=false"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}

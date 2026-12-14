@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "mission": "V007",
+  "status": "preproduction-contract-validated",
+  "reviewStatus": "orchestrator-art-review-pending",
+  "title": "O sinal que deixa a forma",
+  "message": "Um impulso breve percorre uma trama, deixa uma forma aberta e então cessa.",
+  "semanticClass": "composição abstrata autoral; a geometria não descreve fenômeno físico nem observação real",
+  "medium": "SVG procedural, sem imagem, vídeo, tipografia ou áudio externo",
+  "canvas": { "width": 640, "height": 360, "fps": 30, "durationInFrames": 600 },
+  "visualDNA": {
+    "composition": "campo horizontal de baixa densidade; origem âmbar à esquerda; nó azul-pálido em x=332; roseta assimétrica e aberta no terço direito; margens largas",
+    "palette": {
+      "ink": "#091522",
+      "deepBlue": "#18354A",
+      "tide": "#70D1CE",
+      "ember": "#FFB36A",
+      "pearl": "#E3F0E9",
+      "violet": "#B7A2F2"
+    },
+    "shapeLanguage": "pontos circulares persistentes, conexões finas de topologia fixa, curvas de fluxo suaves, anéis abertos e uma curva matemática de cinco pétalas",
+    "texture": "partículas procedurais limitadas e linhas vetoriais de baixa opacidade; nunca codificam fatos",
+    "camera": "fixa para preservar escala e permitir que a transformação interna seja legível",
+    "motion": "um pulso percorre arestas existentes n0→n1→n3; a propagação parte do nó central pelas demais arestas declaradas; campo vortical estilizado move decoração; anéis respondem ao evento; roseta entra após a propagação",
+    "energy": "vigília → percurso → resposta em rede → reorganização → repouso",
+    "rest": "f450–599: todos os estados visíveis constantes, sem animação CSS, relógio, noise temporal ou trilha residual"
+  },
+  "systems": [
+    { "id": "signal", "role": "foco semântico", "count": 1, "decorative": false },
+    { "id": "graph", "role": "topologia autoral com IDs e arestas fixas", "nodes": 9, "edges": 12, "decorative": false },
+    { "id": "particle-field", "role": "textura cinética advectada por campo vortical com solução analítica", "cap": 48, "decorative": true },
+    { "id": "wave-rings", "role": "reação geométrica a eventos do sinal", "cap": 3, "decorative": true },
+    { "id": "rose", "role": "curva matemática de cinco pétalas, sem significado quantitativo", "cap": 1, "decorative": true }
+  ],
+  "invariants": [
+    "o pulso, os nove nós e as doze arestas têm IDs estáveis",
+    "a topologia não muda com o variant",
+    "partículas e anéis são decorativos e nunca entram na contagem de nós",
+    "V1 reduz apenas decoração e rastros; V2 troca a representação do campo, mantendo o sinal e a rede",
+    "nenhuma camada muda após f449; f450–599 é estado constante",
+    "toda geometria e densidade respeitam bounds e caps declarados"
+  ],
+  "preproductionChecks": {
+    "timelineContiguous": true,
+    "livingShotFrames": 600,
+    "fps": 30,
+    "cameraPolicy": "fixed",
+    "restFrames": 150,
+    "variantMessageAndDurationEqual": true,
+    "dataPolicy": "no real or synthetic factual dataset in the authored film; synthetic technical controls are labeled in LAB-004",
+    "artReview": "pending"
+  }
+}
