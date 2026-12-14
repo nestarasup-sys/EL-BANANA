@@ -1,0 +1,55 @@
+{
+  "caseId": "V008-MEASURE-01",
+  "title": "A medida do encontro",
+  "brief": "Ajustes recíprocos podem criar uma relação estável sem apagar as diferenças; metáfora poética e modelo geométrico ficcional, não física medida.",
+  "families": {
+    "dominant": "animation-2d",
+    "secondary": [
+      "motion-graphics"
+    ],
+    "kineticTypography": "not used: nonverbal direction, exact V005 font bytes unavailable; no fallback"
+  },
+  "palette": {
+    "paper": "#efe6d4",
+    "ink": "#19353e",
+    "left": "#177f78",
+    "right": "#bb503d",
+    "accent": "#b88b48",
+    "support": "#dfcbb0"
+  },
+  "style": "editorial modernist geometric instrument, stippled paper, subtle printed contour lines, negative space; author-created no external assets",
+  "motifs": [
+    "persistent concentric circle",
+    "persistent outlined diamond",
+    "pivot and needle",
+    "two strokes of equilibrium"
+  ],
+  "seed": 709,
+  "frameSize": [
+    640,
+    360
+  ],
+  "fps": 30,
+  "frames": 600,
+  "shotCount": 1,
+  "audio": "absent",
+  "scope": "fictional conditional illustrative mechanism",
+  "allowed": [
+    "distinct forms persist",
+    "movement of carriage changes beam angle in model",
+    "both reach common distance",
+    "confirmation appears after this condition"
+  ],
+  "forbidden": [
+    "equal physical weight inferred from color or size",
+    "social conflict has universal geometric solution",
+    "measured force or calibrated instrument",
+    "all equilibrium requires sameness"
+  ],
+  "revision": {
+    "initial": "ambient curve opacity .50",
+    "final": "ambient curve opacity .22",
+    "rationale": "higher lines intrude on upper needle and compete at setup; reduce only ambient opacity; same positions, duration, data and hierarchy"
+  },
+  "fontAssets": []
+}

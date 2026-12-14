@@ -1,0 +1,123 @@
+{
+  "caseId": "V008-MEASURE-01",
+  "shot": {
+    "id": "one-shot",
+    "startFrame": 0,
+    "endExclusive": 600,
+    "cutCount": 0,
+    "beats": [
+      {
+        "range": [
+          0,
+          75
+        ],
+        "target": [
+          "right"
+        ],
+        "intent": "establish asymmetry",
+        "handoff": "camera approaches right",
+        "camera": "identity then x343/z1.06"
+      },
+      {
+        "range": [
+          75,
+          180
+        ],
+        "target": [
+          "right"
+        ],
+        "intent": "right carriage moves inward, beam and needle respond",
+        "handoff": "left becomes co-agent"
+      },
+      {
+        "range": [
+          180,
+          300
+        ],
+        "target": [
+          "left",
+          "right"
+        ],
+        "intent": "reciprocal alignment; left moves outward while right continues inward",
+        "handoff": "shared relation becomes zero-angle"
+      },
+      {
+        "range": [
+          300,
+          390
+        ],
+        "target": [
+          "needle"
+        ],
+        "intent": "confirm equal arm distances in model, reveal ring and equality mark",
+        "handoff": "return to both objects"
+      },
+      {
+        "range": [
+          390,
+          450
+        ],
+        "target": [
+          "left",
+          "right"
+        ],
+        "intent": "camera reopens to allow relation",
+        "handoff": "stable full view"
+      },
+      {
+        "range": [
+          450,
+          600
+        ],
+        "target": [
+          "left",
+          "right"
+        ],
+        "intent": "motivated stillness, consequence"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V0",
+      "camera": "motivated approach/reframe/return",
+      "ambient": "animated"
+    },
+    {
+      "id": "V1",
+      "camera": "fixed",
+      "ambient": "animated"
+    },
+    {
+      "id": "V2",
+      "camera": "same as V0",
+      "ambient": "phase held at initial"
+    }
+  ],
+  "layout": {
+    "pivot": [
+      320,
+      142
+    ],
+    "beamHalfLength": 170,
+    "tetherLength": 28,
+    "shapeHalfExtent": 24,
+    "initialDistances": [
+      90,
+      145
+    ],
+    "intermediateRight": 118,
+    "finalDistances": [
+      110,
+      110
+    ],
+    "support": [
+      262,
+      146,
+      116,
+      146
+    ],
+    "safePadding": 12
+  },
+  "reviewStatus": "author reviewed decoded critical sequences and pre/post revision stills; independent real-time playback pending"
+}

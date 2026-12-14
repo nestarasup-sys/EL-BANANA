@@ -1,0 +1,109 @@
+# INACTIVE. Orchestrator reviews/promotes only after V008 integration. No automatic branch execution.
+name: V008 Living Shot preview (proposal)
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: "Exact reviewed main commit SHA containing V008 after merge"
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: v008-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+      REMOTION_TELEMETRY_DISABLED: '1'
+      REVIEWED_SHA: ${{ inputs.reviewed_sha }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Validate exact main commit
+        run: |
+          set -euo pipefail
+          [[ "$REVIEWED_SHA" =~ ^[a-f0-9]{40}$ ]]
+          test "$REVIEWED_SHA" = "$GITHUB_SHA"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ inputs.reviewed_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22.16.0'
+          package-manager-cache: false
+      - name: Install official resolved Ubuntu FFmpeg candidate, record version
+        timeout-minutes: 5
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: |
+          set -euo pipefail
+          mkdir outputs repeat
+          sudo apt-get -o Acquire::Retries=2 update
+          candidate="$(apt-cache policy ffmpeg | awk '/Candidate:/{print $2;exit}')"
+          test -n "$candidate"
+          test "$candidate" != "(none)"
+          apt-cache madison ffmpeg | awk -F'|' -v c="$candidate" '{gsub(/^ +| +$/,"",$2); if ($2==c) print $3}' | grep -E 'https?://([a-z0-9.-]+\.)?ubuntu\.com/ubuntu'
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$candidate"
+          test "$(dpkg-query -W -f='${Version}' ffmpeg)" = "$candidate"
+          { git rev-parse HEAD; node -v; npm -v; dpkg-query -W ffmpeg; apt-cache policy ffmpeg; ffmpeg -version; ffprobe -version; } > outputs/environment.txt
+          ffmpeg -hide_banner -encoders | grep -w libx264
+          ffmpeg -hide_banner -decoders | grep -w h264
+      - name: Install pinned workspace without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Ensure approved Remotion browser
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: ./node_modules/.bin/remotion browser ensure
+      - name: Test and typecheck
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: |
+          set -euo pipefail
+          npm test
+          npm run typecheck
+          npm run --silent state-hash > outputs/state-hash.jsonl
+          npm run --silent state-hash > repeat-state.jsonl
+          cmp outputs/state-hash.jsonl repeat-state.jsonl
+          rm repeat-state.jsonl
+      - name: Render all variants, galleries and repeated stills within nine minutes
+        working-directory: 12-visual-lab/infrastructure/V008
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          timeout --kill-after=20s 9m bash -euo pipefail -c '
+          npm run render
+          npm run render:v1
+          npm run render:v2
+          npm run render:camera
+          npm run render:choreography
+          for f in 0 299 300 450 599; do
+            for side in a b; do
+              ./node_modules/.bin/remotion still src/index.tsx V008Balance "repeat/$side-$f.png" --frame="$f" --image-format=png
+            done
+          done'
+      - name: Validate and allowlist
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: python3 scripts/validate_ci.py
+      - name: Upload only validated outputs
+        if: ${{ success() && steps.validate.outputs.valid == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v008-living-shot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            12-visual-lab/infrastructure/V008/outputs/remotion-v0.mp4
+            12-visual-lab/infrastructure/V008/outputs/remotion-v1.mp4
+            12-visual-lab/infrastructure/V008/outputs/remotion-v2.mp4
+            12-visual-lab/infrastructure/V008/outputs/remotion-camera.mp4
+            12-visual-lab/infrastructure/V008/outputs/remotion-choreography.mp4
+            12-visual-lab/infrastructure/V008/outputs/state-hash.jsonl
+            12-visual-lab/infrastructure/V008/outputs/environment.txt
+            12-visual-lab/infrastructure/V008/outputs/validation.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
