@@ -1,0 +1,103 @@
+# INACTIVE REVIEW DRAFT. The Orchestrator must review and move it before activation.
+name: V006 articulated 2D preview (proposal)
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [lab/V006-animation-2d]
+    paths:
+      - '12-visual-lab/infrastructure/V006/**'
+      - '.github/workflows/lab-v006-preview.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v006-remotion-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/lab/V006-animation-2d'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+      REMOTION_TELEMETRY_DISABLED: '1'
+      FFMPEG_DEB_VERSION: '' # Fail closed until the Orchestrator pins and reviews the exact package.
+    steps:
+      - name: Check out reviewed commit without stored credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up pinned Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+
+      - name: Require a reviewed FFmpeg package version
+        run: test -n "$FFMPEG_DEB_VERSION"
+
+      - name: Provision reviewed FFmpeg in the ephemeral runner
+        timeout-minutes: 5
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update
+          apt-cache madison ffmpeg | awk '{print $3}' | grep -Fx "$FFMPEG_DEB_VERSION"
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$FFMPEG_DEB_VERSION"
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Install exact locked dependencies without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V006
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install Remotion browser in the ephemeral runner
+        working-directory: 12-visual-lab/infrastructure/V006
+        run: ./node_modules/.bin/remotion browser ensure
+
+      - name: Test, typecheck and hash logical frame states
+        working-directory: 12-visual-lab/infrastructure/V006
+        run: |
+          mkdir -p outputs/frames outputs/repeat-a outputs/repeat-b
+          npm test
+          python3 -m unittest scripts.test_validate_output -v
+          npm run typecheck
+          node --experimental-strip-types scripts/state-hash.mjs > outputs/state-hash.json
+
+      - name: Render V0 at one worker with a hard time limit
+        working-directory: 12-visual-lab/infrastructure/V006
+        timeout-minutes: 10
+        run: timeout --kill-after=30s 9m npm run render
+
+      - name: Render three pixel samples twice with the same Remotion build
+        working-directory: 12-visual-lab/infrastructure/V006
+        timeout-minutes: 5
+        run: |
+          npx remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-a --frames=0,270,539 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          npx remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-b --frames=0,270,539 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+
+      - name: Extract review frames and 4 by 3 contact sheet
+        working-directory: 12-visual-lab/infrastructure/V006
+        run: |
+          ffmpeg -y -v error -i outputs/v006-v0-ik.mp4 -vf "select='eq(n,0)'" -frames:v 1 -update 1 outputs/frames/frame-0000.png
+          ffmpeg -y -v error -i outputs/v006-v0-ik.mp4 -vf "select='eq(n,270)'" -frames:v 1 -update 1 outputs/frames/frame-0270.png
+          ffmpeg -y -v error -i outputs/v006-v0-ik.mp4 -vf "select='eq(n,539)'" -frames:v 1 -update 1 outputs/frames/frame-0539.png
+          ffmpeg -y -v error -i outputs/v006-v0-ik.mp4 -vf "select='eq(n,0)+eq(n,29)+eq(n,59)+eq(n,89)+eq(n,149)+eq(n,179)+eq(n,239)+eq(n,299)+eq(n,329)+eq(n,359)+eq(n,419)+eq(n,539),scale=320:180,tile=4x3" -frames:v 1 -update 1 outputs/contact-sheet.png
+
+      - name: Validate metadata, every decoded frame, deterministic samples and artifact budget
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V006
+        run: python3 scripts/validate_output.py
+
+      - name: Upload artifacts only after every validation passes
+        if: ${{ success() && steps.validate.outputs.valid == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: v006-articulated-preview-${{ github.run_id }}-${{ github.run_attempt }}
+          path: 12-visual-lab/infrastructure/V006/outputs/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

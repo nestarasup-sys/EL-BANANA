@@ -3,6 +3,8 @@ outputs/
 artifacts/
 scratch/
 fonts/
+__pycache__/
+*.py[cod]
 *.mp4
 *.mkv
 *.png

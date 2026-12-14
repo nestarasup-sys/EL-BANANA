@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "mission": "V006",
+  "status": "preproduction-contract-validated",
+  "reviewStatus": "orchestrator-aesthetic-review-pending",
+  "shot": {
+    "id": "S01-seed-finds-a-place",
+    "from": 0,
+    "toExclusive": 540,
+    "durationInFrames": 540,
+    "durationSeconds": 18,
+    "fps": 30,
+    "width": 640,
+    "height": 360,
+    "livingShot": true,
+    "purpose": "Mostrar uma ação cuidadosa completa: alcançar, sustentar, transferir, soltar e deixar a luz repousar.",
+    "dominantFamily": "animation-2d",
+    "supportingFamilies": ["motion-graphics"],
+    "visualDNA": "mão-máquina teal assimétrica; semente dourada persistente; origem baixa à esquerda e nicho elevado à direita; câmera quase imóvel com pan curto durante transferência; elipses editoriais e amplo vazio no arco",
+    "focusBeats": [
+      { "from": 0, "toExclusive": 90, "focus": "intenção do sensor e mão em repouso" },
+      { "from": 90, "toExclusive": 180, "focus": "contato entre pinça e semente" },
+      { "from": 180, "toExclusive": 300, "focus": "trajetória e objeto sustentado" },
+      { "from": 300, "toExclusive": 390, "focus": "apoio, soltura e transformação" },
+      { "from": 390, "toExclusive": 540, "focus": "semente-luz em repouso e máquina recolhida" }
+    ],
+    "beats": [
+      { "id": "b01-breath", "from": 0, "toExclusive": 90, "purpose": "O sensor acende e varre primeiro; há uma pausa legível antes da mão começar a alcançar.", "handoff": "a mão inicia o alcance em f60, após 30 frames de pausa do sensor" },
+      { "id": "b02-contact", "from": 90, "toExclusive": 180, "purpose": "Alcançar a semente sem ocultar a pinça; fechar só depois do alinhamento.", "handoff": "owner muda de origem para wrist em f150" },
+      { "id": "b03-carry", "from": 180, "toExclusive": 300, "purpose": "Carregar a semente por um arco alto, com a junta preservando comprimento.", "handoff": "punho e âncora do nicho coincidem no destino" },
+      { "id": "b04-release", "from": 300, "toExclusive": 390, "purpose": "Apoiar, soltar e permitir que a forma se abra como luz; pinça recua.", "handoff": "owner volta a world em f330; halo confirma depois" },
+      { "id": "b05-rest", "from": 390, "toExclusive": 540, "purpose": "Recolher o sensor e sustentar a consequência sem movimento residual.", "handoff": "todos os canais ficam constantes a partir de f420" }
+    ],
+    "readingWindow": { "from": 420, "toExclusive": 540, "frames": 120, "status": "planned_full_stillness_not_perceptual_measurement" },
+    "seed": 709
+  },
+  "variants": [
+    { "id": "V0", "role": "base", "camera": "pan-zoom discreto", "path": "waypoint alto", "durationInFrames": 540 },
+    { "id": "V1", "role": "direct-FK ablation", "camera": "fixed identity", "path": "same semantic event targets, authored endpoint joint poses interpolated without per-frame IK", "durationInFrames": 540, "confound": "key poses share analytic IK endpoints; this isolates the per-frame solver, not authored motion" },
+    { "id": "V2", "role": "pose/path rival", "camera": "pan-zoom discreto", "path": "waypoint 22px lower", "durationInFrames": 540, "confound": "arc height and angular spacing differ; no causal ranking" },
+    { "id": "V3", "role": "camera-only control", "camera": "fixed identity", "path": "waypoint alto; same analytic IK targets as V0", "durationInFrames": 540, "confound": "framing scale and pan are removed together; no causal ranking" }
+  ]
+}
