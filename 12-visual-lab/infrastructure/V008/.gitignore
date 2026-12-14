@@ -1,14 +1,6 @@
 node_modules/
 outputs/
-artifacts/
-scratch/
-fonts/
+__pycache__/
+*.pyc
+public/fonts/
 font-cache/
-*.mp4
-*.mkv
-*.png
-*.ttf
-*.otf
-*.woff2
-.env
-.env.*

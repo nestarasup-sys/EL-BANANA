@@ -1,0 +1,33 @@
+{
+  "name": "el-banana-v008-living-shots",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "description": "Experimental multicamera choreography; no production engine",
+  "scripts": {
+    "test": "node --experimental-strip-types --test scripts/test.mjs",
+    "typecheck:core": "tsc -p tsconfig.local.json",
+    "typecheck": "tsc --noEmit",
+    "state-hash": "node --experimental-strip-types scripts/state-hash.mjs",
+    "render": "remotion render src/index.tsx V008Balance outputs/remotion-v0.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1",
+    "render:v1": "remotion render src/index.tsx V008BalanceFixed outputs/remotion-v1.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1",
+    "render:v2": "remotion render src/index.tsx V008BalanceReduced outputs/remotion-v2.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1",
+    "render:camera": "remotion render src/index.tsx V008CameraGallery outputs/remotion-camera.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1",
+    "render:choreography": "remotion render src/index.tsx V008ChoreoGallery outputs/remotion-choreography.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}
