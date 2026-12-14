@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "a8e97a0da8f7f8038780596e0bd8c220f14d7dc3",
+  "observedMainShaBeforeWrite": "8bdde8bca71a2b937ff2aea0b1186c9eed64576c",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -91,9 +91,10 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "workflow_published_pending_verification",
+      "status": "in_progress",
       "workflow": ".github/workflows/lab-v006-preview.yml",
-      "localRenderStatus": "reported_success_5_videos"
+      "localRenderStatus": "reported_success_5_videos",
+      "run": 49281062971
     }
   ],
   "constraints": {
@@ -104,7 +105,7 @@
   },
   "next": "verify V006 remote run; audit R009/V007 upon submission; maintain handoff",
   "lastValidation": {
-    "run": 49265204892,
+    "run": 49281063060,
     "conclusion": "success"
   }
 }
