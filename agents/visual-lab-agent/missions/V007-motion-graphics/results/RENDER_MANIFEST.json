@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "mission": "V007",
+  "title": "O sinal que deixa a forma",
+  "generatedAt": "2026-12-14",
+  "branch": "lab/V007-motion-graphics",
+  "experiment": {
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "frames": 600,
+    "durationSeconds": 20,
+    "livingShotFrames": 600,
+    "restFrames": [450, 600],
+    "variants": ["V0", "V1", "V2"],
+    "gallery": "LAB-004 C01–C20"
+  },
+  "environment": {
+    "host": "Windows local environment",
+    "node": "24.22.3",
+    "npm": "12.2.2",
+    "remotion": "4.0.549",
+    "react": "18.3.1",
+    "typescript": "5.7.3",
+    "chromiumHeadlessShell": "158.0.8127.2",
+    "ffmpeg": "8.1.2-full_build-www.gyan.dev",
+    "ffprobe": "8.1.2-full_build-www.gyan.dev",
+    "install": "npm ci --ignore-scripts --no-audit --no-fund"
+  },
+  "artifacts": [
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-v0-signal-form.mp4",
+      "role": "V0 base: 48 partículas, trilhas analíticas e vetores decorativos",
+      "bytes": 488278,
+      "sha256": "665aeb901b0de602ed0630153d5c3a8c2ffedff5c220a435552a9d8ba3f3e3af",
+      "decodedPixelSequenceSha256": "c092138ffb4d0b519adbb684c61c6d5daed0c690ab1e860ad236b7f6abd6e9dd",
+      "metadata": {"width": 640, "height": 360, "fps": "30/1", "frames": 600, "durationSeconds": 20.0, "audio": false},
+      "decodedRestUniquePixelHashes": 13
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-v1-low-concurrency.mp4",
+      "role": "V1: prefixo de 12 partículas, trilhas e vetores desligados",
+      "bytes": 274061,
+      "sha256": "b7118bd0a38645aa29ff1ced32131239a9246d390932c71039d4d109a0fda39f",
+      "decodedPixelSequenceSha256": "21b67ce9ffa72637eccd64262867ca102b3fd24adc63928a964e5d78e7fefd6f",
+      "metadata": {"width": 640, "height": 360, "fps": "30/1", "frames": 600, "durationSeconds": 20.0, "audio": false},
+      "decodedRestUniquePixelHashes": 18
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-v2-contours.mp4",
+      "role": "V2: oito contornos do mesmo campo, sem partículas/trilhas/vetores",
+      "bytes": 213915,
+      "sha256": "ef04016daf05ac38dc2413c332e8f7b88892a7babee50e499bd33ba3fad7d89a",
+      "decodedPixelSequenceSha256": "d50146251a27be3140c8f6b57ddfd9b3247d95db5f37cb83b0dfa1cb03555747",
+      "metadata": {"width": 640, "height": 360, "fps": "30/1", "frames": 600, "durationSeconds": 20.0, "audio": false},
+      "decodedRestUniquePixelHashes": 12
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-lab004-gallery.mp4",
+      "role": "Galeria renderizada dos vinte estudos LAB-004",
+      "bytes": 285695,
+      "sha256": "c32500c540a63eec36003ab8e91e0d2bf5e5bc44c1515b370e6ef9ad353531f4",
+      "metadata": {"width": 640, "height": 360, "fps": "30/1", "frames": 600, "durationSeconds": 20.0, "fullDecode": "FFmpeg concluiu sem erros", "audio": false}
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-contact-sheet.jpg",
+      "role": "Folha de comparação V0/V1/V2, 12 tempos",
+      "bytes": 32605,
+      "sha256": "0683c1619c6723fca59eff6b97d4a005bd04196f50af265a242b83d10539c592",
+      "metadata": {"width": 1920, "height": 270}
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-gallery-contact.jpg",
+      "role": "Folha de contato das cinco páginas da galeria",
+      "bytes": 34242,
+      "sha256": "47b69b9b2a169cda4a4edb49568fb8e146d1223f77f1efad3788a5b9ce200587",
+      "metadata": {"width": 1600, "height": 180}
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/state-hash.json",
+      "role": "Hash SHA-256 dos estados JSON por frame e variante; dois processos independentes iguais",
+      "bytes": 299,
+      "sha256": "2c83f90a39d5a50d84850f6e6d14f462db1ac40700bead2529e7d57886b73b7a",
+      "variants": {
+        "V0": "a33305e468f20c124c46ce54a8dbfe4711ee23de6d1a92d15ca19dbe8d11e46a",
+        "V1": "dae9ab22b621a14eec3f619e8aac7356d0876f5fb6b51790d1f1d6b6b92a3800",
+        "V2": "ff14e5e536b222b0628492dfc042b147f46e4246aea892623214ffa1479e84b8"
+      }
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/repeated-stills.json",
+      "role": "Comparação de 13 frames renderizados duas vezes; igualdade byte a byte",
+      "bytes": 2444,
+      "sha256": "28ae2e96c70f088c84e361cc587af068daba6fc25e838603a85bc2dc00daaeb2",
+      "restFrames": {"frames": [450, 451, 599], "sharedPngSha256": "164fa707cc1c519f76aede330d75d9a8319d3b64777294d65272f4fba59890dd"}
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/validation.json",
+      "role": "Resultado do gate fail-closed: três MP4s, metadados, decode, contato e budgets",
+      "bytes": 2497,
+      "sha256": "9c66e038d6935b5cb9617672bcc0b128d5f18acab7800491252289982825197b",
+      "valid": true,
+      "videoBytesTotal": 976254,
+      "videoAndContactSheetBytes": 1008859,
+      "artifactByteBudget": 50000000
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-frame-000.png",
+      "role": "Frame de abertura",
+      "bytes": 219440,
+      "sha256": "098b4441810747674ebea74d2e2d709c03291d141eb50d553b7f9aa0e381ec11"
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-frame-360.png",
+      "role": "Frame da recomposição e entrada da roseta",
+      "bytes": 234077,
+      "sha256": "efc051a09a9e17750db9fb0191df9cfec4b99c9b55f30683dbd1bac957ef4ae3"
+    },
+    {
+      "file": "12-visual-lab/infrastructure/V007/outputs/v007-frame-599.png",
+      "role": "Último frame do repouso",
+      "bytes": 227295,
+      "sha256": "164fa707cc1c519f76aede330d75d9a8319d3b64777294d65272f4fba59890dd"
+    }
+  ],
+  "verification": {
+    "typescriptTests": "10 passed, 0 failed",
+    "pythonArtifactAllowlistTests": "2 passed",
+    "typecheck": "passed",
+    "designContract": "passed: 600 contiguous frames, full-duration Living Shot, 150-frame rest and equivalent variant events",
+    "stateReplay": "passed in forward, reverse and deterministic shuffled frame order",
+    "stateHashAcrossProcesses": "identical for two independent processes",
+    "criticalPngRepeat": "13/13 frames byte-identical across two independent renders; f450/f451/f599 raster bytes identical",
+    "ffmpegDecode": "all V0/V1/V2 videos and the gallery decoded to completion without errors",
+    "activeWorkflow": "unchanged",
+    "remoteWorkflow": "proposal only; not run or activated"
+  },
+  "caveats": [
+    "Os diretórios outputs são ignorados pelo Git e não foram enviados a artifacts remotos; os hashes registram os arquivos locais desta execução.",
+    "A codificação H.264 lossy produz 12–18 hashes de pixels decodificados distintos nos 150 frames de repouso; os estados por frame e PNGs diretos confirmam repouso exato.",
+    "Variantes V1 e V2 alteram várias dimensões visuais ao mesmo tempo; são alternativas exploratórias e não isolam causalmente a concorrência.",
+    "Revisão artística final continua pendente do Orquestrador."
+  ]
+}

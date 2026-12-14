@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "mission": "V007",
+  "status": "preproduction-contract-validated",
+  "reviewStatus": "orchestrator-art-review-pending",
+  "shot": {
+    "id": "S01-sinal-forma",
+    "from": 0,
+    "toExclusive": 600,
+    "durationInFrames": 600,
+    "durationSeconds": 20,
+    "fps": 30,
+    "width": 640,
+    "height": 360,
+    "livingShot": true,
+    "familyDominant": "motion-graphics",
+    "supportingFamilies": [],
+    "purpose": "Fazer uma única perturbação atravessar uma estrutura e deixar um padrão aberto que possa ser lido em silêncio.",
+    "visualDNA": "campo horizontal azul-noite; pulso âmbar; rede fina de nove nós; circulação vortical decorativa; roseta de cinco pétalas incompleta; câmera fixa e negativo amplo",
+    "beats": [
+      { "id": "B01-vigilia", "from": 0, "toExclusive": 90, "focusTargets": ["signal", "graph-source"], "intent": "Apresentar um único núcleo luminoso e os fios ainda quietos.", "transition": "o núcleo inicia a curva em f90" },
+      { "id": "B02-percurso", "from": 90, "toExclusive": 210, "focusTargets": ["signal"], "intent": "Acompanhar o ponto âmbar pelas arestas n0→n1→n3 até o centro sem mover a câmera.", "transition": "o sinal toca o nó central em f210" },
+      { "id": "B03-resposta", "from": 210, "toExclusive": 360, "focusTargets": ["graph-center", "active-edges"], "intent": "A propagação percorre arestas existentes; o campo vortical e os anéis ficam subordinados.", "transition": "a última aresta ativa termina em f360" },
+      { "id": "B04-recomposicao", "from": 360, "toExclusive": 450, "focusTargets": ["open-rose", "graph-center"], "intent": "A trama se recolhe em uma roseta aberta; o centro permanece em negativo.", "transition": "todos os canais assentam em f450" },
+      { "id": "B05-repouso", "from": 450, "toExclusive": 600, "focusTargets": ["open-rose"], "intent": "Deixar a composição imóvel, sem novo dado ou efeito residual.", "transition": "corte final após 150 frames estáticos" }
+    ],
+    "events": [
+      { "id": "e-start", "frame": 0, "meaning": "origem visível" },
+      { "id": "e-travel", "frame": 90, "after": ["e-start"], "meaning": "início do percurso" },
+      { "id": "e-contact", "frame": 210, "after": ["e-travel"], "meaning": "pulso alcança o nó central" },
+      { "id": "e-propagation-end", "frame": 360, "after": ["e-contact"], "meaning": "grafo conclui sua sequência de acentos" },
+      { "id": "e-rose", "frame": 360, "after": ["e-propagation-end"], "meaning": "entrada da curva de cinco pétalas" },
+      { "id": "e-rest", "frame": 450, "after": ["e-rose"], "meaning": "estado imóvel começa" }
+    ],
+    "restInterval": { "from": 450, "toExclusive": 600, "frames": 150, "assertion": "all rendered state fields equal at every frame in the interval" },
+    "variants": [
+      { "id": "V0", "role": "base", "particles": 48, "trails": true, "fieldRepresentation": "particles plus vector glyphs", "messagePreserved": true },
+      { "id": "V1", "role": "low-concurrency control", "particles": 12, "trails": false, "fieldRepresentation": "stable prefix of V0 IDs; vector glyphs disabled", "confounds": "less decorative mass and fewer changing marks; V0 vector glyphs are also removed", "messagePreserved": true },
+      { "id": "V2", "role": "representation alternative", "particles": 0, "trails": false, "fieldRepresentation": "procedural contour traces sampled from the same field", "confounds": "stroke continuity and occupied area replace discrete particle and vector glyph marks", "messagePreserved": true }
+    ]
+  }
+}
