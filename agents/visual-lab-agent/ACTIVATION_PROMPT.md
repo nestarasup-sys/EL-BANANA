@@ -1,2 +1,2 @@
-# Prompt V005
-Atualize main. Leia agents/visual-lab-agent/missions/V005-kinetic-typography/ e REVIEW V004. Corrija V004 em patch revisável, implemente biblioteca tipográfica PT-BR, 20 estudos LAB-001 e PoC Remotion 15s. Inter/Source Sans oficiais. Teste/render quando autorizado; se bloqueado, código e workflow inativo. Sem custos, engine definitiva ou interferência R007. Branch lab/V005-kinetic-typography, oito entregáveis, PR Refs #30. Não iniciar V006.
+# Prompt V006
+Atualize main. Leia agents/visual-lab-agent/missions/V006-animation-2d/, R006 e REVIEW V004/V005. Implemente rigging/FK/IK, contatos, morph, 20 estudos LAB-003, B01-JOINTS separado e PoC 18s/540f. Teste e render quando autorizado; se bloqueado, código e workflow inativo. Orquestrador conduz CI remoto. Sem custos/engine definitiva/R008. Branch lab/V006-animation-2d, oito entregáveis, PR Refs #34. Não iniciar V007.

@@ -25,3 +25,5 @@ R005 aceita: [LAB-001 e interfaces B02/R004](../agents/research-agent/missions/R
 R006 aceita: [protocolos LAB-003/006/007 e proposta B01-JOINTS](../agents/research-agent/missions/R006-animation-2d/results/QA_AND_LAB_PROTOCOLS.md). Não alterar V004; execução depende das missões V autorizadas.
 
 V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-motion-primitives/REVIEW.md). [V005](../agents/visual-lab-agent/missions/V005-kinetic-typography/MISSION.md) liberada; B01 remoto run 49150815473 success, artifact 16692015191 existente, conteúdo não inspecionado. Render V004 diagnóstico pendente; G2 aberto.
+
+[R007 QA](../agents/research-agent/missions/R007-motion-graphics/results/QA_AND_LAB_PROTOCOLS.md) e [V005 revisão](../agents/visual-lab-agent/missions/V005-kinetic-typography/REVIEW.md). V006 liberada; V004 CI falhou TS2352 antes de render. Não promover arte sem preview.

@@ -1,0 +1,10 @@
+node_modules/
+outputs/
+artifacts/
+scratch/
+fonts/
+*.mp4
+*.mkv
+*.png
+.env
+.env.*

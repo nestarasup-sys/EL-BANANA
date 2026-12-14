@@ -1,15 +1,14 @@
 {
   "missionId": "R007",
-  "title": "Motion graphics avançado e design generativo",
-  "agent": "research-agent",
-  "gate": "G1",
   "issue": 28,
-  "status": "submitted",
-  "reviewStatus": "pending",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "approvedBy": "orquestrador geral",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 31,
+  "reviewedHead": "b1c048becc4d30313584dfb91ca79c38618905aa",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
-  "smokeTestsAllowed": false,
-  "deliveryBranch": "research/R007-motion-graphics",
-  "deliverableDirectory": "results",
-  "approvedBy": null
+  "smokeTestsAllowed": false
 }

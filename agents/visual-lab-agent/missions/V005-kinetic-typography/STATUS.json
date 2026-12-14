@@ -1,16 +1,15 @@
 {
   "missionId": "V005",
   "issue": 30,
-  "status": "submitted_partial",
-  "reviewStatus": "pending_orchestrator",
-  "deliveryBranch": "lab/V005-kinetic-typography",
-  "deliverables": "complete_eight_of_eight",
-  "renderStatus": "not_run_font_hashes_and_disposable_renderer_unavailable",
+  "status": "accepted_partial",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "reviewFile": "REVIEW.md",
+  "approvedBy": "orquestrador geral",
   "pullRequest": 32,
-  "pullRequestUrl": "https://github.com/nestarasup-sys/EL-BANANA/pull/32",
-  "testSummary": { "node": "29_passed", "python": "3_passed", "patchCheck": "passed", "typecheck": "blocked_tsc_unavailable" },
-  "experimentalInstallAllowed": "official exact dependencies and fonts in disposable environment",
-  "activeWorkflowChangesAllowed": false,
-  "fullBenchmarkAllowed": false,
-  "productionImplementationAllowed": false
+  "reviewedHead": "f94ca50008f8641ccc50820948383777efa0c471",
+  "renderStatus": "not_run_by_agent",
+  "remoteRenderOwner": "orchestrator",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false
 }

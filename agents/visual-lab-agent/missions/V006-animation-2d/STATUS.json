@@ -1,0 +1,11 @@
+{
+  "missionId": "V006",
+  "issue": 34,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V006-animation-2d",
+  "experimentalInstallAllowed": "official exact dependencies in suitable disposable environment",
+  "activeWorkflowChangesAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "productionImplementationAllowed": false
+}

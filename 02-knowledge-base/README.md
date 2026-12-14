@@ -29,3 +29,6 @@ Veja [repertório](../08-design-system/techniques.md) e [pesquisa](../01-researc
 - [R006 — Animação 2D, rigging e 42 técnicas](animation-2d-R006.md), com ressalvas; contrato candidato e caso analítico, sem render.
 
 V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-motion-primitives/REVIEW.md). [V005](../agents/visual-lab-agent/missions/V005-kinetic-typography/MISSION.md) liberada; B01 remoto run 49150815473 success, artifact 16692015191 existente, conteúdo não inspecionado. Render V004 diagnóstico pendente; G2 aberto.
+
+- [R007 — Motion graphics e 52 técnicas](motion-graphics-R007.md), documental com ressalvas.
+- [V005 — Tipografia e patch V004](../agents/visual-lab-agent/missions/V005-kinetic-typography/REVIEW.md), aceite parcial sem render.
