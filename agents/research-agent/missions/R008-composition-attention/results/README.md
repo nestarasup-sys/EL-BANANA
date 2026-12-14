@@ -1,2 +1,2 @@
 # Resultados R008
-Aguardando execução.
+Dossiê documental — submitted, review pending. Onze entregáveis definidos em ../DELIVERABLES.md. [Resumo](EXECUTIVE_SUMMARY.md), [relatório](TECHNICAL_REPORT.md), [evidências](EVIDENCE.csv), [gramática](COMPOSITION_GRAMMAR.md), [modelos](ATTENTION_MODELS.md), [técnicas](TECHNIQUES.csv), [contrato candidato](ATTENTION_COMPOSITION_SPEC.md), [caso](ATTENTION_CASE.md) ([JSON](ATTENTION_CASE.json)), [QA](QA_AND_LAB_PROTOCOLS.md), [handoff](HANDOFF.md). Sem execução de renderer ou percepção medida.

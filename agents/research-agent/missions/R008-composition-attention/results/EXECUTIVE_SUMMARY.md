@@ -1,0 +1,12 @@
+# R008 — Resumo executivo
+Pesquisa G1 documental, 2026-12-14. R007 aprovada, main bfe454dde93af24cfefe4b86ef0662c739dd9e86. 11 entregáveis, 38 evidências (35 documented, 2 inferred, 1 unknown), 48 técnicas. Uso pessoal ADR-0007, sem engine, instalação, render, benchmark ou estudo humano.
+## Decisões candidatas
+- Direção de atenção começa pela tarefa e proposições, não por saliência bruta. Gestalt é interação de pistas, não regras absolutas; organizar figura-fundo, massa, alinhamento, escala, negativo, profundidade e grupos com semântica.
+- Separar intenção focal, proxy geométrico/temporal, predição estatística, observação de gaze e resultado humano. Foco composto para comparação/relação, sem exigir fixação simultânea. 
+- Representar concorrência por vetor explicável por beat: onsets, active writers, visible changes, novos fatos, motion global/relative, contraste nominal, overlap, safe bounds e janelas. Sem score como probabilidade de atenção, nem número universal de objetos/movimentos.
+- Proteger dado/identidade/unidade e texto; resolver conflitos reduzindo ou sequenciando decor, reposicionando, agrupando, mantendo ou cortando quando intenção pede. R002–R007 integradas; v0.2 autoridade, AttentionSpec/CompositionSpec v0.3 candidatos.
+- Cor/luminância em pares locais, redundância além de hue, shaping PT-BR, device/ambiente, flash e conforto: WCAG/EBU referências limitadas, nenhum certificado de vídeo. 
+## AT-R008-01
+Um Living Shot híbrido de 20s/600f/30fps, 6 beats, 5 transferências planejadas, 2 operandos no beat relacional. A8/B5 min fictícios, B escolhido apenas por tempo, texto PT-BR, marcador 2D persistente, câmera fixa, repouso120f. V0 stagger decor, V1 all decor concurrent, V2 remove. 1800 estados amostrados, 3600 comparações same-process, 12 microchecks negativos, zero erros nos checks executados. W_joint 150f em todas, concorrência b3 layer-frames59/177/0, peak1/3/0, quiet91/91/150. CR nominal text/background14.87, text/panel11.18; bounds/ROI planejados seguros, nenhum oclusor superior opaco modelado intersecta alvos. Não tinta real, leitura, gaze, gosto ou conforto. 
+## Protocolos e lacunas
+Refinar LAB-002/004/005/006/007/008 preservando fixtures e controles aceitos, futuros testes autorizados; técnica/semântica/arte separadas. Sem engine escolhida. Font binding/shaping/actual ink, pixel/contrast, moving preview, attention/comprehension/comfort unknown; R009 metáfora e R010 gosto aprofundam sem iniciar.

@@ -1,10 +1,11 @@
 {
   "missionId": "R008",
   "issue": 33,
-  "status": "ready",
+  "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "research/R008-composition-attention",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
-  "smokeTestsAllowed": false
+  "smokeTestsAllowed": false,
+  "approvedBy": null
 }
