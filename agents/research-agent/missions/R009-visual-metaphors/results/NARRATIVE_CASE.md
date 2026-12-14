@@ -38,4 +38,29 @@ Per-beat targetSet, support and ROI AABB+12 planned, relational union not gaze. 
 ## Selection / tradeoffs
 A selected for development as it exercises all three families, meaningful concurrency, contrast of pacing and symbolic causality. B more explicit topology, C abstract editorial; either may communicate better. A path may imply hierarchy or equal effort, B dependency arrows may imply sequence, C grouping may be insufficient to convey compatibility. Header/note and guards mitigate, not guarantee interpretation. Different cut counts, layout, event times, exposure and mechanisms confound comparisons; no isolated causal effect or taste ranking. 
 ## Validation plan
-Remote JSON parse, CSVs, IDs, coverage P1–P4 with witness frame ranges, source/target ordered mapping, allowed/forbidden assertions, event DAG/trigger/from-to/lifetime, 900 states each proposal, predicate gate/no premature result, marks/identity, bounds/ROI and exposure, pause, reverse/permuted seeks same process; selected negatives. No engine, render, benchmark, user test, official schema or actual visual quality. Results to be recorded in HANDOFF.
+Remote JSON parse, CSVs, IDs, coverage P1–P4 with witness frame ranges, source/target ordered mapping, allowed/forbidden assertions, event DAG/trigger/from-to/lifetime, 900 states each proposal, predicate gate/no premature result, marks/identity, bounds/ROI and exposure, pause, reverse/permuted seeks same process; selected negatives. No engine, render, benchmark, user test, official schema or actual visual quality. Results recorded below and in HANDOFF.
+
+## Results of analytical data checks
+Remote sampled commit 64b1f190d814cf37b707a75688f2f724a29e0c81. 900 sampled states per alternative, 2,700 total. Core predicate checks A600/B600/C900 (2,100 frames), plus all shots' focus, lifetime, planned geometry, text and timeline checks; 1,800 reverse/permuted seek comparisons per alternative, 5,400 total in the same JS process. Zero errors in checks executed. Each covers all four required propositions by planned witness, not audience understanding. Mapping pairs, scope, ordered args, forbidden assertions, all IDs and action/event graph verified. Three signatures differ in all six declared categorical fields (distance6/6 each pair); this verifies declared structural difference, not global novelty. 
+| Indicator | A | B | C |
+|---|---:|---:|---:|
+| Shots / cuts | 5 / 4 | 2 / 1 | 1 / 0 |
+| Beats | 10 | 6 | 5 |
+| Layer instances incl camera/bg across shots | 35 | 19 | 10 |
+| Events | 15 | 8 | 10 |
+| Actions | 4 | 3 | 3 |
+| Peak active writers | 3 | 1 | 3 |
+| Peak changed visible layers in a shot | 3 | 2 | 3 |
+| Peak simultaneously moving contributions | 3 | 0 | 3 |
+| Frames with >=2 moving contributions | 89 | 0 | 149 |
+| Min modeled non-bg envelope margin px | 21 | 21 | 21 |
+| Min padded focal ROI margin px | 12 | 12 | 12 |
+| Max within-shot position step px/f | 8.714993 | 0 | 3.477112 |
+| Min nominal text/background pair contrast | 7.814292:1 | 11.177986:1 | 7.814292:1 |
+| Core result present frames | 180 | 330 | 360 |
+| Required proposition coverage | 4/4 | 4/4 | 4/4 |
+No cross-cut movement measured; delta counters exclude first local frame; state births counted within shot. B has alpha changes but no position tracks, hence zero moving contributions is not absence of all visual change. A marker max step 8.714993px/f, not comfort. A tile AABB intersections zero (touching permitted), moving marker vs planned label envelope overlap zero, join conditions exact at declared events. C moving-letter envelopes mutually disjoint. These are selected AABB checks, not complete occlusion, pixel, collision or swept-volume proof. Text nominal contrast uses opaque assigned background pairs (text/bg14.874574:1), not real composite/pixels. 
+All reading windows have the requested number of stable nominal frames: A 45/45/60 intro, header600, joint390, result180, final150; B setup300, diagram labels600, result330, summary180; C header900, initial180, joint450, result360, summary180. Windows may overlap; do not sum as reading duration. Same result onset global570 in A/B; C global540, different exposures; not matched perceptual stimuli. Hold within A-living [480,600) and final150, B [420,600), C [720,900); summary birth at B/C hold start counts transition from previous sample, equality within hold. 
+16 selected negative microchecks detected explicit errors: missing map node, reversed only_after args, promoting fiction to fact, forbidden claim, missing witness, 899f duration, invalid relational focus, invalid event order, overlap writer, discontinuous from, missing contribution after payoff, premature join, premature payoff, merged identity, palette-only signature, outside safe. They do not detect implicit interpretation or validate all official schemas. 
+## Geometry adapter clarifications (before render)
+Bounds are planned outer envelopes, not exact path parameters. For A-intro symbol fit circle/square/triangle centered at (960,728) in 56×56 within declared 400×56 envelope (circle r28, square56, triangle points (960,700),(932,756),(988,756)); no stretch to envelope width. A-living source/sink radius20 is outer radius, stroke2 centered at radius19, slot outline outer bounds with stroke inset; tile motif dark #14212B on its colored fill, local mark bounds36×36, label on background below; marker may cover tile mark briefly but not label. B edge AABB is conservative diagonal envelope, not filled polygon; overlap near gate is intentional. C bracket path within envelope. These are explicit adapter instructions only, not a render or additional sample modification.

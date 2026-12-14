@@ -47,3 +47,6 @@ v0.2 projection drops additional targets/mapping/action details, preserves shots
 | N-GAZE | label ROI as measured attention | reject claim |
 | N-INTERPRET | viewer infers equal contributions or universal rule | future semantic review, not automatic detected |
 Negative tests selected structural/analytic only; actual visual interpretation, accessibility, clarity and taste require preview and separately authorized human observation. R009 does not execute R010.
+
+## Case-specific adapter and negative-check notes
+NARRATIVE_CASE.md clarifies intro shape fitting, circle outer radius, outline stroke inset, dark motif fill and edge AABB. Inputs in sampled JSON are unchanged; bounds represent planned envelopes and labels nested within group. No claim actual rendered geometry. Selected negative data microchecks N-MAP-REF/ARGS/MODE/CLAIM, N-COVER, N-DURATION, N-FOCUS, N-EVENT(order), N-WRITER(overlap/from), N-IDENTITY(missing/merged), N-EDGE, N-CAUSAL, N-DIVERSITY, N-BOUNDS were executed as isolated JS mutations; other negatives remain proposed. Explicit forbidden IDs can be checked, unanticipated reader inference cannot be automatically ruled out.

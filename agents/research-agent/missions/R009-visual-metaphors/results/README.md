@@ -1,2 +1,2 @@
 # Resultados R009
-Aguardando execução.
+Dossiê documental — submitted, review pending. 11 entregáveis em ../DELIVERABLES.md. [Resumo](EXECUTIVE_SUMMARY.md), [relatório](TECHNICAL_REPORT.md), [evidências](EVIDENCE.csv), [gramática e 28 exemplos](STORYTELLING_GRAMMAR.md), [modelos](METAPHOR_AND_IDEATION_MODELS.md), [40 técnicas](TECHNIQUES.csv), [contrato candidato](VISUAL_METAPHOR_NARRATIVE_SPEC.md), [caso](NARRATIVE_CASE.md) ([JSON](NARRATIVE_CASE.json)), [QA](QA_AND_LAB_PROTOCOLS.md), [handoff](HANDOFF.md). Sem renderer, avaliação humana ou aprovação própria.

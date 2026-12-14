@@ -5080,7 +5080,7 @@
     "originality": null
   },
   "plannedChecks": {
-    "status": "pending_data_check",
+    "status": "checked_data_only",
     "evidenceIds": [
       "EVD-R009-001",
       "EVD-R009-002",
@@ -5096,6 +5096,108 @@
       "EVD-R009-029",
       "EVD-R009-030",
       "EVD-R009-031"
-    ]
+    ],
+    "dataReview": {
+      "sampledCommit": "64b1f190d814cf37b707a75688f2f724a29e0c81",
+      "frameStates": 2700,
+      "corePredicateSamples": 2100,
+      "seekComparisonsSameProcess": 5400,
+      "perProposalSeekComparisons": 1800,
+      "selectedNegativeMicrochecks": 16,
+      "failedChecks": 0,
+      "propositionsCoveredPerProposal": 4,
+      "signatureHammingDistance": {
+        "AB": 6,
+        "AC": 6,
+        "BC": 6,
+        "fields": 6
+      },
+      "nominalTextOnBgContrast": 14.874574284752116,
+      "results": [
+        {
+          "id": "A",
+          "shots": 5,
+          "beats": 10,
+          "layers": 35,
+          "events": 15,
+          "actions": 4,
+          "frames": 900,
+          "cutCount": 4,
+          "corePredicateSamples": 600,
+          "coreResultFrames": 180,
+          "peakActiveWriters": 3,
+          "peakChangedLayers": 3,
+          "peakMovingContributions": 3,
+          "framesAtLeastTwoMovingContributions": 89,
+          "minEnvelopeSafeMarginPx": 21,
+          "minFocalROIMarginPx": 12,
+          "maxPositionStepPxPerFrame": 8.714993132925656,
+          "minNominalTextContrast": 7.814292397819496,
+          "windowCounts": {
+            "A-intro-A-letter": 45,
+            "A-intro-B-letter": 45,
+            "A-intro-C-letter": 60,
+            "A-living-header": 600,
+            "A-living-joint-labels": 390,
+            "A-living-result": 180,
+            "A-final-summary": 150
+          }
+        },
+        {
+          "id": "B",
+          "shots": 2,
+          "beats": 6,
+          "layers": 19,
+          "events": 8,
+          "actions": 3,
+          "frames": 900,
+          "cutCount": 1,
+          "corePredicateSamples": 600,
+          "coreResultFrames": 330,
+          "peakActiveWriters": 1,
+          "peakChangedLayers": 2,
+          "peakMovingContributions": 0,
+          "framesAtLeastTwoMovingContributions": 0,
+          "minEnvelopeSafeMarginPx": 21,
+          "minFocalROIMarginPx": 12,
+          "maxPositionStepPxPerFrame": 0,
+          "minNominalTextContrast": 11.177985905925212,
+          "windowCounts": {
+            "B-setup-labels": 300,
+            "B-diagram-labels": 600,
+            "B-diagram-result": 330,
+            "B-diagram-summary": 180
+          }
+        },
+        {
+          "id": "C",
+          "shots": 1,
+          "beats": 5,
+          "layers": 10,
+          "events": 10,
+          "actions": 3,
+          "frames": 900,
+          "cutCount": 0,
+          "corePredicateSamples": 900,
+          "coreResultFrames": 360,
+          "peakActiveWriters": 3,
+          "peakChangedLayers": 3,
+          "peakMovingContributions": 3,
+          "framesAtLeastTwoMovingContributions": 149,
+          "minEnvelopeSafeMarginPx": 21,
+          "minFocalROIMarginPx": 12,
+          "maxPositionStepPxPerFrame": 3.477112095866216,
+          "minNominalTextContrast": 7.814292397819496,
+          "windowCounts": {
+            "C-editorial-header": 900,
+            "C-editorial-initial-letters": 180,
+            "C-editorial-joint-letters": 450,
+            "C-editorial-result": 360,
+            "C-editorial-summary": 180
+          }
+        }
+      ],
+      "limits": "JS from remote manifest, same process; envelope/lifetime/alpha and stable planned text layout only, not raster or human perception; no actual occlusion, text ink, fresh process, official schema, engine, benchmark or efficacy. Inference checks detect explicit IDs and predicates only, not latent interpretation."
+    }
   }
 }
