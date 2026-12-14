@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "12bee5da3e86e02be0ac249fc9652950ea9bafcf",
+  "observedMainShaBeforeWrite": "1a1525438f1150725243f857446c04f845da2fe0",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -32,7 +32,10 @@
       "id": "R010",
       "status": "ready",
       "issue": 41,
-      "branch": "research/R010-aesthetic-intelligence"
+      "branch": "research/R010-aesthetic-intelligence",
+      "executor": "Codex",
+      "remoteBranchObservedSha": "12bee5da3e86e02be0ac249fc9652950ea9bafcf",
+      "prObserved": null
     },
     "future": [
       "R011",
@@ -57,7 +60,9 @@
       "id": "V008",
       "status": "ready",
       "issue": 42,
-      "branch": "lab/V008-living-shots"
+      "branch": "lab/V008-living-shots",
+      "prObserved": 43,
+      "prHeadObserved": "e4d10f0be17bbfec3ae1827162f4ed1d1221d26a"
     },
     "future": [
       "V009",
@@ -91,19 +96,21 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "in_progress",
+      "status": "completed_failure_logs_not_reviewed_this_round",
       "previousRun": 49281062971,
       "previousConclusion": "failure_apt_pin_unavailable",
       "workflow": ".github/workflows/lab-v006-preview.yml",
       "localRenderStatus": "reported_success_5_videos",
-      "run": 49296205179
+      "run": 49296205179,
+      "conclusion": "failure"
     },
     {
       "id": "V007-REMOTE",
-      "status": "in_progress",
+      "status": "completed_success_artifact_not_checked_this_round",
       "workflow": ".github/workflows/lab-v007-preview.yml",
       "localRenderStatus": "reported_success_4_videos",
-      "run": 49296205372
+      "run": 49296205372,
+      "conclusion": "success"
     }
   ],
   "constraints": {
@@ -112,7 +119,7 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "audit R010/V008 when submitted; prepare R011 for Codex and V009 if eligible; verify V006/V007 remote runs; maintain handoff",
+  "next": "audit R010 Codex and V008 PR43 when owner signals; inspect V006 retry failure and V007 successful run artifacts; release R011/V009 if eligible",
   "lastValidation": {
     "run": 49296205452,
     "conclusion": "success"
@@ -120,9 +127,10 @@
   "agentEnvironments": {
     "orchestrator": "ChatGPT Web",
     "research": {
-      "R001ThroughR010": "ChatGPT Web",
+      "R001ThroughR009": "ChatGPT Web",
+      "R010": "started in ChatGPT Web; resumed in Codex by owner",
       "fromR011": "Codex",
-      "transitionStatus": "owner_approved_pending_R010_review_and_R011_release",
+      "transitionStatus": "owner_reports_setup_complete_and_R010_assigned",
       "workspace": "separate clone of same EL-BANANA repository"
     },
     "visualLab": "Codex"

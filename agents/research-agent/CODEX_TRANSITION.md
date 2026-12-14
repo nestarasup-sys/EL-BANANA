@@ -1,19 +1,12 @@
 # Research Agent — transição para Codex
-Decisão do proprietário em 2026-12-14. R010 continua no ChatGPT Web. R011 planejada para Codex, ainda não liberada. Não iniciar nem criar branch da missão até auditoria e ordem do orquestrador.
-## Preparação local (uma vez)
-1. Criar pasta vazia exclusiva, por exemplo EL-BANANA-Research, fora do clone do LAB.
-2. Dentro dela, com Git instalado e autenticação normal do proprietário, executar:
-```sh
-git clone https://github.com/nestarasup-sys/EL-BANANA.git .
-git status --short
-git branch --show-current
-git remote -v
-```
-O destino `.` exige pasta vazia. Não executar `git init`, criar outro repositório remoto, copiar node_modules do LAB ou inserir tokens em comandos/documentos. Se já houver clone, verificar remote e working tree antes de atualizar; não apagar alterações.
-3. Abrir projeto local Codex apontando para a raiz desse clone; chat exclusivo Research. O LAB mantém seu próprio projeto/pasta. Usar permissões normais com menor acesso necessário; rede apenas para GitHub e pesquisa oficial conforme autorização. Sem full access indiscriminado, segredos ou gastos.
-## Prompt de preparação (não executa missão)
-Você é o Research Agent do EL-BANANA. Este é seu clone exclusivo. Confira git remote, branch e estado local; leia AGENTS.md da raiz, agents/research-agent/AGENTS.md, README.md, RESEARCH_PROTOCOL.md, MISSION_QUEUE.md, agents/COORDINATION.md e ADR-0007. Reconheça o estado das missões a partir da main e prepare-se para a R011. Não crie branch, commit, PR, não altere arquivos, não execute R011/R012. Aguarde a ordem de missão formal. Informe SHA e se há bloqueio de acesso. Não altere o trabalho do Lab.
-## Após liberação
-A ordem formal R011 fornecerá branch, issue, diretório, entregáveis e testes autorizados. Atualizar main com fast-forward somente se working tree limpa, criar branch exclusiva a partir de main atualizada, registrar SHA de base. Ler índices curados e referências relevantes R001–R010; não repetir pesquisa aprovada. Pesquisa com fontes rastreáveis e pequenos ensaios analíticos/mocks conforme missão. Submeter resultados no escopo, testes reais e lacunas, push e PR para main, sem autoaprovação/merge/force push. O orquestrador audita. R011 não é autorização para construir a engine, executar APIs pagas ou acionar agentes automaticamente.
-## Referência operacional
-Codex pode utilizar AGENTS.md para orientação de repositório; ver documentação OpenAI https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex e https://developers.openai.com/blog/mastering-codex-remote-for-engineering . Clone separado é escolha operacional do EL-BANANA para reduzir conflito local e facilitar onboarding; worktree separado é alternativa, não exigência. Nenhuma pasta local foi criada pelo orquestrador.
+Decisão do proprietário em 2026-12-14. Migração antecipada para R010: conversa Web travou, R010 já estava liberada. Proprietário informa que preparou projeto Codex e enviou R010. R011 permanece planned, não liberada.
+## Estado verificado na transição
+Main observada: 1a1525438f1150725243f857446c04f845da2fe0. Branch research/R010-aesthetic-intelligence existe no SHA 12bee5da3e86e02be0ac249fc9652950ea9bafcf (estado inicial); results/README.md diz Aguardando execução, STATUS ready, Issue #41 aberta, nenhuma PR R010 observada. Não sabemos se houve texto não publicado no chat antigo. R001–R009 integradas e preservadas. Não afirmar perda de texto local ou aprovação R010.
+## Ambiente
+Clone exclusivo EL-BANANA-Research, separado do Lab, mesmo GitHub. Se ainda não existir clone, em pasta vazia usar git clone https://github.com/nestarasup-sys/EL-BANANA.git . ; se já existe, verificar remote e working tree. Não criar outro repositório, apagar alterações, compartilhar working tree, inserir tokens ou usar força. Permissões normais e rede autorizada.
+## Retomada R010
+O Codex é o executor responsável; não iniciar segunda entrega no Web. Verificar git status, remote, branch e fetch; atualizar a base quando seguro, sem sobrescrever trabalho local/remoto. Usar a branch existente research/R010-aesthetic-intelligence e Issue #41; se já está trabalhando nela, continuar. Se surgirem resultados publicados, inspecionar e aproveitar os válidos. Ler AGENTS global/local, RESEARCH_PROTOCOL, MISSION_QUEUE, missão R010 e índices R001–R009. Entregar os onze resultados originais da R010, escopo documental, sem engine, render, instalação ou serviço pago. Push normal e PR para main, Refs #41. Não iniciar R011 nem autoaprovar.
+## Missões seguintes
+Após auditoria e liberação formal da R011, seguir instruções específicas, branch/issue/escopo/testes permitidos. Separar equipe atual de P&D da futura arquitetura interna de produção. Ensaios locais com mocks somente quando autorizados. Não chamar outros agentes ou APIs pagas automaticamente.
+## Observação
+Proprietário informa preparação local; orquestrador não inspecionou filesystem ou chat Codex. GitHub é fonte do estado publicado.
