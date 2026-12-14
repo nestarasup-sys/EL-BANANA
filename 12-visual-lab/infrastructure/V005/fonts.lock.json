@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "policy": "official immutable release source; compare computed SHA-256 with a reviewed value before render",
+  "fonts": [
+    {
+      "id": "inter-4.1-variable",
+      "family": "Inter V005",
+      "version": "4.1",
+      "releaseCommit": "e3a3d4c",
+      "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip",
+      "license": "SIL Open Font License 1.1",
+      "licenseSource": "https://github.com/rsms/inter/blob/v4.1/LICENSE.txt",
+      "archiveAsset": "Inter-4.1.zip",
+      "archivePath": "font-cache/Inter-4.1.zip",
+      "archiveSha256": null,
+      "fontFile": "public/fonts/InterVariable.ttf",
+      "fontSha256": null,
+      "axes": null,
+      "axisInspection": "pending actual font-table inspection in approved ephemeral runner"
+    },
+    {
+      "id": "source-sans-3.052r-variable",
+      "family": "Source Sans V005",
+      "version": "3.052R",
+      "releaseCommit": "ed18089",
+      "source": "https://github.com/adobe-fonts/source-sans/releases/download/3.052R/WOFF2-source-sans-3.052R.zip",
+      "license": "SIL Open Font License 1.1; Reserved Font Name: Source",
+      "licenseSource": "https://github.com/adobe-fonts/source-sans/blob/3.052R/LICENSE.md",
+      "archiveAsset": "WOFF2-source-sans-3.052R.zip",
+      "archivePath": "font-cache/WOFF2-source-sans-3.052R.zip",
+      "archiveSha256": null,
+      "fontFile": "public/fonts/SourceSans3VF-Upright.ttf.woff2",
+      "fontSha256": null,
+      "axes": null,
+      "axisInspection": "pending actual font-table inspection in approved ephemeral runner"
+    }
+  ]
+}

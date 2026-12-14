@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "mission": "V005",
+  "status": "production-contract-draft",
+  "reviewStatus": "orchestrator-aesthetic-review-pending",
+  "concept": "A cidade desacelera por um instante para que a luz termine uma frase.",
+  "script": "Quando a cidade fecha os olhos, a luz aprende a falar devagar.",
+  "medium": "code-only typography and vector marks; no external imagery or audio",
+  "canvas": { "width": 640, "height": 360, "fps": 30, "durationInFrames": 450, "durationSeconds": 15 },
+  "palette": {
+    "night": "#10161b",
+    "deepGreen": "#142020",
+    "paper": "#f5f2e9",
+    "muted": "#84919a",
+    "mint": "#a9d7c8",
+    "warmMarker": "#f5b94c"
+  },
+  "type": {
+    "primary": { "family": "Inter V005", "sourceVersion": "4.1", "role": "poem and focus words", "sizesPx": [46, 47, 49, 54], "weights": [500, 600] },
+    "support": { "family": "Source Sans V005", "sourceVersion": "3.052R", "role": "previous-line echo and quiet notes", "sizesPx": [23, 30], "weight": 400 },
+    "labels": { "family": "Inter V005", "sizePx": 10, "weight": 500, "trackingPx": 2.3 },
+    "loading": "local exact-version font assets; render aborts if either file is absent"
+  },
+  "compositionInvariants": [
+    "Keep all poem text as NFC canonical strings while retaining raw source in the typography API.",
+    "Use explicit line breaks and fixed 640x360 coordinates; never shrink to fit or reflow text during a shot.",
+    "Animate a complete shaped run through clip masks; stagger semantic word groups only with measured mask bounds.",
+    "Keep the full poem readable after the living-shot word reveals settle.",
+    "Keep vector movement subordinate to the text and keep the shot silent."
+  ],
+  "shotVariationAxes": ["centered mask reveal", "eclipse echo", "semantic word stagger with curved guide", "static editorial block"],
+  "accessibilityAndReview": {
+    "contrastAndPortugueseInkBounds": "requires actual-font render and frame inspection",
+    "noFallback": true,
+    "visualApproval": "pending Orchestrator review"
+  }
+}

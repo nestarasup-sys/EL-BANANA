@@ -1,0 +1,395 @@
+# Proposed V004 source patch. Generated from the reviewed V004 baseline and V005 corrected copies.
+
+diff --git a/12-visual-lab/infrastructure/V004/src/studies.ts b/12-visual-lab/infrastructure/V004/src/studies.ts
+index 41346ce..785cb41 100644
+--- a/12-visual-lab/infrastructure/V004/src/studies.ts
++++ b/12-visual-lab/infrastructure/V004/src/studies.ts
+@@ -1,15 +1,47 @@
+-import { assertCausalOrder, cubicPathToSvg, lerp, morphCubicPath, normalizeProgress, opacity, parallaxOffset, rotate, scale, seededUnit, springResponse, staggerProgress, strokeReveal, translate, type CubicPath } from "./motion.ts";
++import {
++  assertCausalOrder,
++  approximateArcLength,
++  cubicPathToSvg,
++  lerp,
++  morphCubicPath,
++  normalizeProgress,
++  opacity,
++  parallaxOffset,
++  rotate,
++  sampleCubicByLength,
++  scale,
++  seededUnit,
++  springResponse,
++  strokeReveal,
++  type CubicPath,
++} from "./motion.ts";
+ 
+-export const microStudies = [
+-  { id: "weight-anticipation", intent: "Sell mass with a small anticipatory lift, decisive drop, and damped settle.", counterexample: "A weightless object with equal-duration upward and downward motion and no settle." },
+-  { id: "reaction-settle", intent: "Make the receiving tile react only after the arriving token lands, then settle.", counterexample: "The tile moves before contact or snaps to rest in one frame." },
+-  { id: "parallax-layers", intent: "Create depth by coupling layer offsets to a single camera delta at different depths.", counterexample: "Every layer moves the same distance, flattening the depth cue." },
+-  { id: "compatible-morph", intent: "Morph equal-topology cubic contours while preserving the path's authored segment correspondence.", counterexample: "Changing path command counts mid-transition, causing an undefined interpolation." },
+-  { id: "staggered-echo", intent: "Give repeated echoes a shared cadence with explicit frame offsets and stable seeded accents.", counterexample: "Independent random delays that change with render order." },
+-  { id: "layered-choreography", intent: "Hold one uninterrupted six-second plan with three beats, concurrent layers, and a causal focus handoff.", counterexample: "Treating each beat as a cut, moving every layer together, or signaling the destination before arrival." },
+-] as const;
++const floorY = 286;
++const weightBottomY = 158;
++const weightImpactOffset = floorY - weightBottomY;
++
++const liveRoute: CubicPath = [
++  [
++    { x: 58, y: 180 },
++    { x: 190, y: 180 },
++    { x: 220, y: 112 },
++    { x: 300, y: 180 },
++  ],
++  [
++    { x: 300, y: 180 },
++    { x: 380, y: 248 },
++    { x: 422, y: 248 },
++    { x: 486, y: 180 },
++  ],
++];
++
++function pathLengths(path: CubicPath): number[] {
++  return path.map((segment) => approximateArcLength(segment, 512));
++}
++
++const routeSegmentLengths = pathLengths(liveRoute);
++const routeArcLength = routeSegmentLengths.reduce((sum, length) => sum + length, 0);
+ 
+-export type StudyState = Readonly<Record<string, unknown>>;
+ const loopCircle: CubicPath = [
+   [{ x: 0, y: -34 }, { x: 19, y: -34 }, { x: 34, y: -19 }, { x: 34, y: 0 }],
+   [{ x: 34, y: 0 }, { x: 34, y: 19 }, { x: 19, y: 34 }, { x: 0, y: 34 }],
+@@ -23,34 +55,102 @@ const loopDiamond: CubicPath = [
+   [{ x: -40, y: 0 }, { x: -27, y: -13 }, { x: -13, y: -27 }, { x: 0, y: -40 }],
+ ];
+ 
++export const microStudies = [
++  { id: "weight-anticipation", intent: "Sell mass with a small anticipatory lift, decisive drop, and floor-preserving settle.", counterexample: "An object that moves through the floor or scales from the origin on impact." },
++  { id: "reaction-settle", intent: "React the receiving tile on the frame its arriving token reaches the center.", counterexample: "A tile that reacts before contact or a token that arrives a frame late." },
++  { id: "parallax-layers", intent: "Create depth by coupling layer offsets to a single camera delta at different depths.", counterexample: "Every layer moves the same distance, flattening the depth cue." },
++  { id: "compatible-morph", intent: "Morph equal-topology cubic contours while preserving authored segment correspondence.", counterexample: "Changing path command counts mid-transition." },
++  { id: "staggered-echo", intent: "Give repeated echoes a shared cadence with seeded accents consumed by the renderer.", counterexample: "Independent random delays or unused accent state." },
++  { id: "layered-choreography", intent: "Hold one six-second plan with one shared curved path and a causal focus handoff.", counterexample: "A packet on a line over a curve or a destination that moves before arrival." },
++] as const;
++
++function samplePathByLength(path: CubicPath, t: number) {
++  const p = Math.max(0, Math.min(1, t));
++  const lengths = routeSegmentLengths;
++  const total = lengths.reduce((sum, length) => sum + length, 0);
++  let remaining = total * p;
++  for (let index = 0; index < path.length; index++) {
++    const length = lengths[index]!;
++    if (remaining <= length || index === path.length - 1) {
++      return sampleCubicByLength(path[index]!, length === 0 ? 0 : remaining / length, 128);
++    }
++    remaining -= length;
++  }
++  return path[path.length - 1]![3];
++}
++
++export const correctedStudies = [
++  { id: "weight-anticipation", correction: "floor-preserving contact and bottom-pivot squash" },
++  { id: "reaction-settle", correction: "actual token/tile contact agrees with frame 13" },
++  { id: "parallax-layers", correction: "unchanged reference study" },
++  { id: "compatible-morph", correction: "unchanged reference study" },
++  { id: "staggered-echo", correction: "seed, scale, and accent reach presentation" },
++  { id: "layered-choreography", correction: "one curved path, one sampler, causal arrival, frozen hold" },
++  { id: "resolution-hold", correction: "all rendered channels stop at frame 45" },
++] as const;
++
+ export function weightAnticipationState(frame: number) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
+   const lift = normalizeProgress(frame, 0, 9);
+   const drop = normalizeProgress(frame, 9, 20);
+-  const settle = springResponse(Math.max(0, frame - 19), { mass: 1.6, stiffness: 95, damping: 18, fps: 30 });
+-  const y = frame < 9 ? lerp(0, -17, 1 - (1 - lift) ** 3) : frame < 20 ? lerp(-17, 109, drop) : 124 + 16 * (settle - 1);
+-  const squash = frame >= 19 && frame <= 22 ? 1 + 0.13 * (1 - Math.abs(frame - 20.5) / 1.5) : 1;
+-  return { y, squash, shadowScale: 1 - Math.min(0.25, Math.max(0, y) / 560), grounded: frame >= 26 };
++  const y = frame < 9
++    ? lerp(0, -17, 1 - (1 - lift) ** 3)
++    : frame < 20
++      ? lerp(-17, weightImpactOffset, drop)
++      : weightImpactOffset + (frame < 38
++        ? -14 * Math.sin(Math.PI * Math.max(0, Math.min(1, (frame - 20) / 18)) ) * Math.exp(-4 * Math.max(0, frame - 20) / 18)
++        : 0);
++  const atContact = frame === 19;
++  return {
++    y,
++    squashX: atContact ? 1.08 : 1,
++    squashY: atContact ? 0.88 : 1,
++    groundContactY: weightBottomY + y,
++    contactFrame: 19,
++    shadowScale: 1 - Math.min(0.25, Math.max(0, y) / 560),
++    grounded: frame >= 38,
++  };
++}
++
++export function weightPresentation(frame: number) {
++  const state = weightAnticipationState(frame);
++  const centerX = 320;
++  const leftX = 277;
++  const rightX = 363;
++  const topY = 96;
++  const bottomY = weightBottomY;
++  return {
++    ...state,
++    transform: `translate(0 ${state.y}) translate(${centerX} ${bottomY}) scale(${state.squashX} ${state.squashY}) translate(${-centerX} ${-bottomY})`,
++    renderedBounds: {
++      left: centerX + (leftX - centerX) * state.squashX,
++      right: centerX + (rightX - centerX) * state.squashX,
++      top: state.y + bottomY + (topY - bottomY) * state.squashY,
++      bottom: state.groundContactY,
++    },
++  };
+ }
+ 
+ export function reactionSettleState(frame: number) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
+-  const tokenX = lerp(54, 164, normalizeProgress(frame, 0, 13));
+-  const reactionAge = Math.max(0, frame - 13);
+-  const response = springResponse(reactionAge, { mass: 1, stiffness: 125, damping: 17, initialVelocity: 0, fps: 30 });
+-  return { tokenX, tileScale: 1 + (response - 1) * 0.16, reactionStarted: frame >= 13, contactFrame: 13 };
++  const contactFrame = 13;
++  const tokenX = lerp(54, 164, normalizeProgress(frame, 0, contactFrame + 1));
++  const response = springResponse(Math.max(0, frame - contactFrame), {
++    mass: 1,
++    stiffness: 125,
++    damping: 17,
++    initialVelocity: 0,
++    fps: 30,
++  });
++  const tileScale = frame < contactFrame ? 1 : 1 + (response - 1) * 0.16;
++  return { tokenX, tokenRadius: 13, tileCenterX: 164, tileScale, reactionStarted: frame >= contactFrame, contactFrame };
+ }
+ 
+ export function parallaxStudyState(frame: number) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
+   const cameraX = lerp(-42, 42, normalizeProgress(frame, 0, 30));
+   const camera = { x: cameraX, y: 0 };
+-  return {
+-    cameraX,
+-    far: parallaxOffset(camera, 0.18),
+-    middle: parallaxOffset(camera, 0.52),
+-    near: parallaxOffset(camera, 0.9),
+-  };
++  return { cameraX, far: parallaxOffset(camera, 0.18), middle: parallaxOffset(camera, 0.52), near: parallaxOffset(camera, 0.9) };
+ }
+ 
+ export function morphStudyState(frame: number) {
+@@ -62,40 +162,97 @@ export function morphStudyState(frame: number) {
+ 
+ export function staggerStudyState(frame: number, seed = 47) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
++  const colors = ["#8ca0ba", "#6eddd1", "#ed9ee7", "#f5b94c"] as const;
+   return Array.from({ length: 5 }, (_, index) => {
+-    const p = staggerProgress(frame, 0, 12, index, 4);
+-    return { index, x: 68 + index * 50, progress: p, y: 176 - Math.sin(p * Math.PI) * 18, scale: 0.65 + 0.35 * p, accent: seededUnit(seed, `echo-${index}`) };
++    const progress = normalizeProgress(frame, index * 4, index * 4 + 12);
++    const accent = seededUnit(seed, `echo-${index}`);
++    const colorIndex = Math.min(colors.length - 1, Math.floor(accent * colors.length));
++    return {
++      index,
++      x: 68 + index * 50,
++      y: 176 - Math.sin(progress * Math.PI) * 18,
++      progress,
++      scale: 0.65 + 0.35 * progress,
++      radius: 5 + 3 * progress,
++      opacity: opacity(progress * 0.62).opacity,
++      accent,
++      fill: colors[colorIndex]!,
++    };
+   });
+ }
+ 
+-/** Local 180-frame plan: 3 continuous 60-frame beats; destination response follows arrival at frame 120. */
++/** 180-frame corrected V004 plan. The packet and the route share the same cubic geometry. */
+ export function layeredChoreographyState(frame: number) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
+   const f = Math.max(0, Math.min(179, frame));
+   const beat = f < 60 ? 0 : f < 120 ? 1 : 2;
+-  const packetX = lerp(58, 300, normalizeProgress(f, 0, 120));
+-  const routeProgress = strokeReveal(normalizeProgress(f, 60, 120));
++  const routeProgress = f < 60
++    ? 0
++    : strokeReveal(lerp(0, 1, ((f - 60) / 59) < 0.5 ? 4 * ((f - 60) / 59) ** 3 : 1 - ((-2 * ((f - 60) / 59) + 2) ** 3) / 2));
++  const packet = samplePathByLength(liveRoute, routeProgress);
+   const destinationAge = Math.max(0, f - 120);
+-  if (destinationAge > 0) assertCausalOrder(120, 120 + destinationAge, 1);
+-  const destinationResponse = springResponse(destinationAge, { mass: 1.2, stiffness: 105, damping: 20, fps: 30 });
+-  const echoes = staggerStudyState(f - 52, 47).map((echo) => ({ ...echo, opacity: opacity(echo.progress).opacity }));
++  if (destinationAge > 0) assertCausalOrder(119, 120 + destinationAge - 1, 1);
++  const sampledAge = Math.min(40, destinationAge);
++  const response = springResponse(sampledAge, { mass: 1.2, stiffness: 105, damping: 20, fps: 30 });
++  const echoes = staggerStudyState(f - 52, 47);
+   const focus = beat === 0 ? "packet" : beat === 1 ? "route" : "destination";
+   return {
+-    frame: f, beat, focus, packetX, routeProgress, routeD: cubicPathToSvg(loopDiamond),
+-    destinationScale: scale(destinationResponse, destinationResponse).scaleX,
+-    destinationRotation: rotate((destinationResponse - 1) * 8).rotateDeg,
+-    echoes, backgroundOffset: parallaxOffset({ x: packetX - 58, y: 0 }, 0.12),
+-    arrivalEventFrame: 120, resting: f >= 160,
++    frame: f,
++    beat,
++    focus,
++    packet,
++    packetX: packet.x,
++    packetY: packet.y,
++    routeProgress,
++    routeD: cubicPathToSvg(liveRoute),
++    routeLength: routeArcLength,
++    destinationAge,
++    destinationScale: scale(1 - 0.16 * (1 - response), 1 - 0.16 * (1 - response)).scaleX,
++    destinationRotation: rotate((1 - response) * 8).rotateDeg,
++    echoes,
++    backgroundOffset: parallaxOffset({ x: packet.x - 58, y: packet.y - 180 }, 0.12),
++    arrivalFrame: 120,
++    arrivalEventFrame: 120,
++    arrived: f >= 120,
++    resting: f >= 160,
++  };
++}
++
++/** Renderer-facing props. Tests target this function and the Remotion component consumes every field. */
++export function layeredChoreographyPresentation(frame: number) {
++  const state = layeredChoreographyState(frame);
++  return {
++    frame: state.frame,
++    route: { d: state.routeD, length: state.routeLength, progress: state.routeProgress, opacity: state.beat >= 1 ? 0.9 : 0.18 },
++    packet: { x: state.packet.x, y: state.packet.y, opacity: state.focus === "packet" ? 1 : 0.76 },
++    destination: {
++      x: 486,
++      y: 180,
++      scale: state.destinationScale,
++      rotation: state.destinationRotation,
++      arrived: state.arrived,
++      resting: state.resting,
++    },
++    echoes: state.echoes.map((echo) => ({
++      cx: echo.x,
++      cy: 274 + echo.y - 176,
++      r: echo.radius * echo.scale,
++      fill: echo.fill,
++      opacity: echo.opacity,
++    })),
++    backgroundOffset: state.backgroundOffset,
++    focus: state.focus,
+   };
+ }
+ 
+ export function resolutionState(frame: number) {
+   if (!Number.isInteger(frame)) throw new RangeError("frame must be an integer");
+-  const p = normalizeProgress(frame, 0, 60);
+-  return { scale: lerp(1, 0.96, p), opacity: 1 - 0.08 * p, still: frame >= 45 };
++  const p = normalizeProgress(frame, 0, 46);
++  const resolved = { scale: lerp(1, 0.96, p), opacity: 1 - 0.08 * p };
++  return { ...resolved, still: frame >= 45 };
+ }
+ 
+-/** Pure top-level timeline state for frame-order and process-restart verification. */
++/** Pure V004 360-frame timeline retained for compatibility with the reviewed source. */
+ export function compositionState(frame: number) {
+   if (!Number.isInteger(frame) || frame < 0 || frame >= 360) throw new RangeError("composition frame must be an integer in [0, 360)");
+   if (frame < 30) return { shot: "weight-anticipation", localFrame: frame, state: weightAnticipationState(frame) };
+
+diff --git a/12-visual-lab/infrastructure/V004/src/Video.tsx b/12-visual-lab/infrastructure/V004/src/Video.tsx
+index cbde5da..d76751e 100644
+--- a/12-visual-lab/infrastructure/V004/src/Video.tsx
++++ b/12-visual-lab/infrastructure/V004/src/Video.tsx
+@@ -1,7 +1,7 @@
+ import React from "react";
+ import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
+ import { approximateArcLength } from "./motion.ts";
+-import { layeredChoreographyState, morphStudyState, parallaxStudyState, reactionSettleState, resolutionState, staggerStudyState, weightAnticipationState } from "./studies.ts";
++import { layeredChoreographyPresentation, morphStudyState, parallaxStudyState, reactionSettleState, resolutionState, weightAnticipationState } from "./studies.ts";
+ 
+ const ink = "#f4f2e9";
+ const muted = "#758399";
+@@ -17,12 +17,12 @@ const WeightStudy: React.FC = () => {
+     <Label>01 / WEIGHT + ANTICIPATION</Label>
+     <path d="M44 286 H596" stroke="#344257" strokeWidth="1" />
+     <ellipse cx="320" cy="282" rx={47 * state.shadowScale} ry="7" fill="#000" opacity="0.42" />
+-    <g transform={`translate(0 ${state.y}) scale(1 ${state.squash})`}>
++    <g transform={`translate(0 ${state.y}) translate(320 158) scale(${state.squashX} ${state.squashY}) translate(-320 -158)`}>
+       <rect x="277" y="96" width="86" height="62" rx="10" fill="#f5b94c" />
+       <path d="M292 114 H348" stroke="#76521f" strokeWidth="4" strokeLinecap="round" opacity="0.55" />
+       <circle cx="320" cy="133" r="5" fill="#fff2d3" />
+     </g>
+-    <Label x={30} y={334}>ANTICIPATE → DROP → SETTLE</Label>
++    <Label x={30} y={334}>ANTICIPATE → CONTACT → SETTLE</Label>
+   </svg></AbsoluteFill>;
+ };
+ 
+@@ -31,11 +31,11 @@ const ReactionStudy: React.FC = () => {
+   return <AbsoluteFill style={base}><svg width={640} height={360} viewBox="0 0 640 360">
+     <Label>02 / REACTION + SETTLE</Label>
+     <path d="M44 248 H596" stroke="#344257" />
+-    <g transform={`translate(164 184) scale(${state.tileScale})`}>
++    <g transform={`translate(${state.tileCenterX} 184) scale(${state.tileScale})`}>
+       <rect x="-38" y="-38" width="76" height="76" rx="15" fill="#23354b" stroke="#56d6c5" strokeWidth="2" />
+       <path d="M-12 0 H12 M0 -12 V12" stroke="#56d6c5" strokeWidth="4" strokeLinecap="round" />
+     </g>
+-    <circle cx={state.tokenX} cy="184" r="13" fill="#f5b94c" />
++    <circle cx={state.tokenX} cy="184" r={state.tokenRadius} fill="#f5b94c" />
+     <path d="M64 219 H142" stroke="#61718a" strokeWidth="1" strokeDasharray="3 6" />
+     <Label x={30} y={334}>CONTACT FRAME 13 / CAUSAL RESPONSE</Label>
+   </svg></AbsoluteFill>;
+@@ -76,9 +76,7 @@ const MorphStudy: React.FC = () => {
+ };
+ 
+ const LivePlan: React.FC = () => {
+-  const frame = useCurrentFrame(); const s = layeredChoreographyState(frame);
+-  const routeLength = 4 * 130;
+-  const echo = staggerStudyState(frame - 52);
++  const frame = useCurrentFrame(); const s = layeredChoreographyPresentation(frame);
+   const focusColor: Record<string, string> = { packet: "#f5b94c", route: "#6eddd1", destination: "#ed9ee7" };
+   return <AbsoluteFill style={base}><svg width={640} height={360} viewBox="0 0 640 360">
+     <g transform={`translate(${s.backgroundOffset.x} ${s.backgroundOffset.y})`} opacity="0.55">
+@@ -86,23 +84,19 @@ const LivePlan: React.FC = () => {
+     </g>
+     <Label>05 / ONE LIVING SHOT · THREE BEATS</Label>
+     <Label x={520} y={30} accent={focusColor[s.focus]}>FOCUS / {s.focus.toUpperCase()}</Label>
+-    <path d="M58 180 C190 180 220 112 300 180 S422 248 486 180" fill="none" stroke="#304259" strokeWidth="2" strokeDasharray="3 8" />
+-    <path d="M58 180 C190 180 220 112 300 180 S422 248 486 180" fill="none" stroke="#6eddd1" strokeWidth="3" strokeDasharray={450} strokeDashoffset={450 * (1 - s.routeProgress)} opacity={s.beat >= 1 ? 0.9 : 0.18} />
+-    <g transform="translate(390 180)" opacity={s.beat >= 1 ? 0.5 : 0.16}>
+-      <path d={s.routeD} fill="none" stroke="#6eddd1" strokeWidth="1.5" strokeDasharray={routeLength} strokeDashoffset={routeLength * (1 - s.routeProgress)} />
+-    </g>
+-    {echo.map((item, i) => <circle key={i} cx={item.x} cy={274 + item.y - 176} r={5 + 3 * item.progress} fill="#8ca0ba" opacity={item.progress * 0.62} />)}
+-    <g transform={`translate(${s.packetX} 180)`} opacity={s.focus === "packet" ? 1 : 0.76}>
++    <path d={s.route.d} fill="none" stroke="#304259" strokeWidth="2" strokeDasharray="3 8" />
++    <path d={s.route.d} fill="none" stroke="#6eddd1" strokeWidth="3" strokeDasharray={s.route.length} strokeDashoffset={s.route.length * (1 - s.route.progress)} opacity={s.route.opacity} />
++    {s.echoes.map((item, index) => <circle key={index} cx={item.cx} cy={item.cy} r={item.r} fill={item.fill} opacity={item.opacity} />)}
++    <g transform={`translate(${s.packet.x} ${s.packet.y})`} opacity={s.packet.opacity}>
+       <circle r="19" fill="#f5b94c" /><circle r="6" fill="#fff2d3" />
+     </g>
+-    <g transform={`translate(486 180) rotate(${s.destinationRotation}) scale(${Math.max(0.001, s.destinationScale)})`}>
++    <g transform={`translate(${s.destination.x} ${s.destination.y}) rotate(${s.destination.rotation}) scale(${s.destination.scale})`}>
+       <rect x="-27" y="-27" width="54" height="54" rx="12" fill="#3a2948" stroke="#ed9ee7" strokeWidth="3" />
+       <circle r="5" fill="#ed9ee7" />
+     </g>
+-    <g opacity={s.focus === "destination" ? 0.9 : 0.2}>
+-      <circle cx="486" cy="180" r="43" fill="none" stroke="#ed9ee7" strokeWidth="1" strokeDasharray="2 7" />
+-    </g>
+-    <Label x={30} y={334}>PACKET → ROUTE → DESTINATION · REST AFTER FRAME 160</Label>
++    <circle cx="486" cy="180" r="43" fill="none" stroke="#ed9ee7" strokeWidth="1" strokeDasharray="2 7" opacity={s.destination.arrived ? 0.9 : 0.2} />
++    <Label x={520} y={334} accent="#ed9ee7">{s.destination.resting ? "RESTING" : "SETTLING"}</Label>
++    <Label x={30} y={334}>PACKET → CURVE → DESTINATION · HOLD FROM FRAME 160</Label>
+   </svg></AbsoluteFill>;
+ };
+ 
+@@ -114,11 +108,11 @@ const Resolution: React.FC = () => {
+       <circle r="74" fill="#162a3b" stroke="#6eddd1" strokeWidth="2" />
+       <path d="M-35 0 L-9 26 L39 -30" fill="none" stroke="#f5b94c" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+     </g>
+-    <Label x={30} y={334}>QUIET END STATE</Label>
++    <Label x={30} y={334}>{s.still ? "QUIET END STATE · FROZEN" : "SETTLING INTO A QUIET END STATE"}</Label>
+   </svg></AbsoluteFill>;
+ };
+ 
+-export const V004Motion: React.FC = () => <AbsoluteFill style={base}>
++export const V004CorrectedMotion: React.FC = () => <AbsoluteFill style={base}>
+   <Sequence from={0} durationInFrames={30}><WeightStudy /></Sequence>
+   <Sequence from={30} durationInFrames={30}><ReactionStudy /></Sequence>
+   <Sequence from={60} durationInFrames={30}><ParallaxStudy /></Sequence>

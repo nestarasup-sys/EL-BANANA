@@ -1,0 +1,33 @@
+{
+  "name": "el-banana-v005-kinetic-typography",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "description": "Disposable Remotion proof of concept for kinetic Portuguese typography",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/v004-corrections/correction-state.test.ts src/v004-corrections/v004-compatibility.test.ts src/typography/typography.test.ts src/typography/b02-extension.test.ts",
+    "test:validator": "python -m unittest scripts.test_validate_output -v",
+    "typecheck": "tsc --noEmit",
+    "font-lock-check": "node scripts/check-font-lock.mjs",
+    "font-check": "node scripts/check-font-assets.mjs",
+    "state-hash": "node --experimental-strip-types scripts/state-hash.mjs",
+    "render": "remotion render src/index.tsx V005KineticTypography outputs/v005-kinetic-typography.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:study": "remotion render src/index.tsx V005Lab001Study outputs/v005-lab001-study.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:gallery": "remotion render src/index.tsx V005Lab001Gallery outputs/v005-lab001-gallery.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:matched-control": "remotion render src/index.tsx V005Lab001MatchedControl outputs/v005-lab001-matched-control.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}

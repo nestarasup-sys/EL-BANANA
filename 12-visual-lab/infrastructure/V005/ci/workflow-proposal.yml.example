@@ -1,0 +1,119 @@
+# INACTIVE REVIEW DRAFT. Do not move to .github/workflows without Orchestrator approval.
+name: V005 Remotion typography preview (proposal)
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [lab/V005-kinetic-typography]
+    paths:
+      - '12-visual-lab/infrastructure/V005/**'
+      - '.github/workflows/lab-v005-preview.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v005-remotion-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/lab/V005-kinetic-typography'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+      REMOTION_TELEMETRY_DISABLED: '1'
+      FFMPEG_DEB_VERSION: '' # Must be reviewed and pinned before activation.
+    steps:
+      - name: Check out reviewed revision without stored credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up pinned Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+
+      - name: Fail closed until tool and font hashes are reviewed
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: |
+          test -n "$FFMPEG_DEB_VERSION"
+          node scripts/check-font-lock.mjs
+
+      - name: Provision pinned FFmpeg in the ephemeral runner
+        timeout-minutes: 5
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update
+          apt-cache madison ffmpeg | awk '{print $3}' | grep -Fx "$FFMPEG_DEB_VERSION"
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$FFMPEG_DEB_VERSION"
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Fetch exact official font release assets
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: |
+          mkdir -p font-cache public/fonts
+          curl --fail --location --retry 3 --output font-cache/Inter-4.1.zip \
+            https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
+          curl --fail --location --retry 3 --output font-cache/WOFF2-source-sans-3.052R.zip \
+            https://github.com/adobe-fonts/source-sans/releases/download/3.052R/WOFF2-source-sans-3.052R.zip
+          unzip -p font-cache/Inter-4.1.zip InterVariable.ttf > public/fonts/InterVariable.ttf
+          unzip -p font-cache/WOFF2-source-sans-3.052R.zip WOFF2/VAR/SourceSans3VF-Upright.ttf.woff2 > public/fonts/SourceSans3VF-Upright.ttf.woff2
+          node scripts/check-font-assets.mjs
+
+      - name: Install exact locked dependencies without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install Remotion browser in the ephemeral runner
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: ./node_modules/.bin/remotion browser ensure
+
+      - name: Test deterministic states and typecheck
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: |
+          mkdir -p outputs
+          npm test
+          python3 -m unittest scripts.test_validate_output -v
+          npm run typecheck
+          node --experimental-strip-types scripts/state-hash.mjs > outputs/state-hash.json
+
+      - name: Render 15 second film with one worker and a hard time limit
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: |
+          mkdir -p outputs/frames
+          timeout --kill-after=30s 9m npm run render
+
+      - name: Make selected frames and contact sheet
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: |
+          ffmpeg -y -v error -i outputs/v005-kinetic-typography.mp4 \
+            -vf "select='eq(n,0)+eq(n,53)+eq(n,90)+eq(n,180)+eq(n,220)+eq(n,359)+eq(n,360)+eq(n,449)'" \
+            -fps_mode passthrough outputs/frames/frame-%02d.png
+          ffmpeg -y -v error -i outputs/v005-kinetic-typography.mp4 \
+            -vf "select='eq(n,0)+eq(n,53)+eq(n,90)+eq(n,180)+eq(n,220)+eq(n,359)+eq(n,360)+eq(n,449)',scale=320:180,tile=4x2" \
+            -frames:v 1 outputs/contact-sheet.png
+
+      - name: Validate metadata, all decoded frames, hashes and artifact budget
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V005
+        run: python3 scripts/validate_output.py --out-dir outputs
+
+      - name: Upload only after every validation passed
+        if: ${{ success() && steps.validate.outputs.pass == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: v005-typography-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            12-visual-lab/infrastructure/V005/outputs/v005-kinetic-typography.mp4
+            12-visual-lab/infrastructure/V005/outputs/contact-sheet.png
+            12-visual-lab/infrastructure/V005/outputs/frames/frame-*.png
+            12-visual-lab/infrastructure/V005/outputs/state-hash.json
+            12-visual-lab/infrastructure/V005/outputs/validation.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "mission": "V005",
+  "status": "not_rendered",
+  "reviewStatus": "pending_orchestrator",
+  "composition": {
+    "id": "V005KineticTypography",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "durationInFrames": 450,
+    "durationSeconds": 15,
+    "livingShot": {
+      "from": 180,
+      "durationInFrames": 180,
+      "durationSeconds": 6,
+      "fullTextVisibleFrom": 220,
+      "fullTextHoldFrames": 140
+    },
+    "stateSha256": "a3d613fd58be02673782d7cd182ed55b3e3a20476845036654f434816bf4f9ec",
+    "renderCommand": "npm run render",
+    "renderStatus": "not_run_font_and_dependency_gates_not_passed"
+  },
+  "lab001": {
+    "ids": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10", "T11", "T12", "T13", "T14", "T15", "T16", "T17", "T18", "T19", "T20"],
+    "framesPerStudy": 120,
+    "fps": 30,
+    "states": 2400,
+    "stateSha256": "7d3d7300470f7f55eb38a37d9fe74c942f448d9852e6cf991929cb70d5c3437b",
+    "variantStatus": {
+      "implemented": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10", "T11", "T12", "T13", "T14", "T17", "T19", "T20"],
+      "guarded_axis": ["T15", "T16"],
+      "negative_validator": ["T18"]
+    },
+    "previewStatus": "not_rendered"
+  },
+  "fonts": [
+    {"id": "inter-4.1-variable", "version": "4.1", "archiveSha256": null, "fontSha256": null, "staged": false},
+    {"id": "source-sans-3.052r-variable", "version": "3.052R", "archiveSha256": null, "fontSha256": null, "staged": false}
+  ],
+  "media": {
+    "video": null,
+    "ffprobe": null,
+    "decodedFrames": null,
+    "durationSeconds": null,
+    "pixelSha256": null,
+    "selectedFrames": [],
+    "contactSheet": null,
+    "reason": "No Remotion render was produced; media inspection is not applicable."
+  },
+  "checks": {
+    "nodeTests": {"command": "npm test", "exitCode": 0, "passed": 29, "failed": 0},
+    "validatorTests": {"command": "npm run test:validator", "exitCode": 0, "passed": 3, "failed": 0},
+    "pythonCompile": {"command": "python -m py_compile scripts/validate_output.py scripts/test_validate_output.py", "exitCode": 0},
+    "patchCheck": {"command": "git apply --check 12-visual-lab/infrastructure/V005/patches/v004-motion-and-renderer.patch", "exitCode": 0},
+    "typecheck": {"command": "npm run typecheck", "exitCode": 1, "reason": "tsc is not installed on the host"},
+    "fontGate": {"command": "npm run font-lock-check", "exitCode": 1, "reason": "reviewed source/archive SHA-256 values are null"}
+  }
+}
