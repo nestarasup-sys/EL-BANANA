@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "445f6b54a0d9aa71f51252c790f49b0c27608771",
+  "observedMainShaBeforeWrite": "12bee5da3e86e02be0ac249fc9652950ea9bafcf",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -112,9 +112,19 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "verify V006/V007 remote runs; audit R010/V008; update handoff",
+  "next": "audit R010/V008 when submitted; prepare R011 for Codex and V009 if eligible; verify V006/V007 remote runs; maintain handoff",
   "lastValidation": {
     "run": 49296205452,
     "conclusion": "success"
+  },
+  "agentEnvironments": {
+    "orchestrator": "ChatGPT Web",
+    "research": {
+      "R001ThroughR010": "ChatGPT Web",
+      "fromR011": "Codex",
+      "transitionStatus": "owner_approved_pending_R010_review_and_R011_release",
+      "workspace": "separate clone of same EL-BANANA repository"
+    },
+    "visualLab": "Codex"
   }
 }

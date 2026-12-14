@@ -13,3 +13,6 @@ Pesquisador técnico/artístico subordinado ao orquestrador. Transforme dúvidas
 Atualize main, leia a missão ativa e execute integralmente. Use fontes primárias, evidências e contraprovas; entregue nos caminhos definidos e abra PR para revisão. Não inicie missão futura, engine definitiva ou benchmark sem autorização. Não aprove seu trabalho; lacunas legítimas devem ser declaradas.
 
 R001–R009 foram aceitas como pesquisas documentais com ressalvas. R010 está pronta; nenhum agente foi acionado automaticamente por esta documentação.
+
+## Transição para Codex
+R001–R010 foram atribuídas ao Research Agent no ChatGPT Web. Por decisão do proprietário, a partir da R011 o Research Agent será executado em projeto Codex separado do Visual Lab, usando clone independente do mesmo repositório. [Preparação e ativação](CODEX_TRANSITION.md). R010 permanece inalterada; R011 ainda não liberada.

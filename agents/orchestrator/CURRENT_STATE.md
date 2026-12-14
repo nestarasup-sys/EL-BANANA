@@ -1,5 +1,5 @@
 # Handoff atual — 2026-12-14
-Main observada antes desta atualização: 445f6b54a0d9aa71f51252c790f49b0c27608771. Reconciliar GitHub vivo antes de agir.
+Main observada antes desta atualização: 12bee5da3e86e02be0ac249fc9652950ea9bafcf. Reconciliar GitHub vivo antes de agir.
 ## Estratégia
 Uso pessoal ADR-0007, visual code-only, três famílias sem quotas, ritmo variável/Living Shots, 60s alvo MVP. Remotion 4.0.549 viável em PoCs, engine definitiva pendente. G1/G2 abertos.
 ## Research
@@ -15,3 +15,6 @@ Enviar prompts R010/V008; confirmar CI V006/V007 e revisar entregas quando subme
 - [V006 retry](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205179) in_progress.
 - [V007 remoto](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205372) in_progress.
 - [R&D validation](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205452) success. Issues37/38 fechadas, filas R010/V008 ready verificadas.
+
+## Decisão de ambiente — 2026-12-14
+Proprietário esclareceu: Research executou R001–R010 no ChatGPT Web, não Codex. Orquestrador permanece ChatGPT Web; Lab permanece Codex. Research migra para Codex a partir da R011 após auditoria da R010/liberação formal. Projeto e clone próprios do mesmo GitHub. Preparação em ../research-agent/CODEX_TRANSITION.md e planned/R011.md; R010/V008 preservadas. Nenhum agente iniciado automaticamente. Status de runs acima são a última observação, não nova consulta.

@@ -33,4 +33,7 @@ Contagem automática por padrão; não impor quotas de família nem cortes artif
 Research Agent e Visual Lab Agent podem trabalhar em paralelo, uma missão por agente, branches e diretórios separados. Ver agents/COORDINATION.md para o estado corrente. Não alterar workflows ativos sem aprovação específica.
 
 ## Uso pessoal — ADR-0007
-Projeto exclusivamente de uso pessoal do proprietário. Licenças: registro básico de origem/versão e respeito a termos aplicáveis; não exigir análise comercial/SaaS ou comprovação redundante de categoria individual. Remotion gratuito para o uso pessoal declarado. Priorizar experimentação e qualidade; manter controles técnicos essenciais e evitar burocracia. Missões ativas R005/V003 não mudam; novas autorizações proporcionais ao risco.
+Projeto exclusivamente de uso pessoal do proprietário. Licenças: registro básico de origem/versão e respeito a termos aplicáveis; não exigir análise comercial/SaaS ou comprovação redundante de categoria individual. Remotion gratuito para o uso pessoal declarado. Priorizar experimentação e qualidade; manter controles técnicos essenciais e evitar burocracia. Missões já liberadas mantêm seu escopo; novas autorizações proporcionais ao risco.
+
+## Ambientes de agentes
+Orquestrador Geral: ChatGPT Web. Research Agent: ChatGPT Web nas missões R001–R010; migração para Codex a partir da R011 após revisão da R010 e liberação formal. Visual Lab Agent: Codex. Projetos locais independentes, clones separados do mesmo GitHub EL-BANANA, uma branch e escopo por missão. A ferramenta não muda a autoridade, os gates nem o papel do agente.
