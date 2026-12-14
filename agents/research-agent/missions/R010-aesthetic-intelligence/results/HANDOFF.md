@@ -1,6 +1,6 @@
 # Handoff R010
 
-**Estado:** submitted para revisão do Orquestrador; Issue #41; branch research/R010-aesthetic-intelligence. **Base:** 1a1525438f1150725243f857446c04f845da2fe0. PR não criada ainda nesta revisão local; será vinculada à Issue #41 sem closing keyword após commit/push. Nenhuma integração/autoaprovação solicitada.
+**Estado:** submitted, aguardando revisão do Orquestrador. Issue #41 continua aberta. Branch `research/R010-aesthetic-intelligence`; base inicial `1a1525438f1150725243f857446c04f845da2fe0`; main atualizada `79e5f838d294ec903188f64ee1e42f24eac8ac58` incorporada sem conflitos. Commit do dossiê `4f79a43`. [PR #44](https://github.com/nestarasup-sys/EL-BANANA/pull/44), aberta com `Refs #41`, sem fechamento da issue. Nenhuma integração, autoaprovação ou merge solicitados.
 
 ## Evidências e gramática
 
@@ -25,4 +25,4 @@ JSON, CSVs e invariantes temporais/semânticos foram validados por uma verifica�
 
 Auditar fontes/amostra, CSVs/JSON, contratos candidatos, contagens do caso e limites; decidir aceite ou correções. G1 permanece aberto. R011 segue planned/sem autorização separada; LAB-009/010 não iniciados. O owner não declarou preferências estéticas; nenhuma foi inferida.
 
-PR será aberta vinculada à Issue #41 após publicação da branch; não usar closing keyword. Commit(s) e URL da PR serão reportados no handoff da submissão GitHub e na resposta ao proprietário.
+PR #44 está aberta para auditoria documental. Próxima ação é do Orquestrador: revisar fontes, entregáveis e limites e aceitar ou devolver a missão. R011 não foi iniciada.

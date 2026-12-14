@@ -1,6 +1,6 @@
 # Resultados R010
 
-Submissão documental para auditoria do Orquestrador; nenhum render ou estudo humano executado.
+Submissão documental aguardando auditoria do Orquestrador; [PR #44](https://github.com/nestarasup-sys/EL-BANANA/pull/44), [Issue #41 aberta](https://github.com/nestarasup-sys/EL-BANANA/issues/41). Nenhum render ou estudo humano executado.
 
 1. [Resumo executivo](EXECUTIVE_SUMMARY.md)
 2. [Relatório técnico](TECHNICAL_REPORT.md)

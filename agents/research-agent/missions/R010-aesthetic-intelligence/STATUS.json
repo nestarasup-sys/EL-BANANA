@@ -4,6 +4,9 @@
   "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "research/R010-aesthetic-intelligence",
+  "deliverableDirectory": "results",
+  "baseSha": "79e5f838d294ec903188f64ee1e42f24eac8ac58",
+  "pullRequest": 44,
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
   "smokeTestsAllowed": false
