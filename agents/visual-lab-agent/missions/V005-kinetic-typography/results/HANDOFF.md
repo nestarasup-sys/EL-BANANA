@@ -3,7 +3,7 @@
 **Branch:** `lab/V005-kinetic-typography`
 
 **Issue:** [#30 — Tipografia cinética](https://github.com/nestarasup-sys/EL-BANANA/issues/30)
-**PR:** será registrada nesta branch para revisão do Orquestrador; não fechar a Issue por esta entrega.
+**PR:** [#32 — V005: biblioteca de tipografia cinética e PoC Remotion](https://github.com/nestarasup-sys/EL-BANANA/pull/32), draft para revisão; referencia #30 sem fechar a Issue.
 
 ## Revisão solicitada
 
