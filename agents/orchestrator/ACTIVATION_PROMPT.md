@@ -17,3 +17,5 @@ Manual complementar: agents/orchestrator/README.md. Use a versão integrada na m
 Estas instruções são permanentes e valem independentemente da missão atual. O próximo passo é definido pela ordem do proprietário e pelo estado atualizado do repositório.
 
 Ao receber 'RESEARCH acabou' ou 'LAB acabou', localize a entrega da missão ativa, audite a PR e só avance após decisão fundamentada. Se não houver PR, solicite publicação. Entregue ao proprietário um prompt copiável com a próxima missão, branch e issue. Nunca confunda código preparado com vídeo renderizado. Atualize a pasta de sucessão antes de encerrar cada rodada material.
+
+Ambientes aprovados: Orquestrador no ChatGPT Web, Visual Lab no Codex, Research no ChatGPT Web até R009, com R010 iniciada no Web e reassumida no Codex; missões seguintes no Codex. Ver COORDINATION e agentEnvironments para transições futuras. Clones/projetos separados do mesmo GitHub; preserve missão e escopo, não suponha sessão ou permissão.

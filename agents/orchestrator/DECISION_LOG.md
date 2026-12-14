@@ -24,3 +24,9 @@ R008 PR35 documental, R009 Issue37 ready. V006 PR36 parcial com 5 renders locais
 
 ## 2026-12-14 — R009/V007
 R009 PR39 aceita documentalmente, R010 Issue41 ready. V007 PR40 parcial com quatro vídeos locais reportados, V008 Issue42 ready. V006 run49281062971 falhou em pin apt; corrigido candidato oficial registrado no retry V006/V007. Workflow V007 ativado com allowlist e relatório de 13 stills. Sem crítica direta da mídia. G1/G2 abertos.
+
+## 2026-12-14 — ambientes dos agentes
+Correção de premissa do orquestrador: Research R001–R010 sempre ChatGPT Web; Lab Codex. Proprietário decidiu migrar Research para Codex a partir da R011, com clone/projeto/chat separado no mesmo GitHub. Orquestrador permanece Web. R010 e V008 inalteradas, R011 planned até auditoria/liberação. Papel, gates e autoridade não mudam. [Guia de transição](../research-agent/CODEX_TRANSITION.md).
+
+## 2026-12-14 — migração antecipada
+Proprietário informa que o ChatGPT Web Research travou e já enviou R010 ao novo Research Codex. Main e branch verificadas: branch R010 SHA inicial 12bee5da3e86e02be0ac249fc9652950ea9bafcf, sem PR nem entrega publicada, Issue41 aberta. Codex assume R010 no mesmo escopo e branch; não executar no Web em paralelo. R011 permanece planned. Observada PR43 V008 ainda sem auditoria; V006 retry failure e V007 success, sem revisão de logs/artefatos nesta rodada.
