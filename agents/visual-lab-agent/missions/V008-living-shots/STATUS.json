@@ -1,11 +1,12 @@
 {
   "missionId": "V008",
   "issue": 42,
-  "status": "ready",
+  "status": "submitted",
   "reviewStatus": "pending",
   "deliveryBranch": "lab/V008-living-shots",
   "experimentalInstallAllowed": "official pinned dependencies in isolated V008 workspace",
   "activeWorkflowChangesAllowed": false,
   "productionImplementationAllowed": false,
-  "fullBenchmarkAllowed": false
+  "fullBenchmarkAllowed": false,
+  "deliveryNote": "Local alternate renderer executed; Remotion install/full typecheck/render blocked by DNS and unavailable dependencies; partial submission for audit."
 }

@@ -1,0 +1,19 @@
+# LAB-007 — A medida do encontro
+V008-MEASURE-01, 20s/600f/30fps/640×360, one continuous shot, no cuts, audio absent. Brief authorial: ajustes recíprocos podem produzir estabilidade sem apagar diferenças. Metáfora de balança/móbile geométrico, não simulador, dado ou instrumento calibrado. Diferente de V006 rig/peça e V007 sinal→roseta; forma circular teal e losango coral em universo editorial de papel, grafite, ouro, linhas procedurais e espaço negativo. Animação 2D para carriages/beam, motion graphics para cue, HUD e atmosfera. Não força tipografia, fonte bloqueada, no text or font fallback. 
+## Semântica R009
+P1 formas distintas visíveis e IDs left/right persistem; P2 ajustes na posição sobre mesma estrutura alteram inclinação do modelo; P3 as distâncias se tornam iguais e só então surge confirmação; P4 identidades persistem e consequência repousa. Whitelist limitada ao mundo ficcional, guardas: não inferir massas físicas iguais, esforço social proporcional ao tamanho, regra universal de conciliação ou necessidade de identidade. Formas distintas e motivos redundantes, sem escala numérica e sem alegação empírica. Legibilidade metafórica sem texto é hipótese e pode ser ambígua. 
+## Storyboard local
+| Frames | segundos | foco | acontecimento |
+|---|---|---|---|
+| [0,75) |0–2.5| right, left/beam suporte | assimetria; câmera aproxima a direita em [45,75) |
+| [75,180) |2.5–6| right | primeiro ajuste, inclinação e agulha reagem, ondas subordinadas |
+| [180,300) |6–10| left+right | ajuste recíproco, relação simultânea, câmera recentra |
+| [300,390) |10–13| needle, ambos suporte | zero-angle confirmado, anel e duas barras surgem |
+| [390,450) |13–15| left+right | câmera reabre quadro |
+| [450,600) |15–20| left+right | repouso motivado, sem mudança de estado/pixel bruto |
+Três handoffs de target set: right→pair→needle→pair. Não gaze. 8 records incl camera, 8 events, tracks10/5/9. Events open0,approach45,first75,reframe165,response180,balance300,release390,rest450. Track right145→118 [75,180), left90→110 and right118→110 [180,300), halo0→1 [300,360), phase0→1 [75,300) V0/V1; camera x320→343 z1→1.06 [45,75), x343→320 z1.06→1.04 [165,195), z1.04→1 [390,450), V1 removes. All smoothstep endpoints b−1, event b; no jump in core. 
+Geometry pivot(320,142), beam ±170 local, theta=.004*(r−l). Anchor rotate local distance; wire28 vertical; center at top+24. Circle r24 / diamond vertices ±24 actual top contact. At f299 both distances110, horizontal beam; semantic ready f300, halo starts at alpha0 and grows to full f359. Confirmation ring and two horizontal marks, HUD fixed. Camera projects whole contact group depth1, paper .35, HUD screen. Aesthetic roles: right primary initial, left co-agent, beam/needle secondary dependent, paper ambient; no decorative causal misclaim.
+## Variantes
+V0 motivated camera+ambient; V1 fixed camera keeps motion paper; V2 same camera, phase ambient constant initial (not removes shapes). Same objects/causal events/duration. V1 alters parallax; V2 texture state differs at end; not isolated human effect. Tests all frames and actual videos. Final f450..599 raw RGB constant within variant; raw V0/V1 equal, V2 differs. All MP4s exact600 frames. 
+## Revisão
+Rev0 curves opacity .50; rev1 .22 after comparing rendered stills: reduce collision of upper lines and indicator. R1 rendered all variants. F0/F74 staging, F120 motion, F179/F239 reciprocal progression, F299 alignment, F345 confirmation, F389/F450/F599 return and stillness inspected as decoded temporal sequence. No live human playback; actual review in motion by owner/orchestrator pending, no claims of artistic approval. Further proposals: stronger directional cue for reciprocal phase, compare HUD removed, consider shorter initial setup and longer reciprocal motion while total600; if text required after font acquisition test scope cue, not default. None implemented as extra variants or claimed improved empirically. 
