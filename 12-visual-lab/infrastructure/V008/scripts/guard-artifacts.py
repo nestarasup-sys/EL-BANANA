@@ -2,7 +2,7 @@
 import json,os,stat,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];OUT=Path(os.environ.get('V008_OUTPUT_DIR','outputs'))
-if not OUT.is_absolute():OUT=(ROOT/OUT).resolve()
+if not OUT.is_absolute():OUT=ROOT/OUT
 ALLOW={'v008-v0-living-shot.mp4','v008-v1-fixed-camera.mp4','v008-v2-reduced-secondary.mp4','v008-camera-gallery.mp4','v008-choreo-gallery.mp4','v008-living-contact.jpg','v008-lab002-contact.jpg','v008-lab006-contact.jpg','validation.json','state-hash.json','repeated-stills.json'}
 MAX_TOTAL=50_000_000
 def main()->int:
@@ -12,7 +12,12 @@ def main()->int:
   report=json.loads((OUT/'validation.json').read_text(encoding='utf8'))
   if report.get('valid') is not True:errors.append('video validation did not pass')
  except (OSError,json.JSONDecodeError) as exc:errors.append(f'validation report unavailable: {exc}')
- files=[p for p in OUT.iterdir() if p.is_file() or p.is_symlink()]
+ entries=list(OUT.iterdir()) if OUT.is_dir() and not OUT.is_symlink() else []
+ files=[]
+ for path in entries:
+  mode=path.lstat().st_mode
+  if stat.S_ISDIR(mode) and path.name in {'repeat-a','repeat-b','rest'}:continue
+  files.append(path)
  names={p.name for p in files}
  if names!=ALLOW:errors.append(f'exact artifact allowlist mismatch: missing={sorted(ALLOW-names)} extra={sorted(names-ALLOW)}')
  total=0

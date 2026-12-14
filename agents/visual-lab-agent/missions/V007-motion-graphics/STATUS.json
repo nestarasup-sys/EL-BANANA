@@ -9,8 +9,13 @@
   "pullRequest": 40,
   "reviewedHead": "073bddebe2d156c8e404467510a55791739da3d8",
   "localRenderStatus": "reported_success_4_videos",
-  "remoteRenderStatus": "pending",
+  "remoteRenderStatus": "success_logs_artifact_verified",
   "remoteRenderOwner": "orchestrator",
   "productionImplementationAllowed": false,
-  "fullBenchmarkAllowed": false
+  "fullBenchmarkAllowed": false,
+  "remoteRun": 49296205372,
+  "artifactId": 16754577612,
+  "decodedFramesPerVariant": 600,
+  "variants": 3,
+  "contentInspected": false
 }

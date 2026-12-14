@@ -30,3 +30,6 @@ Correção de premissa do orquestrador: Research R001–R010 sempre ChatGPT Web;
 
 ## 2026-12-14 — migração antecipada
 Proprietário informa que o ChatGPT Web Research travou e já enviou R010 ao novo Research Codex. Main e branch verificadas: branch R010 SHA inicial 12bee5da3e86e02be0ac249fc9652950ea9bafcf, sem PR nem entrega publicada, Issue41 aberta. Codex assume R010 no mesmo escopo e branch; não executar no Web em paralelo. R011 permanece planned. Observada PR43 V008 ainda sem auditoria; V006 retry failure e V007 success, sem revisão de logs/artefatos nesta rodada.
+
+## 2026-12-14 — R010/V008
+R010 PR44 aceita documentalmente, transição Research Codex concluída; 37 evidências/30 fichas Taste Library, caso principal sem rajada de cortes, ressalva. R011 Issue45 ready, mock Python stdlib autorizado, sem engine/API. V008 PR43 parcial com 5 renders locais reportados, divergências de foco/timing/contato; V009 Issue46 ready, experimento manual 60s com burst e living shots. V007 remoto success artifact16754577612, logs verificados; V006 retry falhou em assert obsoleto, corrigido gate test e novo retry. V008 workflow ativado. G1/G2 abertos, objetivo original preservado.

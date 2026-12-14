@@ -1,4 +1,4 @@
-# Reviewed V006 diagnostic preview. Local evidence reported; remote reproduction pending.
+# Reviewed V006 diagnostic preview; retry after obsolete inactive-only assertion fix.
 name: V006 reviewed articulated preview
 
 on:
@@ -73,8 +73,8 @@ jobs:
         working-directory: 12-visual-lab/infrastructure/V006
         timeout-minutes: 5
         run: |
-          ./node_modules/.bin/remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-a --frames=0,270,539 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
-          ./node_modules/.bin/remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-b --frames=0,270,539 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          ./node_modules/.bin/remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-a --frames=0,270,539 --sequence --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          ./node_modules/.bin/remotion render src/index.tsx V006SeedFindsPlace outputs/repeat-b --frames=0,270,539 --sequence --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
 
       - name: Extract review frames and 4 by 3 contact sheet
         working-directory: 12-visual-lab/infrastructure/V006

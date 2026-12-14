@@ -1,23 +1,14 @@
 # Handoff atual — 2026-12-14
-Main observada antes desta atualização: 1a1525438f1150725243f857446c04f845da2fe0. Reconciliar GitHub vivo antes de agir.
-## Estratégia
-Uso pessoal ADR-0007, visual code-only, três famílias sem quotas, ritmo variável/Living Shots, 60s alvo MVP. Remotion 4.0.549 viável em PoCs, engine definitiva pendente. G1/G2 abertos.
+Main observada antes desta atualização: 47e41635f8ea067924b787308294c124d3cb6e9a. Consultar GitHub vivo antes de agir.
+## Objetivo e direção
+EL-BANANA: tema/duração→vídeo profissional original visual 100% por código, sem templates ou imagens/vídeos externos. Três famílias 2D/tipo/motion conforme intenção, sem quotas, ritmo variável com rajadas e planos vivos. Uso pessoal ADR-0007. Proprietário confirmou seguir R&D; G1/G2 abertos, G3/G4 não iniciados. Remotion 4.0.549 candidato, engine não definida.
+## Equipe
+Orquestrador ChatGPT Web; Research Codex (R001–R009 Web, R010 retomada e concluída no Codex); Visual Lab Codex, clones independentes. Nenhum agente automático. Diferenciar equipe P&D de arquitetura futura.
 ## Research
-R001–R009 aceitas documentalmente; 347 registros, 300 técnicas. PR39 integrada; R009 31 evidências/40 técnicas, 28 exemplos, três casos 900f, 2700 amostras independentes para foco/alpha/janelas; nenhum render ou estudo humano. R010 liberada Issue41, research/R010-aesthetic-intelligence, [missão](../research-agent/missions/R010-aesthetic-intelligence/MISSION.md). R011/R012 futuras.
+R001–R010 aceitas documentalmente com ressalvas; 384 evidências, 300 técnicas históricas e 30 fichas Taste Library. R010 PR44 integrada; 37 evidências e 30 fichas, três direções 900f, patches analíticos, caso principal sem rajada de cortes. R011 liberada Issue45, research/R011-agent-orchestration, [missão](../research-agent/missions/R011-agent-orchestration/MISSION.md): arquitetura de produção, skills, contratos, mock Python stdlib autorizado, sem APIs/engine. R012 futura.
 ## Visual Lab
-V001 com ressalvas, V002–V007 accepted_partial. V006 cinco renders locais reportados, V007 PR40 integrada, quatro renders locais reportados, 20 LAB004, 10 Node+2 Python e tsc, 13 stills repetidos; mídia não inspecionada. REVIEW V007 registra lifetime/freeze, emitter zero, morph, propagation e limites codec. V008 liberada Issue42, lab/V008-living-shots, [missão](../visual-lab-agent/missions/V008-living-shots/MISSION.md): câmera/coreografia, LAB002/006/007, PoC integrado 20s/600f e variantes; corrigir dependências usadas. V009/V010 futuras.
+V001 com ressalvas; V002–V008 parciais. V008 PR43 integrada, 5 vídeos locais reportados, 20 estudos câmera, 13 C +16 K analíticos, 24 Node+2 Python, 20s plano vivo, crítica/patch contraste reportados. Mídia não vista, inconsistências de foco/timing/latch registradas. V009 liberada Issue46, lab/V009-dynamic-editing, [missão](../visual-lab-agent/missions/V009-dynamic-editing/MISSION.md): LAB005/008, filme manual60s/1800f com burst e living >=8s, variantes12s, crítica. V010 futura.
 ## Render remoto
-B01 49150815473 success/artifact16692015191. V004 49265204844 success/artifact16739614874, 360f. V005 49265204738 success/artifact16739782129, 450f, hashes fontes fixados. Logs/metadata verificados, conteúdo não inspecionado. V006 49281062971 failure antes de render no grep do pin Ubuntu. Retry V006 e workflow V007 publicados: resolver apt candidato oficial e registrar versão instalada; não comparar pixels bit a bit entre ambientes distintos. Confirmar runs/artifacts. 
-## Próximos passos
-Enviar prompts R010/V008; confirmar CI V006/V007 e revisar entregas quando submetidas. Atualizar handoff. Nenhum agente automático. Pendente crítica artística direta, integração, áudio, 1080p, comparação engines, benchmarks, contratos candidatos.
-
-## Execuções verificadas após publicação
-- [V006 retry](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205179) in_progress.
-- [V007 remoto](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205372) in_progress.
-- [R&D validation](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205452) success. Issues37/38 fechadas, filas R010/V008 ready verificadas.
-
-## Decisão de ambiente — 2026-12-14
-Proprietário esclareceu que Research R001–R009 ocorreu no ChatGPT Web e R010 iniciou no Web. Inicialmente planejou migrar a partir de R011; antecipou para R010 após travamento da conversa. Research Codex assume R010 na branch existente, sem ampliar escopo; R011 continua planned. Orquestrador permanece Web, Lab Codex. Guia: ../research-agent/CODEX_TRANSITION.md. Proprietário relata ter preparado projeto e enviado R010 ao Codex; não inspecionei ambiente local. Nenhum agente iniciado automaticamente.
-
-## Observação de transição (GitHub)
-R010 branch research/R010-aesthetic-intelligence no SHA inicial 12bee5da3e86e02be0ac249fc9652950ea9bafcf, resultados não publicados, Issue41 aberta, sem PR. V008 PR43 aberta (head e4d10f0be17bbfec3ae1827162f4ed1d1221d26a), ainda não auditada. Últimos runs V006 retry 49296205179 completed/failure; V007 49296205372 completed/success; nesta consulta não revisei logs/artifacts. Não inferir aceite artístico. Próxima auditoria conforme entrega do proprietário.
+B01 49150815473 success/artifact16692015191. V004 49265204844 success/artifact16739614874, 360f. V005 49265204738 success/artifact16739782129, 450f/font hashes fixados. V007 49296205372 success/artifact16754577612, 3×600f e stills repetidos confirmados em logs. Binários não inspecionados. V006 49296205179 failure no teste Python que exigia ausência de CI ativo, 24 Node passaram; corrigido para testar gates e flag sequence. Retry V006 e V008 diagnóstico publicado; confirmar runs/artifacts. Sem arte aprovada, benchmark, 1080p, áudio ou engine final.
+## Próxima ação
+Enviar prompts R011/V009; auditar entregas e CI vivo, preparar R012/V010 se aptas. Atualizar handoff.

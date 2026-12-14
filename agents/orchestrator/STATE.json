@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "1a1525438f1150725243f857446c04f845da2fe0",
+  "observedMainShaBeforeWrite": "47e41635f8ea067924b787308294c124d3cb6e9a",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -26,23 +26,22 @@
       "R006",
       "R007",
       "R008",
-      "R009"
+      "R009",
+      "R010"
     ],
     "active": {
-      "id": "R010",
+      "id": "R011",
       "status": "ready",
-      "issue": 41,
-      "branch": "research/R010-aesthetic-intelligence",
-      "executor": "Codex",
-      "remoteBranchObservedSha": "12bee5da3e86e02be0ac249fc9652950ea9bafcf",
-      "prObserved": null
+      "issue": 45,
+      "branch": "research/R011-agent-orchestration",
+      "executor": "Codex"
     },
     "future": [
-      "R011",
       "R012"
     ],
-    "evidenceRecords": 347,
-    "cataloguedTechniques": 300
+    "evidenceRecords": 384,
+    "cataloguedTechniques": 300,
+    "tasteLibraryEntries": 30
   },
   "visualLab": {
     "acceptedWithReservations": [
@@ -54,18 +53,17 @@
       "V004",
       "V005",
       "V006",
-      "V007"
+      "V007",
+      "V008"
     ],
     "active": {
-      "id": "V008",
+      "id": "V009",
       "status": "ready",
-      "issue": 42,
-      "branch": "lab/V008-living-shots",
-      "prObserved": 43,
-      "prHeadObserved": "e4d10f0be17bbfec3ae1827162f4ed1d1221d26a"
+      "issue": 46,
+      "branch": "lab/V009-dynamic-editing",
+      "executor": "Codex"
     },
     "future": [
-      "V009",
       "V010"
     ]
   },
@@ -96,21 +94,26 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "completed_failure_logs_not_reviewed_this_round",
-      "previousRun": 49281062971,
-      "previousConclusion": "failure_apt_pin_unavailable",
+      "status": "retry_published_pending_verification",
+      "previousRun": 49296205179,
+      "previousConclusion": "failure_obsolete_test_asserts_workflow_absent",
       "workflow": ".github/workflows/lab-v006-preview.yml",
-      "localRenderStatus": "reported_success_5_videos",
-      "run": 49296205179,
-      "conclusion": "failure"
+      "localRenderStatus": "reported_success_5_videos"
     },
     {
       "id": "V007-REMOTE",
-      "status": "completed_success_artifact_not_checked_this_round",
-      "workflow": ".github/workflows/lab-v007-preview.yml",
-      "localRenderStatus": "reported_success_4_videos",
+      "status": "success_logs_artifact_verified",
       "run": 49296205372,
-      "conclusion": "success"
+      "artifactId": 16754577612,
+      "variants": 3,
+      "decodedFramesPerVariant": 600,
+      "contentInspected": false
+    },
+    {
+      "id": "V008-REMOTE",
+      "status": "workflow_published_pending_verification",
+      "workflow": ".github/workflows/lab-v008-preview.yml",
+      "localRenderStatus": "reported_success_5_videos"
     }
   ],
   "constraints": {
@@ -119,7 +122,7 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "audit R010 Codex and V008 PR43 when owner signals; inspect V006 retry failure and V007 successful run artifacts; release R011/V009 if eligible",
+  "next": "verify V006/V008 CI; audit R011/V009; release R012/V010 if eligible; maintain R&D until gates",
   "lastValidation": {
     "run": 49296205452,
     "conclusion": "success"
@@ -130,7 +133,7 @@
       "R001ThroughR009": "ChatGPT Web",
       "R010": "started in ChatGPT Web; resumed in Codex by owner",
       "fromR011": "Codex",
-      "transitionStatus": "owner_reports_setup_complete_and_R010_assigned",
+      "transitionStatus": "R010_completed_in_Codex_PR44_integrated",
       "workspace": "separate clone of same EL-BANANA repository"
     },
     "visualLab": "Codex"

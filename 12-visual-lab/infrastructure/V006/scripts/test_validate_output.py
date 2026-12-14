@@ -27,6 +27,14 @@ class OutputGateTests(unittest.TestCase):
         self.assertIn("if: ${{ success() && steps.validate.outputs.valid == 'true' }}",proposal)
         self.assertIn("python3 -m unittest scripts.test_validate_output -v",proposal)
         self.assertIn("python3 scripts/validate_output.py",proposal)
-        self.assertFalse((ROOT.parents[2]/".github"/"workflows"/"lab-v006-preview.yml").exists())
+        active=ROOT.parents[2]/".github"/"workflows"/"lab-v006-preview.yml"
+        if active.exists():
+            reviewed=active.read_text(encoding="utf-8")
+            self.assertIn("if: ${{ success() && steps.validate.outputs.valid == 'true' && steps.guard.outcome == 'success' }}",reviewed)
+            self.assertIn("python3 scripts/validate_output.py",reviewed)
+            self.assertIn("python3 scripts/guard_preview_artifact.py",reviewed)
+            self.assertIn("persist-credentials: false",reviewed)
+            self.assertIn("refs/heads/main",reviewed)
+            self.assertIn("if-no-files-found: error",reviewed)
 
 if __name__=="__main__":unittest.main()
