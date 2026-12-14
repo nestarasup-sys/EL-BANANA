@@ -1,0 +1,5101 @@
+{
+  "specVersion": "0.3-candidate-R009",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "caseId": "NV-R009-01",
+  "title": "Conectar sem apagar as diferenças",
+  "fps": 30,
+  "durationInFrames": 900,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "colorSpace": "sRGB",
+    "safeRect": [
+      96,
+      54,
+      1728,
+      972
+    ]
+  },
+  "seed": 709,
+  "seedPolicy": "reserved; no random draws",
+  "brief": {
+    "briefId": "brief-collaboration",
+    "purpose": "Explain how distinct contributions can combine without erasing identities, within an illustrative conditional example.",
+    "genre": "explanatory visual story",
+    "audience": "general PT-BR, no claimed audience test",
+    "locale": "pt-BR",
+    "tone": "curiosity, convergence, quiet clarity",
+    "shotCountPolicy": "auto",
+    "durationInFrames": 900,
+    "fps": 30,
+    "scope": "fictional-S",
+    "origin": "author-created brief for R009",
+    "assumptions": [
+      "Three fictional contributions A/B/C, not real people or measured values.",
+      "Only this scenario defines all connected as prerequisite for result."
+    ]
+  },
+  "propositions": [
+    {
+      "propositionId": "p1",
+      "predicate": "distinct",
+      "args": [
+        "tA",
+        "tB",
+        "tC"
+      ],
+      "statement": "Neste exemplo, A, B e C são contribuições distintas.",
+      "scope": "fictional-S",
+      "modality": "fictional_rule",
+      "origin": "author brief",
+      "required": true
+    },
+    {
+      "propositionId": "p2",
+      "predicate": "compatible_connected",
+      "args": [
+        "tA",
+        "tB",
+        "tC"
+      ],
+      "statement": "As contribuições se conectam de modo compatível no exemplo.",
+      "scope": "fictional-S",
+      "modality": "fictional_rule",
+      "origin": "author brief",
+      "required": true
+    },
+    {
+      "propositionId": "p3",
+      "predicate": "only_after",
+      "args": [
+        "tR",
+        "tJ"
+      ],
+      "statement": "Neste exemplo, o resultado conjunto aparece somente após as três partes se conectarem.",
+      "scope": "fictional-S",
+      "modality": "fictional_rule",
+      "origin": "author brief",
+      "required": true
+    },
+    {
+      "propositionId": "p4",
+      "predicate": "retains_identity",
+      "args": [
+        "tJ",
+        "tA",
+        "tB",
+        "tC"
+      ],
+      "statement": "As contribuições permanecem reconhecíveis após a conexão e o resultado.",
+      "scope": "fictional-S",
+      "modality": "fictional_rule",
+      "origin": "author brief",
+      "required": true
+    }
+  ],
+  "targetGraph": {
+    "domainId": "target-collaboration",
+    "kind": "target",
+    "nodes": [
+      {
+        "nodeId": "tA",
+        "meaning": "contribution A"
+      },
+      {
+        "nodeId": "tB",
+        "meaning": "contribution B"
+      },
+      {
+        "nodeId": "tC",
+        "meaning": "contribution C"
+      },
+      {
+        "nodeId": "tJ",
+        "meaning": "compatible connection state"
+      },
+      {
+        "nodeId": "tR",
+        "meaning": "joint result"
+      }
+    ],
+    "relations": [
+      {
+        "relationId": "p1",
+        "predicate": "distinct",
+        "args": [
+          "tA",
+          "tB",
+          "tC"
+        ],
+        "scope": "fictional-S",
+        "modality": "fictional_rule"
+      },
+      {
+        "relationId": "p2",
+        "predicate": "compatible_connected",
+        "args": [
+          "tA",
+          "tB",
+          "tC"
+        ],
+        "scope": "fictional-S",
+        "modality": "fictional_rule"
+      },
+      {
+        "relationId": "p3",
+        "predicate": "only_after",
+        "args": [
+          "tR",
+          "tJ"
+        ],
+        "scope": "fictional-S",
+        "modality": "fictional_rule"
+      },
+      {
+        "relationId": "p4",
+        "predicate": "retains_identity",
+        "args": [
+          "tJ",
+          "tA",
+          "tB",
+          "tC"
+        ],
+        "scope": "fictional-S",
+        "modality": "fictional_rule"
+      }
+    ]
+  },
+  "mappings": [
+    {
+      "mappingId": "map-A",
+      "level": "embodied analogy",
+      "sourceGraphId": "source-A",
+      "targetGraphId": "target-collaboration",
+      "sourceGraph": {
+        "domainId": "source-A",
+        "kind": "representation",
+        "description": "modular track, endpoints and signal",
+        "nodes": [
+          {
+            "nodeId": "A-s0",
+            "meaning": "tile A"
+          },
+          {
+            "nodeId": "A-s1",
+            "meaning": "tile B"
+          },
+          {
+            "nodeId": "A-s2",
+            "meaning": "tile C"
+          },
+          {
+            "nodeId": "A-s3",
+            "meaning": "continuous path"
+          },
+          {
+            "nodeId": "A-s4",
+            "meaning": "symbolic signal arrived"
+          }
+        ],
+        "relations": [
+          {
+            "relationId": "A-r1",
+            "predicate": "distinct_marks",
+            "args": [
+              "A-s0",
+              "A-s1",
+              "A-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "A-r2",
+            "predicate": "joined_representation",
+            "args": [
+              "A-s0",
+              "A-s1",
+              "A-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "A-r3",
+            "predicate": "result_only_after_join",
+            "args": [
+              "A-s4",
+              "A-s3"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "A-r4",
+            "predicate": "marks_retained",
+            "args": [
+              "A-s3",
+              "A-s0",
+              "A-s1",
+              "A-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          }
+        ]
+      },
+      "entityPairs": [
+        {
+          "sourceNodeId": "A-s0",
+          "targetNodeId": "tA"
+        },
+        {
+          "sourceNodeId": "A-s1",
+          "targetNodeId": "tB"
+        },
+        {
+          "sourceNodeId": "A-s2",
+          "targetNodeId": "tC"
+        },
+        {
+          "sourceNodeId": "A-s3",
+          "targetNodeId": "tJ"
+        },
+        {
+          "sourceNodeId": "A-s4",
+          "targetNodeId": "tR"
+        }
+      ],
+      "relationPairs": [
+        {
+          "sourceRelationId": "A-r1",
+          "targetRelationId": "p1",
+          "sourcePredicate": "distinct_marks",
+          "targetPredicate": "distinct",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "A-r2",
+          "targetRelationId": "p2",
+          "sourcePredicate": "joined_representation",
+          "targetPredicate": "compatible_connected",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "A-r3",
+          "targetRelationId": "p3",
+          "sourcePredicate": "result_only_after_join",
+          "targetPredicate": "only_after",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "A-r4",
+          "targetRelationId": "p4",
+          "sourcePredicate": "marks_retained",
+          "targetPredicate": "retains_identity",
+          "condition": "fictional-S only"
+        }
+      ],
+      "allowedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "forbiddenInferenceIds": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "unmappedAttributes": [
+        "same width",
+        "material",
+        "serial route",
+        "vertical movement"
+      ],
+      "limits": "Only relation mapping under fictional-S. No real value, speed, hierarchy, fixed number or success guarantee."
+    },
+    {
+      "mappingId": "map-B",
+      "level": "literal diagram",
+      "sourceGraphId": "source-B",
+      "targetGraphId": "target-collaboration",
+      "sourceGraph": {
+        "domainId": "source-B",
+        "kind": "representation",
+        "description": "dependency graph fan-in",
+        "nodes": [
+          {
+            "nodeId": "B-s0",
+            "meaning": "card A"
+          },
+          {
+            "nodeId": "B-s1",
+            "meaning": "card B"
+          },
+          {
+            "nodeId": "B-s2",
+            "meaning": "card C"
+          },
+          {
+            "nodeId": "B-s3",
+            "meaning": "all three connections"
+          },
+          {
+            "nodeId": "B-s4",
+            "meaning": "result node"
+          }
+        ],
+        "relations": [
+          {
+            "relationId": "B-r1",
+            "predicate": "distinct_marks",
+            "args": [
+              "B-s0",
+              "B-s1",
+              "B-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "B-r2",
+            "predicate": "joined_representation",
+            "args": [
+              "B-s0",
+              "B-s1",
+              "B-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "B-r3",
+            "predicate": "result_only_after_join",
+            "args": [
+              "B-s4",
+              "B-s3"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "B-r4",
+            "predicate": "marks_retained",
+            "args": [
+              "B-s3",
+              "B-s0",
+              "B-s1",
+              "B-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          }
+        ]
+      },
+      "entityPairs": [
+        {
+          "sourceNodeId": "B-s0",
+          "targetNodeId": "tA"
+        },
+        {
+          "sourceNodeId": "B-s1",
+          "targetNodeId": "tB"
+        },
+        {
+          "sourceNodeId": "B-s2",
+          "targetNodeId": "tC"
+        },
+        {
+          "sourceNodeId": "B-s3",
+          "targetNodeId": "tJ"
+        },
+        {
+          "sourceNodeId": "B-s4",
+          "targetNodeId": "tR"
+        }
+      ],
+      "relationPairs": [
+        {
+          "sourceRelationId": "B-r1",
+          "targetRelationId": "p1",
+          "sourcePredicate": "distinct_marks",
+          "targetPredicate": "distinct",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "B-r2",
+          "targetRelationId": "p2",
+          "sourcePredicate": "joined_representation",
+          "targetPredicate": "compatible_connected",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "B-r3",
+          "targetRelationId": "p3",
+          "sourcePredicate": "result_only_after_join",
+          "targetPredicate": "only_after",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "B-r4",
+          "targetRelationId": "p4",
+          "sourcePredicate": "marks_retained",
+          "targetPredicate": "retains_identity",
+          "condition": "fictional-S only"
+        }
+      ],
+      "allowedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "forbiddenInferenceIds": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "unmappedAttributes": [
+        "arrow length",
+        "card area",
+        "layout order"
+      ],
+      "limits": "Only relation mapping under fictional-S. No real value, speed, hierarchy, fixed number or success guarantee."
+    },
+    {
+      "mappingId": "map-C",
+      "level": "abstract typography",
+      "sourceGraphId": "source-C",
+      "targetGraphId": "target-collaboration",
+      "sourceGraph": {
+        "domainId": "source-C",
+        "kind": "representation",
+        "description": "aligned editorial composition",
+        "nodes": [
+          {
+            "nodeId": "C-s0",
+            "meaning": "letter A"
+          },
+          {
+            "nodeId": "C-s1",
+            "meaning": "letter B"
+          },
+          {
+            "nodeId": "C-s2",
+            "meaning": "letter C"
+          },
+          {
+            "nodeId": "C-s3",
+            "meaning": "shared bracket aligned block"
+          },
+          {
+            "nodeId": "C-s4",
+            "meaning": "result line"
+          }
+        ],
+        "relations": [
+          {
+            "relationId": "C-r1",
+            "predicate": "distinct_marks",
+            "args": [
+              "C-s0",
+              "C-s1",
+              "C-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "C-r2",
+            "predicate": "joined_representation",
+            "args": [
+              "C-s0",
+              "C-s1",
+              "C-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "C-r3",
+            "predicate": "result_only_after_join",
+            "args": [
+              "C-s4",
+              "C-s3"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          },
+          {
+            "relationId": "C-r4",
+            "predicate": "marks_retained",
+            "args": [
+              "C-s3",
+              "C-s0",
+              "C-s1",
+              "C-s2"
+            ],
+            "scope": "fictional-S",
+            "modality": "fictional_rule"
+          }
+        ]
+      },
+      "entityPairs": [
+        {
+          "sourceNodeId": "C-s0",
+          "targetNodeId": "tA"
+        },
+        {
+          "sourceNodeId": "C-s1",
+          "targetNodeId": "tB"
+        },
+        {
+          "sourceNodeId": "C-s2",
+          "targetNodeId": "tC"
+        },
+        {
+          "sourceNodeId": "C-s3",
+          "targetNodeId": "tJ"
+        },
+        {
+          "sourceNodeId": "C-s4",
+          "targetNodeId": "tR"
+        }
+      ],
+      "relationPairs": [
+        {
+          "sourceRelationId": "C-r1",
+          "targetRelationId": "p1",
+          "sourcePredicate": "distinct_marks",
+          "targetPredicate": "distinct",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "C-r2",
+          "targetRelationId": "p2",
+          "sourcePredicate": "joined_representation",
+          "targetPredicate": "compatible_connected",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "C-r3",
+          "targetRelationId": "p3",
+          "sourcePredicate": "result_only_after_join",
+          "targetPredicate": "only_after",
+          "condition": "fictional-S only"
+        },
+        {
+          "sourceRelationId": "C-r4",
+          "targetRelationId": "p4",
+          "sourcePredicate": "marks_retained",
+          "targetPredicate": "retains_identity",
+          "condition": "fictional-S only"
+        }
+      ],
+      "allowedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "forbiddenInferenceIds": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "unmappedAttributes": [
+        "font size",
+        "baseline distance",
+        "punctuation"
+      ],
+      "limits": "Only relation mapping under fictional-S. No real value, speed, hierarchy, fixed number or success guarantee."
+    }
+  ],
+  "inferenceGuards": [
+    {
+      "inferenceId": "g1",
+      "statement": "Mesmo comprimento/tamanho significa igual valor ou esforço.",
+      "kind": "forbidden",
+      "scope": "unsupported_generalization",
+      "mitigation": "Geometria não quantitativa; sem escala ou número de esforço.",
+      "counterexample": "Contribuições de esforço desigual poderiam se conectar."
+    },
+    {
+      "inferenceId": "g2",
+      "statement": "Toda colaboração exige exatamente três pessoas ou contribuições.",
+      "kind": "forbidden",
+      "scope": "unsupported_generalization",
+      "mitigation": "Header exemplo simbólico; A/B/C somente cenário.",
+      "counterexample": "Duas ou mais de três contribuições podem colaborar."
+    },
+    {
+      "inferenceId": "g3",
+      "statement": "A/B/C devem trabalhar em ordem fixa, ou A tem hierarquia superior.",
+      "kind": "forbidden",
+      "scope": "unsupported_generalization",
+      "mitigation": "Movimentos sobrepostos; B fan-in rival; letras são IDs, não ranking.",
+      "counterexample": "Três partes podem ser preparadas em paralelo."
+    },
+    {
+      "inferenceId": "g4",
+      "statement": "Toda conexão garante resultado real ou sucesso.",
+      "kind": "forbidden",
+      "scope": "unsupported_generalization",
+      "mitigation": "Resultado é regra deste cenário; não estatística nem promessa.",
+      "counterexample": "Partes compatíveis podem não bastar em situações reais."
+    },
+    {
+      "inferenceId": "g5",
+      "statement": "O sinal é fluxo físico de informação entre pessoas ou prova de desempenho.",
+      "kind": "forbidden",
+      "scope": "unsupported_generalization",
+      "mitigation": "Sinal representa payoff simbólico, não medição; sem unidades.",
+      "counterexample": "Resultado coletivo pode ser textual ou qualitativo."
+    }
+  ],
+  "allowedInferenceIds": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+  ],
+  "proposals": [
+    {
+      "proposalId": "A",
+      "mappingId": "map-A",
+      "title": "O caminho que se compõe",
+      "representation": "embodied analogy",
+      "signature": [
+        "modular path",
+        "serial visual path with parallel preparation",
+        "motif setup then process then synthesis",
+        "three short shots + living + end",
+        "tile translations and marker",
+        "animation-2d"
+      ],
+      "selectedForDevelopment": true,
+      "selectionRationale": "Tests hybrid causal choreo, contrast of montage and 20s living; not measured best.",
+      "tradeoffs": "Source may imply equal value/serial hierarchy; explicit scope and labels; short motif exposure not proven; main geometry not physical.",
+      "shots": [
+        {
+          "shotId": "A-intro-A",
+          "startFrame": 0,
+          "durationInFrames": 45,
+          "type": "standard",
+          "familyDominant": "kinetic-typography",
+          "familiesSecondary": [
+            "motion-graphics"
+          ],
+          "visualDNA": {
+            "composition": "isolated editorial glyph and geometric motif",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "energy": "staccato setup",
+            "texture": "flat",
+            "motion": "static pose"
+          },
+          "seed": 709,
+          "description": "Motif close-up, new depiction not actual tile",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "A-intro-A-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-A-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "A-intro-A-mark",
+              "objectId": "obj-A-intro-A-mark",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 2,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "text",
+                "rawText": "A",
+                "canonicalText": "A",
+                "baseline": [
+                  960,
+                  620
+                ],
+                "fontSizePx": 300,
+                "bounds": [
+                  790,
+                  270,
+                  340,
+                  390
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-A-symbol",
+              "objectId": "obj-A-intro-A-symbol",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 1,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "shape",
+                "shape": "circle",
+                "bounds": [
+                  760,
+                  700,
+                  400,
+                  56
+                ],
+                "fill": "#F1C75B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "A-intro-A-intro",
+              "startFrame": 0,
+              "endFrame": 45,
+              "mode": "single",
+              "focusLayerId": "A-intro-A-mark",
+              "targetLayerIds": [
+                "A-intro-A-mark"
+              ],
+              "supportLayerIds": [
+                "A-intro-A-symbol"
+              ],
+              "intent": "Introduce A as distinct motif",
+              "handoff": "Cut to next contribution/whole staging; no object continuity claimed",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "A-intro-A-open",
+              "frame": 0,
+              "meaning": "introduce contribution motif",
+              "anchorFrame": 0,
+              "after": []
+            }
+          ],
+          "actions": [],
+          "readingWindows": [
+            {
+              "windowId": "A-intro-A-letter",
+              "layerIds": [
+                "A-intro-A-mark"
+              ],
+              "range": [
+                0,
+                45
+              ],
+              "reason": "short motif exposure, not reading adequacy",
+              "status": "planned_proxy_only"
+            }
+          ]
+        },
+        {
+          "shotId": "A-intro-B",
+          "startFrame": 45,
+          "durationInFrames": 45,
+          "type": "standard",
+          "familyDominant": "kinetic-typography",
+          "familiesSecondary": [
+            "motion-graphics"
+          ],
+          "visualDNA": {
+            "composition": "isolated editorial glyph and geometric motif",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "energy": "staccato setup",
+            "texture": "flat",
+            "motion": "static pose"
+          },
+          "seed": 709,
+          "description": "Motif close-up, new depiction not actual tile",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "A-intro-B-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-B-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "A-intro-B-mark",
+              "objectId": "obj-A-intro-B-mark",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 2,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "text",
+                "rawText": "B",
+                "canonicalText": "B",
+                "baseline": [
+                  960,
+                  620
+                ],
+                "fontSizePx": 300,
+                "bounds": [
+                  790,
+                  270,
+                  340,
+                  390
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-B-symbol",
+              "objectId": "obj-A-intro-B-symbol",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 1,
+              "startFrame": 0,
+              "endFrame": 45,
+              "geometry": {
+                "type": "shape",
+                "shape": "square",
+                "bounds": [
+                  760,
+                  700,
+                  400,
+                  56
+                ],
+                "fill": "#77C9D0"
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "A-intro-B-intro",
+              "startFrame": 0,
+              "endFrame": 45,
+              "mode": "single",
+              "focusLayerId": "A-intro-B-mark",
+              "targetLayerIds": [
+                "A-intro-B-mark"
+              ],
+              "supportLayerIds": [
+                "A-intro-B-symbol"
+              ],
+              "intent": "Introduce B as distinct motif",
+              "handoff": "Cut to next contribution/whole staging; no object continuity claimed",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "A-intro-B-open",
+              "frame": 0,
+              "meaning": "introduce contribution motif",
+              "anchorFrame": 0,
+              "after": []
+            }
+          ],
+          "actions": [],
+          "readingWindows": [
+            {
+              "windowId": "A-intro-B-letter",
+              "layerIds": [
+                "A-intro-B-mark"
+              ],
+              "range": [
+                0,
+                45
+              ],
+              "reason": "short motif exposure, not reading adequacy",
+              "status": "planned_proxy_only"
+            }
+          ]
+        },
+        {
+          "shotId": "A-intro-C",
+          "startFrame": 90,
+          "durationInFrames": 60,
+          "type": "standard",
+          "familyDominant": "kinetic-typography",
+          "familiesSecondary": [
+            "motion-graphics"
+          ],
+          "visualDNA": {
+            "composition": "isolated editorial glyph and geometric motif",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "energy": "staccato setup",
+            "texture": "flat",
+            "motion": "static pose"
+          },
+          "seed": 709,
+          "description": "Motif close-up, new depiction not actual tile",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "A-intro-C-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 60,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-C-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 60,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "A-intro-C-mark",
+              "objectId": "obj-A-intro-C-mark",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 2,
+              "startFrame": 0,
+              "endFrame": 60,
+              "geometry": {
+                "type": "text",
+                "rawText": "C",
+                "canonicalText": "C",
+                "baseline": [
+                  960,
+                  620
+                ],
+                "fontSizePx": 300,
+                "bounds": [
+                  790,
+                  270,
+                  340,
+                  390
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-intro-C-symbol",
+              "objectId": "obj-A-intro-C-symbol",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 1,
+              "startFrame": 0,
+              "endFrame": 60,
+              "geometry": {
+                "type": "shape",
+                "shape": "triangle",
+                "bounds": [
+                  760,
+                  700,
+                  400,
+                  56
+                ],
+                "fill": "#E4A0B8"
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "A-intro-C-intro",
+              "startFrame": 0,
+              "endFrame": 60,
+              "mode": "single",
+              "focusLayerId": "A-intro-C-mark",
+              "targetLayerIds": [
+                "A-intro-C-mark"
+              ],
+              "supportLayerIds": [
+                "A-intro-C-symbol"
+              ],
+              "intent": "Introduce C as distinct motif",
+              "handoff": "Cut to next contribution/whole staging; no object continuity claimed",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "A-intro-C-open",
+              "frame": 0,
+              "meaning": "introduce contribution motif",
+              "anchorFrame": 0,
+              "after": []
+            }
+          ],
+          "actions": [],
+          "readingWindows": [
+            {
+              "windowId": "A-intro-C-letter",
+              "layerIds": [
+                "A-intro-C-mark"
+              ],
+              "range": [
+                0,
+                60
+              ],
+              "reason": "short motif exposure, not reading adequacy",
+              "status": "planned_proxy_only"
+            }
+          ]
+        },
+        {
+          "shotId": "A-living",
+          "startFrame": 150,
+          "durationInFrames": 600,
+          "type": "living",
+          "familyDominant": "animation-2d",
+          "familiesSecondary": [
+            "motion-graphics",
+            "kinetic-typography"
+          ],
+          "visualDNA": {
+            "composition": "three distinct tile columns assemble at common rail",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "texture": "flat vector material, geometric negative space",
+            "motion": "staggered overlapping vertical translation then horizontal signal",
+            "energy": "orientation, convergence, proof, rest"
+          },
+          "seed": 709,
+          "description": "Symbolic modular path; no cuts/reset; identity persists",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "A-living-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "A-living-header",
+              "objectId": "obj-A-living-header",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 20,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "canonicalText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "baseline": [
+                  960,
+                  145
+                ],
+                "fontSizePx": 50,
+                "bounds": [
+                  130,
+                  75,
+                  1660,
+                  105
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-slot",
+              "objectId": "obj-A-living-slot",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 1,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "slot-outline",
+                "bounds": [
+                  478,
+                  498,
+                  964,
+                  84
+                ],
+                "stroke": "#526B77",
+                "strokeWidth": 2,
+                "meaning": "guide, not traversable material"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-source",
+              "objectId": "obj-A-living-source",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 2,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "circle",
+                "bounds": [
+                  420,
+                  520,
+                  40,
+                  40
+                ],
+                "center": [
+                  440,
+                  540
+                ],
+                "radius": 20,
+                "stroke": "#526B77",
+                "fill": "none",
+                "strokeWidth": 2
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-sink",
+              "objectId": "obj-A-living-sink",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 3,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "circle",
+                "bounds": [
+                  1460,
+                  520,
+                  40,
+                  40
+                ],
+                "center": [
+                  1480,
+                  540
+                ],
+                "radius": 20,
+                "stroke": "#526B77",
+                "fill": "none",
+                "strokeWidth": 2
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-tile-A",
+              "objectId": "obj-A-living-tile-A",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "primary",
+              "family": "animation-2d",
+              "space": "world",
+              "zIndex": 4,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "tile",
+                "localBounds": [
+                  -160,
+                  -40,
+                  320,
+                  150
+                ],
+                "shapeBounds": [
+                  -160,
+                  -40,
+                  320,
+                  80
+                ],
+                "fill": "#F1C75B",
+                "label": {
+                  "type": "text",
+                  "rawText": "A",
+                  "canonicalText": "A",
+                  "baseline": [
+                    0,
+                    92
+                  ],
+                  "fontSizePx": 42,
+                  "bounds": [
+                    -50,
+                    48,
+                    100,
+                    62
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                },
+                "motifShape": "circle",
+                "motifBounds": [
+                  -18,
+                  -18,
+                  36,
+                  36
+                ],
+                "meaning": "one categorical contribution, not numerical magnitude"
+              },
+              "base": {
+                "position": [
+                  640,
+                  330
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-tile-B",
+              "objectId": "obj-A-living-tile-B",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "primary",
+              "family": "animation-2d",
+              "space": "world",
+              "zIndex": 5,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "tile",
+                "localBounds": [
+                  -160,
+                  -40,
+                  320,
+                  150
+                ],
+                "shapeBounds": [
+                  -160,
+                  -40,
+                  320,
+                  80
+                ],
+                "fill": "#77C9D0",
+                "label": {
+                  "type": "text",
+                  "rawText": "B",
+                  "canonicalText": "B",
+                  "baseline": [
+                    0,
+                    92
+                  ],
+                  "fontSizePx": 42,
+                  "bounds": [
+                    -50,
+                    48,
+                    100,
+                    62
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                },
+                "motifShape": "square",
+                "motifBounds": [
+                  -18,
+                  -18,
+                  36,
+                  36
+                ],
+                "meaning": "one categorical contribution, not numerical magnitude"
+              },
+              "base": {
+                "position": [
+                  960,
+                  730
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-tile-C",
+              "objectId": "obj-A-living-tile-C",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "primary",
+              "family": "animation-2d",
+              "space": "world",
+              "zIndex": 6,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "tile",
+                "localBounds": [
+                  -160,
+                  -40,
+                  320,
+                  150
+                ],
+                "shapeBounds": [
+                  -160,
+                  -40,
+                  320,
+                  80
+                ],
+                "fill": "#E4A0B8",
+                "label": {
+                  "type": "text",
+                  "rawText": "C",
+                  "canonicalText": "C",
+                  "baseline": [
+                    0,
+                    92
+                  ],
+                  "fontSizePx": 42,
+                  "bounds": [
+                    -50,
+                    48,
+                    100,
+                    62
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                },
+                "motifShape": "triangle",
+                "motifBounds": [
+                  -18,
+                  -18,
+                  36,
+                  36
+                ],
+                "meaning": "one categorical contribution, not numerical magnitude"
+              },
+              "base": {
+                "position": [
+                  1280,
+                  330
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-stub-in",
+              "objectId": "obj-A-living-stub-in",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 7,
+              "startFrame": 150,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  438,
+                  538,
+                  44,
+                  4
+                ],
+                "from": [
+                  440,
+                  540
+                ],
+                "to": [
+                  480,
+                  540
+                ],
+                "stroke": "#F7F4E9",
+                "strokeWidth": 4,
+                "meaning": "symbolic completed connection"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-join-AB",
+              "objectId": "obj-A-living-join-AB",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 8,
+              "startFrame": 180,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  794,
+                  538,
+                  12,
+                  4
+                ],
+                "from": [
+                  796,
+                  540
+                ],
+                "to": [
+                  804,
+                  540
+                ],
+                "stroke": "#F7F4E9",
+                "strokeWidth": 4,
+                "meaning": "symbolic completed connection"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-join-BC",
+              "objectId": "obj-A-living-join-BC",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 9,
+              "startFrame": 210,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  1114,
+                  538,
+                  12,
+                  4
+                ],
+                "from": [
+                  1116,
+                  540
+                ],
+                "to": [
+                  1124,
+                  540
+                ],
+                "stroke": "#F7F4E9",
+                "strokeWidth": 4,
+                "meaning": "symbolic completed connection"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-stub-out",
+              "objectId": "obj-A-living-stub-out",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 10,
+              "startFrame": 210,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  1438,
+                  538,
+                  44,
+                  4
+                ],
+                "from": [
+                  1440,
+                  540
+                ],
+                "to": [
+                  1480,
+                  540
+                ],
+                "stroke": "#F7F4E9",
+                "strokeWidth": 4,
+                "meaning": "symbolic completed connection"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-marker",
+              "objectId": "obj-A-living-marker",
+              "entityId": null,
+              "motifId": "motif-result",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "world",
+              "zIndex": 12,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "circle-moving",
+                "localBounds": [
+                  -16,
+                  -16,
+                  32,
+                  32
+                ],
+                "radius": 16,
+                "fill": "#F7F4E9",
+                "meaning": "symbolic signal, no data or participant"
+              },
+              "base": {
+                "position": [
+                  440,
+                  540
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-result",
+              "objectId": "obj-A-living-result",
+              "entityId": "tR",
+              "motifId": "motif-result",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 21,
+              "startFrame": 420,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "RESULTADO CONJUNTO",
+                "canonicalText": "RESULTADO CONJUNTO",
+                "baseline": [
+                  960,
+                  240
+                ],
+                "fontSizePx": 54,
+                "bounds": [
+                  340,
+                  185,
+                  1240,
+                  90
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-living-note",
+              "objectId": "obj-A-living-note",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 22,
+              "startFrame": 420,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "Neste exemplo, só após a conexão.",
+                "canonicalText": "Neste exemplo, só após a conexão.",
+                "baseline": [
+                  960,
+                  930
+                ],
+                "fontSizePx": 42,
+                "bounds": [
+                  200,
+                  880,
+                  1520,
+                  80
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "A-living-establish",
+              "startFrame": 0,
+              "endFrame": 60,
+              "mode": "relational",
+              "focusLayerId": "A-living-tile-A",
+              "targetLayerIds": [
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C"
+              ],
+              "supportLayerIds": [
+                "A-living-header"
+              ],
+              "intent": "Three distinct contributions",
+              "handoff": "Align toward shared slot",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "A-living-assemble",
+              "startFrame": 60,
+              "endFrame": 210,
+              "mode": "relational",
+              "focusLayerId": "A-living-tile-A",
+              "targetLayerIds": [
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C"
+              ],
+              "supportLayerIds": [
+                "A-living-header",
+                "A-living-slot"
+              ],
+              "intent": "Contributions move in parallel toward compatible configuration",
+              "handoff": "Joins appear after each seat; no result yet",
+              "propositionIds": [],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "A-living-check",
+              "startFrame": 210,
+              "endFrame": 240,
+              "mode": "relational",
+              "focusLayerId": "A-living-tile-A",
+              "targetLayerIds": [
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C",
+                "A-living-join-AB",
+                "A-living-join-BC"
+              ],
+              "supportLayerIds": [
+                "A-living-header"
+              ],
+              "intent": "All parts connected; relation before payoff",
+              "handoff": "Release symbolic signal",
+              "propositionIds": [
+                "p2"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "A-living-traverse",
+              "startFrame": 240,
+              "endFrame": 420,
+              "mode": "single",
+              "focusLayerId": "A-living-marker",
+              "targetLayerIds": [
+                "A-living-marker"
+              ],
+              "supportLayerIds": [
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C",
+                "A-living-join-AB",
+                "A-living-join-BC"
+              ],
+              "intent": "Signal traverses only connected path",
+              "handoff": "Arrival enables joint result",
+              "propositionIds": [],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "A-living-payoff",
+              "startFrame": 420,
+              "endFrame": 480,
+              "mode": "relational",
+              "focusLayerId": "A-living-result",
+              "targetLayerIds": [
+                "A-living-result",
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C"
+              ],
+              "supportLayerIds": [
+                "A-living-note",
+                "A-living-header"
+              ],
+              "intent": "Result after connection, labels retained",
+              "handoff": "Quiet consequence",
+              "propositionIds": [
+                "p3",
+                "p4"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "A-living-hold",
+              "startFrame": 480,
+              "endFrame": 600,
+              "mode": "relational",
+              "focusLayerId": "A-living-result",
+              "targetLayerIds": [
+                "A-living-result",
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C"
+              ],
+              "supportLayerIds": [
+                "A-living-note",
+                "A-living-header"
+              ],
+              "intent": "Keep joint result and individual identity",
+              "handoff": "Cut to editorial synthesis",
+              "propositionIds": [
+                "p4"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "A-living-open",
+              "frame": 0,
+              "meaning": "three parts distinct",
+              "anchorFrame": 0,
+              "after": []
+            },
+            {
+              "eventId": "A-living-move-A",
+              "frame": 60,
+              "meaning": "A moves",
+              "anchorFrame": 60,
+              "after": [
+                {
+                  "eventId": "A-living-open",
+                  "minOffsetFrames": 60
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-move-B",
+              "frame": 90,
+              "meaning": "B moves",
+              "anchorFrame": 90,
+              "after": [
+                {
+                  "eventId": "A-living-move-A",
+                  "minOffsetFrames": 30
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-move-C",
+              "frame": 120,
+              "meaning": "C moves",
+              "anchorFrame": 120,
+              "after": [
+                {
+                  "eventId": "A-living-move-B",
+                  "minOffsetFrames": 30
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-seat-A",
+              "frame": 150,
+              "meaning": "A seated",
+              "derive": {
+                "eventId": "A-living-move-A",
+                "offsetFrames": 90
+              },
+              "after": [
+                {
+                  "eventId": "A-living-move-A",
+                  "minOffsetFrames": 90
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-seat-B",
+              "frame": 180,
+              "meaning": "B seated and AB join",
+              "derive": {
+                "eventId": "A-living-move-B",
+                "offsetFrames": 90
+              },
+              "after": [
+                {
+                  "eventId": "A-living-move-B",
+                  "minOffsetFrames": 90
+                },
+                {
+                  "eventId": "A-living-seat-A",
+                  "minOffsetFrames": 0
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-seat-C",
+              "frame": 210,
+              "meaning": "C seated and BC join",
+              "derive": {
+                "eventId": "A-living-move-C",
+                "offsetFrames": 90
+              },
+              "after": [
+                {
+                  "eventId": "A-living-move-C",
+                  "minOffsetFrames": 90
+                },
+                {
+                  "eventId": "A-living-seat-B",
+                  "minOffsetFrames": 0
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-ready",
+              "frame": 210,
+              "meaning": "all seated and AB/BC joins",
+              "derive": {
+                "eventId": "A-living-seat-C",
+                "offsetFrames": 0
+              },
+              "after": [
+                {
+                  "eventId": "A-living-seat-A",
+                  "minOffsetFrames": 0
+                },
+                {
+                  "eventId": "A-living-seat-B",
+                  "minOffsetFrames": 0
+                },
+                {
+                  "eventId": "A-living-seat-C",
+                  "minOffsetFrames": 0
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-send",
+              "frame": 240,
+              "meaning": "release marker after check",
+              "derive": {
+                "eventId": "A-living-ready",
+                "offsetFrames": 30
+              },
+              "after": [
+                {
+                  "eventId": "A-living-ready",
+                  "minOffsetFrames": 30
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-arrive",
+              "frame": 420,
+              "meaning": "marker arrived and result appears",
+              "derive": {
+                "eventId": "A-living-send",
+                "offsetFrames": 180
+              },
+              "after": [
+                {
+                  "eventId": "A-living-send",
+                  "minOffsetFrames": 180
+                }
+              ]
+            },
+            {
+              "eventId": "A-living-rest",
+              "frame": 480,
+              "meaning": "hold consequence",
+              "derive": {
+                "eventId": "A-living-arrive",
+                "offsetFrames": 60
+              },
+              "after": [
+                {
+                  "eventId": "A-living-arrive",
+                  "minOffsetFrames": 60
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "actionId": "A-living-moveA",
+              "layerId": "A-living-tile-A",
+              "property": "position",
+              "startFrame": 60,
+              "endFrame": 150,
+              "from": [
+                640,
+                330
+              ],
+              "to": [
+                640,
+                540
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "A-living-move-A",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "A-living-moveB",
+              "layerId": "A-living-tile-B",
+              "property": "position",
+              "startFrame": 90,
+              "endFrame": 180,
+              "from": [
+                960,
+                730
+              ],
+              "to": [
+                960,
+                540
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "A-living-move-B",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "A-living-moveC",
+              "layerId": "A-living-tile-C",
+              "property": "position",
+              "startFrame": 120,
+              "endFrame": 210,
+              "from": [
+                1280,
+                330
+              ],
+              "to": [
+                1280,
+                540
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "A-living-move-C",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "A-living-send",
+              "layerId": "A-living-marker",
+              "property": "position",
+              "startFrame": 240,
+              "endFrame": 420,
+              "from": [
+                440,
+                540
+              ],
+              "to": [
+                1480,
+                540
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "A-living-send",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "readingWindows": [
+            {
+              "windowId": "A-living-header",
+              "layerIds": [
+                "A-living-header"
+              ],
+              "range": [
+                0,
+                600
+              ],
+              "reason": "stable header",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "A-living-joint-labels",
+              "layerIds": [
+                "A-living-tile-A",
+                "A-living-tile-B",
+                "A-living-tile-C"
+              ],
+              "range": [
+                210,
+                600
+              ],
+              "reason": "all settled and full",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "A-living-result",
+              "layerIds": [
+                "A-living-result",
+                "A-living-note"
+              ],
+              "range": [
+                420,
+                600
+              ],
+              "reason": "full payoff",
+              "status": "planned_proxy_only"
+            }
+          ]
+        },
+        {
+          "shotId": "A-final",
+          "startFrame": 750,
+          "durationInFrames": 150,
+          "type": "standard",
+          "familyDominant": "kinetic-typography",
+          "familiesSecondary": [
+            "motion-graphics"
+          ],
+          "visualDNA": {
+            "composition": "centered editorial synthesis with three small distinct marks",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "texture": "flat",
+            "motion": "static",
+            "energy": "repose"
+          },
+          "seed": 709,
+          "description": "Final synthesis, new editorial representations not tile teleport",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "A-final-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-final-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "A-final-summary",
+              "objectId": "obj-A-final-summary",
+              "entityId": null,
+              "motifId": null,
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 4,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "text",
+                "rawText": "Conectar sem apagar as diferenças.",
+                "canonicalText": "Conectar sem apagar as diferenças.",
+                "baseline": [
+                  960,
+                  490
+                ],
+                "fontSizePx": 70,
+                "bounds": [
+                  120,
+                  370,
+                  1680,
+                  145
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-final-note",
+              "objectId": "obj-A-final-note",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 5,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "text",
+                "rawText": "Neste exemplo, só após a conexão.",
+                "canonicalText": "Neste exemplo, só após a conexão.",
+                "baseline": [
+                  960,
+                  625
+                ],
+                "fontSizePx": 44,
+                "bounds": [
+                  240,
+                  550,
+                  1440,
+                  100
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-final-tag-A",
+              "objectId": "obj-A-final-tag-A",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 1,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  700,
+                  720,
+                  160,
+                  130
+                ],
+                "fill": "#F1C75B",
+                "label": {
+                  "type": "text",
+                  "rawText": "A",
+                  "canonicalText": "A",
+                  "baseline": [
+                    780,
+                    810
+                  ],
+                  "fontSizePx": 48,
+                  "bounds": [
+                    730,
+                    745,
+                    100,
+                    90
+                  ],
+                  "align": "center",
+                  "fill": "#14212B",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-final-tag-B",
+              "objectId": "obj-A-final-tag-B",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 2,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  880,
+                  720,
+                  160,
+                  130
+                ],
+                "fill": "#77C9D0",
+                "label": {
+                  "type": "text",
+                  "rawText": "B",
+                  "canonicalText": "B",
+                  "baseline": [
+                    960,
+                    810
+                  ],
+                  "fontSizePx": 48,
+                  "bounds": [
+                    910,
+                    745,
+                    100,
+                    90
+                  ],
+                  "align": "center",
+                  "fill": "#14212B",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "A-final-tag-C",
+              "objectId": "obj-A-final-tag-C",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 3,
+              "startFrame": 0,
+              "endFrame": 150,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  1060,
+                  720,
+                  160,
+                  130
+                ],
+                "fill": "#E4A0B8",
+                "label": {
+                  "type": "text",
+                  "rawText": "C",
+                  "canonicalText": "C",
+                  "baseline": [
+                    1140,
+                    810
+                  ],
+                  "fontSizePx": 48,
+                  "bounds": [
+                    1090,
+                    745,
+                    100,
+                    90
+                  ],
+                  "align": "center",
+                  "fill": "#14212B",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "A-final-summary",
+              "startFrame": 0,
+              "endFrame": 150,
+              "mode": "single",
+              "focusLayerId": "A-final-summary",
+              "targetLayerIds": [
+                "A-final-summary"
+              ],
+              "supportLayerIds": [
+                "A-final-note",
+                "A-final-tag-A",
+                "A-final-tag-B",
+                "A-final-tag-C"
+              ],
+              "intent": "Conectar sem apagar diferenças",
+              "handoff": "End",
+              "propositionIds": [
+                "p4"
+              ],
+              "coverageRole": "reinforcement",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "A-final-open",
+              "frame": 0,
+              "meaning": "summary",
+              "anchorFrame": 0,
+              "after": []
+            }
+          ],
+          "actions": [],
+          "readingWindows": [
+            {
+              "windowId": "A-final-summary",
+              "layerIds": [
+                "A-final-summary",
+                "A-final-note"
+              ],
+              "range": [
+                0,
+                150
+              ],
+              "reason": "static synthesis",
+              "status": "planned_proxy_only"
+            }
+          ]
+        }
+      ],
+      "semanticRules": {
+        "kind": "tile-path",
+        "shotId": "A-living",
+        "contributions": [
+          "A",
+          "B",
+          "C"
+        ],
+        "seatFrames": [
+          150,
+          180,
+          210
+        ],
+        "slots": [
+          [
+            640,
+            540
+          ],
+          [
+            960,
+            540
+          ],
+          [
+            1280,
+            540
+          ]
+        ],
+        "joinFrames": [
+          180,
+          210
+        ],
+        "readyFrame": 210,
+        "sendFrame": 240,
+        "resultFrame": 420,
+        "holdRange": [
+          480,
+          600
+        ],
+        "finalHoldShotId": "A-final"
+      },
+      "assertedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "coverage": [
+        {
+          "propositionId": "p1",
+          "shotId": "A-living",
+          "beatId": "A-living-establish",
+          "layerIds": [
+            "A-living-tile-A",
+            "A-living-tile-B",
+            "A-living-tile-C"
+          ],
+          "range": [
+            0,
+            60
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "A-living-open"
+          ]
+        },
+        {
+          "propositionId": "p2",
+          "shotId": "A-living",
+          "beatId": "A-living-check",
+          "layerIds": [
+            "A-living-tile-A",
+            "A-living-tile-B",
+            "A-living-tile-C",
+            "A-living-join-AB",
+            "A-living-join-BC"
+          ],
+          "range": [
+            210,
+            240
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "A-living-open",
+            "A-living-move-A",
+            "A-living-move-B",
+            "A-living-move-C",
+            "A-living-seat-A",
+            "A-living-seat-B",
+            "A-living-seat-C",
+            "A-living-ready"
+          ]
+        },
+        {
+          "propositionId": "p3",
+          "shotId": "A-living",
+          "beatId": "A-living-payoff",
+          "layerIds": [
+            "A-living-result",
+            "A-living-tile-A",
+            "A-living-tile-B",
+            "A-living-tile-C"
+          ],
+          "range": [
+            420,
+            480
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "A-living-open",
+            "A-living-move-A",
+            "A-living-move-B",
+            "A-living-move-C",
+            "A-living-seat-A",
+            "A-living-seat-B",
+            "A-living-seat-C",
+            "A-living-ready",
+            "A-living-send",
+            "A-living-arrive"
+          ]
+        },
+        {
+          "propositionId": "p4",
+          "shotId": "A-living",
+          "beatId": "A-living-payoff",
+          "layerIds": [
+            "A-living-result",
+            "A-living-tile-A",
+            "A-living-tile-B",
+            "A-living-tile-C"
+          ],
+          "range": [
+            420,
+            480
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "A-living-open",
+            "A-living-move-A",
+            "A-living-move-B",
+            "A-living-move-C",
+            "A-living-seat-A",
+            "A-living-seat-B",
+            "A-living-seat-C",
+            "A-living-ready",
+            "A-living-send",
+            "A-living-arrive"
+          ]
+        },
+        {
+          "propositionId": "p4",
+          "shotId": "A-living",
+          "beatId": "A-living-hold",
+          "layerIds": [
+            "A-living-result",
+            "A-living-tile-A",
+            "A-living-tile-B",
+            "A-living-tile-C"
+          ],
+          "range": [
+            480,
+            600
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "A-living-open",
+            "A-living-move-A",
+            "A-living-move-B",
+            "A-living-move-C",
+            "A-living-seat-A",
+            "A-living-seat-B",
+            "A-living-seat-C",
+            "A-living-ready",
+            "A-living-send",
+            "A-living-arrive",
+            "A-living-rest"
+          ]
+        }
+      ]
+    },
+    {
+      "proposalId": "B",
+      "mappingId": "map-B",
+      "title": "Dependências à vista",
+      "representation": "literal diagram",
+      "signature": [
+        "dependency graph",
+        "fan-in",
+        "setup then explicit graph",
+        "two shots",
+        "edge alpha and result step",
+        "motion-graphics"
+      ],
+      "selectedForDevelopment": false,
+      "selectionRationale": "Literal baseline; explicit dependencies, less material inference.",
+      "tradeoffs": "Diagram may feel didactic; staged edges may imply sequence; arrows not quantitative; graph structure differs from A.",
+      "shots": [
+        {
+          "shotId": "B-setup",
+          "startFrame": 0,
+          "durationInFrames": 300,
+          "type": "standard",
+          "familyDominant": "motion-graphics",
+          "familiesSecondary": [
+            "kinetic-typography"
+          ],
+          "visualDNA": {
+            "composition": "three separate equal-size labelled cards, negative space",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "motion": "static explanatory",
+            "energy": "orientation"
+          },
+          "seed": 709,
+          "description": "Literal diagram setup, no assertion of equal value",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "B-setup-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-setup-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "B-setup-header",
+              "objectId": "obj-B-setup-header",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 20,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "text",
+                "rawText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "canonicalText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "baseline": [
+                  960,
+                  145
+                ],
+                "fontSizePx": 50,
+                "bounds": [
+                  130,
+                  75,
+                  1660,
+                  105
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-setup-card-A",
+              "objectId": "obj-B-setup-card-A",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 4,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  260,
+                  410,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#F1C75B",
+                "label": {
+                  "type": "text",
+                  "rawText": "A",
+                  "canonicalText": "A",
+                  "baseline": [
+                    400,
+                    515
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    310,
+                    435,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-setup-card-B",
+              "objectId": "obj-B-setup-card-B",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 5,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  820,
+                  410,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#77C9D0",
+                "label": {
+                  "type": "text",
+                  "rawText": "B",
+                  "canonicalText": "B",
+                  "baseline": [
+                    960,
+                    515
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    870,
+                    435,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-setup-card-C",
+              "objectId": "obj-B-setup-card-C",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 6,
+              "startFrame": 0,
+              "endFrame": 300,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  1380,
+                  410,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#E4A0B8",
+                "label": {
+                  "type": "text",
+                  "rawText": "C",
+                  "canonicalText": "C",
+                  "baseline": [
+                    1520,
+                    515
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    1430,
+                    435,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "B-setup-setup",
+              "startFrame": 0,
+              "endFrame": 300,
+              "mode": "relational",
+              "focusLayerId": "B-setup-card-A",
+              "targetLayerIds": [
+                "B-setup-card-A",
+                "B-setup-card-B",
+                "B-setup-card-C"
+              ],
+              "supportLayerIds": [
+                "B-setup-header"
+              ],
+              "intent": "Identify distinct contributions",
+              "handoff": "Cut to a dependency diagram, semantic IDs preserved but new depiction",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "B-setup-open",
+              "frame": 0,
+              "meaning": "distinct cards",
+              "anchorFrame": 0,
+              "after": []
+            }
+          ],
+          "actions": [],
+          "readingWindows": [
+            {
+              "windowId": "B-setup-labels",
+              "layerIds": [
+                "B-setup-card-A",
+                "B-setup-card-B",
+                "B-setup-card-C",
+                "B-setup-header"
+              ],
+              "range": [
+                0,
+                300
+              ],
+              "reason": "stable setup",
+              "status": "planned_proxy_only"
+            }
+          ]
+        },
+        {
+          "shotId": "B-diagram",
+          "startFrame": 300,
+          "durationInFrames": 600,
+          "type": "living",
+          "familyDominant": "motion-graphics",
+          "familiesSecondary": [
+            "kinetic-typography"
+          ],
+          "visualDNA": {
+            "composition": "fan-in edges from three cards to shared gate and result",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "motion": "staged alpha edges, discrete payoff",
+            "energy": "analysis then conclusion"
+          },
+          "seed": 709,
+          "description": "Direct dependency graph, no physical traversal",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "B-diagram-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "B-diagram-header",
+              "objectId": "obj-B-diagram-header",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 20,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "canonicalText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "baseline": [
+                  960,
+                  145
+                ],
+                "fontSizePx": 50,
+                "bounds": [
+                  130,
+                  75,
+                  1660,
+                  105
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-card-A",
+              "objectId": "obj-B-diagram-card-A",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 4,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  260,
+                  260,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#F1C75B",
+                "label": {
+                  "type": "text",
+                  "rawText": "A",
+                  "canonicalText": "A",
+                  "baseline": [
+                    400,
+                    365
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    310,
+                    285,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-card-B",
+              "objectId": "obj-B-diagram-card-B",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 5,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  820,
+                  260,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#77C9D0",
+                "label": {
+                  "type": "text",
+                  "rawText": "B",
+                  "canonicalText": "B",
+                  "baseline": [
+                    960,
+                    365
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    870,
+                    285,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-card-C",
+              "objectId": "obj-B-diagram-card-C",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 6,
+              "startFrame": 0,
+              "endFrame": 600,
+              "geometry": {
+                "type": "card",
+                "bounds": [
+                  1380,
+                  260,
+                  280,
+                  160
+                ],
+                "fill": "#253743",
+                "accent": "#E4A0B8",
+                "label": {
+                  "type": "text",
+                  "rawText": "C",
+                  "canonicalText": "C",
+                  "baseline": [
+                    1520,
+                    365
+                  ],
+                  "fontSizePx": 64,
+                  "bounds": [
+                    1430,
+                    285,
+                    180,
+                    110
+                  ],
+                  "align": "center",
+                  "fill": "#F7F4E9",
+                  "fontRef": "inter",
+                  "reveal": 1
+                }
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-edge-A",
+              "objectId": "obj-B-diagram-edge-A",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 7,
+              "startFrame": 60,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  398,
+                  418,
+                  564,
+                  204
+                ],
+                "from": [
+                  400,
+                  420
+                ],
+                "to": [
+                  960,
+                  620
+                ],
+                "stroke": "#F1C75B",
+                "strokeWidth": 4,
+                "meaning": "declared dependency, no quantitative encoding"
+              },
+              "base": {
+                "alpha": 0
+              }
+            },
+            {
+              "layerId": "B-diagram-edge-B",
+              "objectId": "obj-B-diagram-edge-B",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 8,
+              "startFrame": 120,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  958,
+                  418,
+                  4,
+                  204
+                ],
+                "from": [
+                  960,
+                  420
+                ],
+                "to": [
+                  960,
+                  620
+                ],
+                "stroke": "#77C9D0",
+                "strokeWidth": 4,
+                "meaning": "declared dependency, no quantitative encoding"
+              },
+              "base": {
+                "alpha": 0
+              }
+            },
+            {
+              "layerId": "B-diagram-edge-C",
+              "objectId": "obj-B-diagram-edge-C",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 9,
+              "startFrame": 150,
+              "endFrame": 600,
+              "geometry": {
+                "type": "edge",
+                "bounds": [
+                  958,
+                  418,
+                  564,
+                  204
+                ],
+                "from": [
+                  1520,
+                  420
+                ],
+                "to": [
+                  960,
+                  620
+                ],
+                "stroke": "#E4A0B8",
+                "strokeWidth": 4,
+                "meaning": "declared dependency, no quantitative encoding"
+              },
+              "base": {
+                "alpha": 0
+              }
+            },
+            {
+              "layerId": "B-diagram-gate",
+              "objectId": "obj-B-diagram-gate",
+              "entityId": "tJ",
+              "motifId": "motif-connection",
+              "role": "primary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 10,
+              "startFrame": 180,
+              "endFrame": 600,
+              "geometry": {
+                "type": "circle",
+                "bounds": [
+                  934,
+                  594,
+                  52,
+                  52
+                ],
+                "center": [
+                  960,
+                  620
+                ],
+                "radius": 26,
+                "fill": "#F7F4E9",
+                "meaning": "all three required edges connected"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-result",
+              "objectId": "obj-B-diagram-result",
+              "entityId": "tR",
+              "motifId": "motif-result",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 21,
+              "startFrame": 270,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "RESULTADO CONJUNTO",
+                "canonicalText": "RESULTADO CONJUNTO",
+                "baseline": [
+                  960,
+                  745
+                ],
+                "fontSizePx": 60,
+                "bounds": [
+                  300,
+                  660,
+                  1320,
+                  105
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-note",
+              "objectId": "obj-B-diagram-note",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 22,
+              "startFrame": 270,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "Neste exemplo, só após a conexão.",
+                "canonicalText": "Neste exemplo, só após a conexão.",
+                "baseline": [
+                  960,
+                  820
+                ],
+                "fontSizePx": 42,
+                "bounds": [
+                  200,
+                  780,
+                  1520,
+                  70
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "B-diagram-summary",
+              "objectId": "obj-B-diagram-summary",
+              "entityId": null,
+              "motifId": null,
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 23,
+              "startFrame": 420,
+              "endFrame": 600,
+              "geometry": {
+                "type": "text",
+                "rawText": "Conectar sem apagar as diferenças.",
+                "canonicalText": "Conectar sem apagar as diferenças.",
+                "baseline": [
+                  960,
+                  955
+                ],
+                "fontSizePx": 60,
+                "bounds": [
+                  120,
+                  880,
+                  1680,
+                  110
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "B-diagram-orient",
+              "startFrame": 0,
+              "endFrame": 60,
+              "mode": "relational",
+              "focusLayerId": "B-diagram-card-A",
+              "targetLayerIds": [
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C"
+              ],
+              "supportLayerIds": [
+                "B-diagram-header"
+              ],
+              "intent": "Distinct inputs in shared graph",
+              "handoff": "Edges appear",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "B-diagram-connect",
+              "startFrame": 60,
+              "endFrame": 180,
+              "mode": "relational",
+              "focusLayerId": "B-diagram-card-A",
+              "targetLayerIds": [
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C"
+              ],
+              "supportLayerIds": [
+                "B-diagram-header"
+              ],
+              "intent": "Reveal three dependencies",
+              "handoff": "All ready at f180",
+              "propositionIds": [],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "B-diagram-compare",
+              "startFrame": 180,
+              "endFrame": 270,
+              "mode": "relational",
+              "focusLayerId": "B-diagram-edge-A",
+              "targetLayerIds": [
+                "B-diagram-edge-A",
+                "B-diagram-edge-B",
+                "B-diagram-edge-C",
+                "B-diagram-gate"
+              ],
+              "supportLayerIds": [
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C",
+                "B-diagram-header"
+              ],
+              "intent": "All three edges required in example",
+              "handoff": "Result appears only afterward",
+              "propositionIds": [
+                "p2"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "B-diagram-payoff",
+              "startFrame": 270,
+              "endFrame": 420,
+              "mode": "relational",
+              "focusLayerId": "B-diagram-result",
+              "targetLayerIds": [
+                "B-diagram-result",
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C"
+              ],
+              "supportLayerIds": [
+                "B-diagram-note",
+                "B-diagram-gate",
+                "B-diagram-header"
+              ],
+              "intent": "Joint result and retained labels",
+              "handoff": "Summary",
+              "propositionIds": [
+                "p3",
+                "p4"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "B-diagram-hold",
+              "startFrame": 420,
+              "endFrame": 600,
+              "mode": "single",
+              "focusLayerId": "B-diagram-summary",
+              "targetLayerIds": [
+                "B-diagram-summary"
+              ],
+              "supportLayerIds": [
+                "B-diagram-result",
+                "B-diagram-note",
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C"
+              ],
+              "intent": "Hold conclusion",
+              "handoff": "End",
+              "propositionIds": [
+                "p4"
+              ],
+              "coverageRole": "reinforcement",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "B-diagram-open",
+              "frame": 0,
+              "meaning": "distinct inputs",
+              "anchorFrame": 0,
+              "after": []
+            },
+            {
+              "eventId": "B-diagram-edge-A",
+              "frame": 60,
+              "meaning": "connect A",
+              "anchorFrame": 60,
+              "after": [
+                {
+                  "eventId": "B-diagram-open",
+                  "minOffsetFrames": 60
+                }
+              ]
+            },
+            {
+              "eventId": "B-diagram-edge-B",
+              "frame": 120,
+              "meaning": "connect B",
+              "anchorFrame": 120,
+              "after": [
+                {
+                  "eventId": "B-diagram-edge-A",
+                  "minOffsetFrames": 60
+                }
+              ]
+            },
+            {
+              "eventId": "B-diagram-edge-C",
+              "frame": 150,
+              "meaning": "connect C",
+              "anchorFrame": 150,
+              "after": [
+                {
+                  "eventId": "B-diagram-edge-B",
+                  "minOffsetFrames": 30
+                }
+              ]
+            },
+            {
+              "eventId": "B-diagram-ready",
+              "frame": 180,
+              "meaning": "all edges full",
+              "derive": {
+                "eventId": "B-diagram-edge-C",
+                "offsetFrames": 30
+              },
+              "after": [
+                {
+                  "eventId": "B-diagram-edge-A",
+                  "minOffsetFrames": 30
+                },
+                {
+                  "eventId": "B-diagram-edge-B",
+                  "minOffsetFrames": 30
+                },
+                {
+                  "eventId": "B-diagram-edge-C",
+                  "minOffsetFrames": 30
+                }
+              ]
+            },
+            {
+              "eventId": "B-diagram-result",
+              "frame": 270,
+              "meaning": "conditional result",
+              "derive": {
+                "eventId": "B-diagram-ready",
+                "offsetFrames": 90
+              },
+              "after": [
+                {
+                  "eventId": "B-diagram-ready",
+                  "minOffsetFrames": 90
+                }
+              ]
+            },
+            {
+              "eventId": "B-diagram-rest",
+              "frame": 420,
+              "meaning": "summary and hold",
+              "derive": {
+                "eventId": "B-diagram-result",
+                "offsetFrames": 150
+              },
+              "after": [
+                {
+                  "eventId": "B-diagram-result",
+                  "minOffsetFrames": 150
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "actionId": "B-diagram-edge-A",
+              "layerId": "B-diagram-edge-A",
+              "property": "alpha",
+              "startFrame": 60,
+              "endFrame": 90,
+              "from": 0,
+              "to": 1,
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "B-diagram-edge-A",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "B-diagram-edge-B",
+              "layerId": "B-diagram-edge-B",
+              "property": "alpha",
+              "startFrame": 120,
+              "endFrame": 150,
+              "from": 0,
+              "to": 1,
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "B-diagram-edge-B",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "B-diagram-edge-C",
+              "layerId": "B-diagram-edge-C",
+              "property": "alpha",
+              "startFrame": 150,
+              "endFrame": 180,
+              "from": 0,
+              "to": 1,
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "B-diagram-edge-C",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "readingWindows": [
+            {
+              "windowId": "B-diagram-labels",
+              "layerIds": [
+                "B-diagram-card-A",
+                "B-diagram-card-B",
+                "B-diagram-card-C",
+                "B-diagram-header"
+              ],
+              "range": [
+                0,
+                600
+              ],
+              "reason": "stable labels",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "B-diagram-result",
+              "layerIds": [
+                "B-diagram-result",
+                "B-diagram-note"
+              ],
+              "range": [
+                270,
+                600
+              ],
+              "reason": "full payoff",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "B-diagram-summary",
+              "layerIds": [
+                "B-diagram-summary"
+              ],
+              "range": [
+                420,
+                600
+              ],
+              "reason": "stable",
+              "status": "planned_proxy_only"
+            }
+          ]
+        }
+      ],
+      "semanticRules": {
+        "kind": "fan-in",
+        "shotId": "B-diagram",
+        "contributions": [
+          "A",
+          "B",
+          "C"
+        ],
+        "edgeCompleteFrames": [
+          90,
+          150,
+          180
+        ],
+        "readyFrame": 180,
+        "resultFrame": 270,
+        "holdRange": [
+          420,
+          600
+        ]
+      },
+      "assertedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "coverage": [
+        {
+          "propositionId": "p1",
+          "shotId": "B-setup",
+          "beatId": "B-setup-setup",
+          "layerIds": [
+            "B-setup-card-A",
+            "B-setup-card-B",
+            "B-setup-card-C"
+          ],
+          "range": [
+            0,
+            300
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "B-setup-open"
+          ]
+        },
+        {
+          "propositionId": "p1",
+          "shotId": "B-diagram",
+          "beatId": "B-diagram-orient",
+          "layerIds": [
+            "B-diagram-card-A",
+            "B-diagram-card-B",
+            "B-diagram-card-C"
+          ],
+          "range": [
+            0,
+            60
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "B-diagram-open"
+          ]
+        },
+        {
+          "propositionId": "p2",
+          "shotId": "B-diagram",
+          "beatId": "B-diagram-compare",
+          "layerIds": [
+            "B-diagram-edge-A",
+            "B-diagram-edge-B",
+            "B-diagram-edge-C",
+            "B-diagram-gate"
+          ],
+          "range": [
+            180,
+            270
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "B-diagram-open",
+            "B-diagram-edge-A",
+            "B-diagram-edge-B",
+            "B-diagram-edge-C",
+            "B-diagram-ready"
+          ]
+        },
+        {
+          "propositionId": "p3",
+          "shotId": "B-diagram",
+          "beatId": "B-diagram-payoff",
+          "layerIds": [
+            "B-diagram-result",
+            "B-diagram-card-A",
+            "B-diagram-card-B",
+            "B-diagram-card-C"
+          ],
+          "range": [
+            270,
+            420
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "B-diagram-open",
+            "B-diagram-edge-A",
+            "B-diagram-edge-B",
+            "B-diagram-edge-C",
+            "B-diagram-ready",
+            "B-diagram-result"
+          ]
+        },
+        {
+          "propositionId": "p4",
+          "shotId": "B-diagram",
+          "beatId": "B-diagram-payoff",
+          "layerIds": [
+            "B-diagram-result",
+            "B-diagram-card-A",
+            "B-diagram-card-B",
+            "B-diagram-card-C"
+          ],
+          "range": [
+            270,
+            420
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "B-diagram-open",
+            "B-diagram-edge-A",
+            "B-diagram-edge-B",
+            "B-diagram-edge-C",
+            "B-diagram-ready",
+            "B-diagram-result"
+          ]
+        }
+      ]
+    },
+    {
+      "proposalId": "C",
+      "mappingId": "map-C",
+      "title": "Uma frase de diferenças",
+      "representation": "abstract typography",
+      "signature": [
+        "typographic block",
+        "common bracket",
+        "spatial composition to payoff",
+        "one continuous shot",
+        "letter translation and text birth",
+        "kinetic-typography"
+      ],
+      "selectedForDevelopment": false,
+      "selectionRationale": "Abstract rival, no object/material metaphor; typography central.",
+      "tradeoffs": "Bracket may be read as grouping only; anchor result text; less explicit physical mechanism; font gate central.",
+      "shots": [
+        {
+          "shotId": "C-editorial",
+          "startFrame": 0,
+          "durationInFrames": 900,
+          "type": "living",
+          "familyDominant": "kinetic-typography",
+          "familiesSecondary": [
+            "motion-graphics"
+          ],
+          "visualDNA": {
+            "composition": "spatial typography, separated letters assemble into common bracket",
+            "palette": {
+              "bg": "#14212B",
+              "text": "#F7F4E9",
+              "A": "#F1C75B",
+              "B": "#77C9D0",
+              "C": "#E4A0B8",
+              "muted": "#526B77"
+            },
+            "texture": "flat editorial",
+            "motion": "overlapping typographic translations, bracket, static conclusion",
+            "energy": "slow exploration, assembly, pause"
+          },
+          "seed": 709,
+          "description": "Abstract typographic composition; no route or physical mechanism",
+          "cameraPolicy": "fixed identity, no camera animation",
+          "layers": [
+            {
+              "layerId": "C-editorial-bg",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "ambient",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 0,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "rect",
+                "bounds": [
+                  0,
+                  0,
+                  1920,
+                  1080
+                ],
+                "fill": "#14212B"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-cam",
+              "objectId": null,
+              "entityId": null,
+              "motifId": null,
+              "role": "camera",
+              "family": "motion-graphics",
+              "space": "logical",
+              "zIndex": -1,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "camera-logical"
+              },
+              "base": {
+                "center": [
+                  960,
+                  540
+                ],
+                "zoom": 1,
+                "rotationDeg": 0
+              }
+            },
+            {
+              "layerId": "C-editorial-header",
+              "objectId": "obj-C-editorial-header",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 20,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "text",
+                "rawText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "canonicalText": "EXEMPLO SIMBÓLICO · TRÊS CONTRIBUIÇÕES",
+                "baseline": [
+                  960,
+                  145
+                ],
+                "fontSizePx": 50,
+                "bounds": [
+                  130,
+                  75,
+                  1660,
+                  105
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-letter-A",
+              "objectId": "obj-C-editorial-letter-A",
+              "entityId": "tA",
+              "motifId": "motif-A",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 3,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "moving-text",
+                "localBounds": [
+                  -85,
+                  -100,
+                  170,
+                  200
+                ],
+                "text": {
+                  "type": "text",
+                  "rawText": "A",
+                  "canonicalText": "A",
+                  "baseline": [
+                    0,
+                    70
+                  ],
+                  "fontSizePx": 150,
+                  "bounds": [
+                    -85,
+                    -100,
+                    170,
+                    200
+                  ],
+                  "align": "center",
+                  "fill": "#F1C75B",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                }
+              },
+              "base": {
+                "position": [
+                  400,
+                  370
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-letter-B",
+              "objectId": "obj-C-editorial-letter-B",
+              "entityId": "tB",
+              "motifId": "motif-B",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 4,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "moving-text",
+                "localBounds": [
+                  -85,
+                  -100,
+                  170,
+                  200
+                ],
+                "text": {
+                  "type": "text",
+                  "rawText": "B",
+                  "canonicalText": "B",
+                  "baseline": [
+                    0,
+                    70
+                  ],
+                  "fontSizePx": 150,
+                  "bounds": [
+                    -85,
+                    -100,
+                    170,
+                    200
+                  ],
+                  "align": "center",
+                  "fill": "#77C9D0",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                }
+              },
+              "base": {
+                "position": [
+                  960,
+                  650
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-letter-C",
+              "objectId": "obj-C-editorial-letter-C",
+              "entityId": "tC",
+              "motifId": "motif-C",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 5,
+              "startFrame": 0,
+              "endFrame": 900,
+              "geometry": {
+                "type": "moving-text",
+                "localBounds": [
+                  -85,
+                  -100,
+                  170,
+                  200
+                ],
+                "text": {
+                  "type": "text",
+                  "rawText": "C",
+                  "canonicalText": "C",
+                  "baseline": [
+                    0,
+                    70
+                  ],
+                  "fontSizePx": 150,
+                  "bounds": [
+                    -85,
+                    -100,
+                    170,
+                    200
+                  ],
+                  "align": "center",
+                  "fill": "#E4A0B8",
+                  "fontRef": "inter",
+                  "reveal": 1,
+                  "space": "local"
+                }
+              },
+              "base": {
+                "position": [
+                  1520,
+                  370
+                ],
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-bracket",
+              "objectId": "obj-C-editorial-bracket",
+              "entityId": "tJ",
+              "motifId": "motif-connection",
+              "role": "secondary",
+              "family": "motion-graphics",
+              "space": "screen",
+              "zIndex": 7,
+              "startFrame": 450,
+              "endFrame": 900,
+              "geometry": {
+                "type": "bracket",
+                "bounds": [
+                  620,
+                  620,
+                  680,
+                  42
+                ],
+                "path": "M622 622 V650 H1298 V622",
+                "stroke": "#F7F4E9",
+                "strokeWidth": 4,
+                "fill": "none",
+                "meaning": "shared relation, not arithmetic sum"
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-result",
+              "objectId": "obj-C-editorial-result",
+              "entityId": "tR",
+              "motifId": "motif-result",
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 21,
+              "startFrame": 540,
+              "endFrame": 900,
+              "geometry": {
+                "type": "text",
+                "rawText": "RESULTADO CONJUNTO",
+                "canonicalText": "RESULTADO CONJUNTO",
+                "baseline": [
+                  960,
+                  770
+                ],
+                "fontSizePx": 60,
+                "bounds": [
+                  300,
+                  680,
+                  1320,
+                  110
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-note",
+              "objectId": "obj-C-editorial-note",
+              "entityId": null,
+              "motifId": null,
+              "role": "secondary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 22,
+              "startFrame": 540,
+              "endFrame": 900,
+              "geometry": {
+                "type": "text",
+                "rawText": "Neste exemplo, só após a conexão.",
+                "canonicalText": "Neste exemplo, só após a conexão.",
+                "baseline": [
+                  960,
+                  840
+                ],
+                "fontSizePx": 42,
+                "bounds": [
+                  200,
+                  795,
+                  1520,
+                  65
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            },
+            {
+              "layerId": "C-editorial-summary",
+              "objectId": "obj-C-editorial-summary",
+              "entityId": null,
+              "motifId": null,
+              "role": "primary",
+              "family": "kinetic-typography",
+              "space": "screen",
+              "zIndex": 23,
+              "startFrame": 720,
+              "endFrame": 900,
+              "geometry": {
+                "type": "text",
+                "rawText": "Conectar sem apagar as diferenças.",
+                "canonicalText": "Conectar sem apagar as diferenças.",
+                "baseline": [
+                  960,
+                  955
+                ],
+                "fontSizePx": 60,
+                "bounds": [
+                  120,
+                  880,
+                  1680,
+                  110
+                ],
+                "align": "center",
+                "fill": "#F7F4E9",
+                "fontRef": "inter",
+                "reveal": 1
+              },
+              "base": {
+                "alpha": 1
+              }
+            }
+          ],
+          "beats": [
+            {
+              "beatId": "C-editorial-establish",
+              "startFrame": 0,
+              "endFrame": 180,
+              "mode": "relational",
+              "focusLayerId": "C-editorial-letter-A",
+              "targetLayerIds": [
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "supportLayerIds": [
+                "C-editorial-header"
+              ],
+              "intent": "Separate contributions",
+              "handoff": "Move into shared composition",
+              "propositionIds": [
+                "p1"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "C-editorial-assemble",
+              "startFrame": 180,
+              "endFrame": 450,
+              "mode": "relational",
+              "focusLayerId": "C-editorial-letter-A",
+              "targetLayerIds": [
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "supportLayerIds": [
+                "C-editorial-header"
+              ],
+              "intent": "Typography aligns, identities maintained",
+              "handoff": "Shared bracket",
+              "propositionIds": [],
+              "coverageRole": "setup_partial",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "C-editorial-relation",
+              "startFrame": 450,
+              "endFrame": 540,
+              "mode": "relational",
+              "focusLayerId": "C-editorial-letter-A",
+              "targetLayerIds": [
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C",
+                "C-editorial-bracket"
+              ],
+              "supportLayerIds": [
+                "C-editorial-header"
+              ],
+              "intent": "Explicit common relation",
+              "handoff": "Result line",
+              "propositionIds": [
+                "p2"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "C-editorial-payoff",
+              "startFrame": 540,
+              "endFrame": 720,
+              "mode": "relational",
+              "focusLayerId": "C-editorial-result",
+              "targetLayerIds": [
+                "C-editorial-result",
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "supportLayerIds": [
+                "C-editorial-header",
+                "C-editorial-note",
+                "C-editorial-bracket"
+              ],
+              "intent": "Joint result, still distinct contributions",
+              "handoff": "Rest",
+              "propositionIds": [
+                "p3",
+                "p4"
+              ],
+              "coverageRole": "witness",
+              "roiPaddingPx": 12
+            },
+            {
+              "beatId": "C-editorial-hold",
+              "startFrame": 720,
+              "endFrame": 900,
+              "mode": "single",
+              "focusLayerId": "C-editorial-summary",
+              "targetLayerIds": [
+                "C-editorial-summary"
+              ],
+              "supportLayerIds": [
+                "C-editorial-result",
+                "C-editorial-note",
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "intent": "Conclude in still composition",
+              "handoff": "End",
+              "propositionIds": [
+                "p4"
+              ],
+              "coverageRole": "reinforcement",
+              "roiPaddingPx": 12
+            }
+          ],
+          "events": [
+            {
+              "eventId": "C-editorial-open",
+              "frame": 0,
+              "meaning": "three separated labels",
+              "anchorFrame": 0,
+              "after": []
+            },
+            {
+              "eventId": "C-editorial-move-A",
+              "frame": 180,
+              "meaning": "A aligns",
+              "anchorFrame": 180,
+              "after": [
+                {
+                  "eventId": "C-editorial-open",
+                  "minOffsetFrames": 180
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-move-B",
+              "frame": 240,
+              "meaning": "B aligns",
+              "anchorFrame": 240,
+              "after": [
+                {
+                  "eventId": "C-editorial-move-A",
+                  "minOffsetFrames": 60
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-move-C",
+              "frame": 300,
+              "meaning": "C aligns",
+              "anchorFrame": 300,
+              "after": [
+                {
+                  "eventId": "C-editorial-move-B",
+                  "minOffsetFrames": 60
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-seat-A",
+              "frame": 330,
+              "meaning": "A at target",
+              "derive": {
+                "eventId": "C-editorial-move-A",
+                "offsetFrames": 150
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-move-A",
+                  "minOffsetFrames": 150
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-seat-B",
+              "frame": 390,
+              "meaning": "B at target",
+              "derive": {
+                "eventId": "C-editorial-move-B",
+                "offsetFrames": 150
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-move-B",
+                  "minOffsetFrames": 150
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-seat-C",
+              "frame": 450,
+              "meaning": "C at target",
+              "derive": {
+                "eventId": "C-editorial-move-C",
+                "offsetFrames": 150
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-move-C",
+                  "minOffsetFrames": 150
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-ready",
+              "frame": 450,
+              "meaning": "all aligned, bracket appears",
+              "derive": {
+                "eventId": "C-editorial-seat-C",
+                "offsetFrames": 0
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-seat-A",
+                  "minOffsetFrames": 0
+                },
+                {
+                  "eventId": "C-editorial-seat-B",
+                  "minOffsetFrames": 0
+                },
+                {
+                  "eventId": "C-editorial-seat-C",
+                  "minOffsetFrames": 0
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-result",
+              "frame": 540,
+              "meaning": "result line appears",
+              "derive": {
+                "eventId": "C-editorial-ready",
+                "offsetFrames": 90
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-ready",
+                  "minOffsetFrames": 90
+                }
+              ]
+            },
+            {
+              "eventId": "C-editorial-rest",
+              "frame": 720,
+              "meaning": "summary and hold",
+              "derive": {
+                "eventId": "C-editorial-result",
+                "offsetFrames": 180
+              },
+              "after": [
+                {
+                  "eventId": "C-editorial-result",
+                  "minOffsetFrames": 180
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "actionId": "C-editorial-move-A",
+              "layerId": "C-editorial-letter-A",
+              "property": "position",
+              "startFrame": 180,
+              "endFrame": 330,
+              "from": [
+                400,
+                370
+              ],
+              "to": [
+                720,
+                500
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "C-editorial-move-A",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "C-editorial-move-B",
+              "layerId": "C-editorial-letter-B",
+              "property": "position",
+              "startFrame": 240,
+              "endFrame": 390,
+              "from": [
+                960,
+                650
+              ],
+              "to": [
+                960,
+                500
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "C-editorial-move-B",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "actionId": "C-editorial-move-C",
+              "layerId": "C-editorial-letter-C",
+              "property": "position",
+              "startFrame": 300,
+              "endFrame": 450,
+              "from": [
+                1520,
+                370
+              ],
+              "to": [
+                1200,
+                500
+              ],
+              "curve": "smoothstep",
+              "blend": "replace",
+              "post": "hold",
+              "trigger": {
+                "eventId": "C-editorial-move-C",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "readingWindows": [
+            {
+              "windowId": "C-editorial-header",
+              "layerIds": [
+                "C-editorial-header"
+              ],
+              "range": [
+                0,
+                900
+              ],
+              "reason": "stable",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "C-editorial-initial-letters",
+              "layerIds": [
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "range": [
+                0,
+                180
+              ],
+              "reason": "static before move",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "C-editorial-joint-letters",
+              "layerIds": [
+                "C-editorial-letter-A",
+                "C-editorial-letter-B",
+                "C-editorial-letter-C"
+              ],
+              "range": [
+                450,
+                900
+              ],
+              "reason": "stable aligned block",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "C-editorial-result",
+              "layerIds": [
+                "C-editorial-result",
+                "C-editorial-note"
+              ],
+              "range": [
+                540,
+                900
+              ],
+              "reason": "full payoff",
+              "status": "planned_proxy_only"
+            },
+            {
+              "windowId": "C-editorial-summary",
+              "layerIds": [
+                "C-editorial-summary"
+              ],
+              "range": [
+                720,
+                900
+              ],
+              "reason": "stable",
+              "status": "planned_proxy_only"
+            }
+          ]
+        }
+      ],
+      "semanticRules": {
+        "kind": "typographic-alignment",
+        "shotId": "C-editorial",
+        "contributions": [
+          "A",
+          "B",
+          "C"
+        ],
+        "seatFrames": [
+          330,
+          390,
+          450
+        ],
+        "slots": [
+          [
+            720,
+            500
+          ],
+          [
+            960,
+            500
+          ],
+          [
+            1200,
+            500
+          ]
+        ],
+        "readyFrame": 450,
+        "resultFrame": 540,
+        "holdRange": [
+          720,
+          900
+        ]
+      },
+      "assertedInferenceIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "coverage": [
+        {
+          "propositionId": "p1",
+          "shotId": "C-editorial",
+          "beatId": "C-editorial-establish",
+          "layerIds": [
+            "C-editorial-letter-A",
+            "C-editorial-letter-B",
+            "C-editorial-letter-C"
+          ],
+          "range": [
+            0,
+            180
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "C-editorial-open"
+          ]
+        },
+        {
+          "propositionId": "p2",
+          "shotId": "C-editorial",
+          "beatId": "C-editorial-relation",
+          "layerIds": [
+            "C-editorial-letter-A",
+            "C-editorial-letter-B",
+            "C-editorial-letter-C",
+            "C-editorial-bracket"
+          ],
+          "range": [
+            450,
+            540
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "C-editorial-open",
+            "C-editorial-move-A",
+            "C-editorial-move-B",
+            "C-editorial-move-C",
+            "C-editorial-seat-A",
+            "C-editorial-seat-B",
+            "C-editorial-seat-C",
+            "C-editorial-ready"
+          ]
+        },
+        {
+          "propositionId": "p3",
+          "shotId": "C-editorial",
+          "beatId": "C-editorial-payoff",
+          "layerIds": [
+            "C-editorial-result",
+            "C-editorial-letter-A",
+            "C-editorial-letter-B",
+            "C-editorial-letter-C"
+          ],
+          "range": [
+            540,
+            720
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "C-editorial-open",
+            "C-editorial-move-A",
+            "C-editorial-move-B",
+            "C-editorial-move-C",
+            "C-editorial-seat-A",
+            "C-editorial-seat-B",
+            "C-editorial-seat-C",
+            "C-editorial-ready",
+            "C-editorial-result"
+          ]
+        },
+        {
+          "propositionId": "p4",
+          "shotId": "C-editorial",
+          "beatId": "C-editorial-payoff",
+          "layerIds": [
+            "C-editorial-result",
+            "C-editorial-letter-A",
+            "C-editorial-letter-B",
+            "C-editorial-letter-C"
+          ],
+          "range": [
+            540,
+            720
+          ],
+          "criterion": "required predicate in semanticRules + target state, planned not perceived",
+          "eventIds": [
+            "C-editorial-open",
+            "C-editorial-move-A",
+            "C-editorial-move-B",
+            "C-editorial-move-C",
+            "C-editorial-seat-A",
+            "C-editorial-seat-B",
+            "C-editorial-seat-C",
+            "C-editorial-ready",
+            "C-editorial-result"
+          ]
+        }
+      ]
+    }
+  ],
+  "identityPolicy": {
+    "entityIds": [
+      "tA",
+      "tB",
+      "tC",
+      "tJ",
+      "tR"
+    ],
+    "motifs": [
+      "motif-A",
+      "motif-B",
+      "motif-C",
+      "motif-connection",
+      "motif-result"
+    ],
+    "noQuantitativeData": true,
+    "geometryDimensionsAreStaging": true,
+    "representationObjectsDistinctAcrossCuts": true
+  },
+  "fontAssets": [
+    {
+      "fontId": "inter",
+      "family": "Inter",
+      "version": "4.1",
+      "license": "OFL-1.1",
+      "source": "https://github.com/rsms/inter/tree/v4.1",
+      "sha256": null,
+      "glyphRunStatus": "pending",
+      "status": "candidate_reference_only",
+      "fallbackPolicy": "reject_unapproved"
+    }
+  ],
+  "audio": {
+    "status": "absent",
+    "reason": "visual-only; no narration or audio generated",
+    "hypotheticalCuePolicy": "if narration later authorized, align real phrase timing; no assumed waveform"
+  },
+  "statePolicy": "pure frame, static inputs, smoothstep n-1 endpoint, event at b, post hold, no overlap, alpha>0 nominal presence, epsilon1e-9",
+  "proxyPolicy": {
+    "roiPaddingPx": 12,
+    "contrastTextNominalMin": 4.5,
+    "plannedOnly": true,
+    "observationStatus": "not_measured",
+    "boundsMeaning": "conservative planned envelopes, no actual glyph or pixel visibility"
+  },
+  "observation": {
+    "status": "not_measured",
+    "gaze": null,
+    "comprehension": null,
+    "comfort": null,
+    "preference": null,
+    "originality": null
+  },
+  "plannedChecks": {
+    "status": "pending_data_check",
+    "evidenceIds": [
+      "EVD-R009-001",
+      "EVD-R009-002",
+      "EVD-R009-006",
+      "EVD-R009-009",
+      "EVD-R009-013",
+      "EVD-R009-015",
+      "EVD-R009-018",
+      "EVD-R009-019",
+      "EVD-R009-021",
+      "EVD-R009-022",
+      "EVD-R009-026",
+      "EVD-R009-029",
+      "EVD-R009-030",
+      "EVD-R009-031"
+    ]
+  }
+}
