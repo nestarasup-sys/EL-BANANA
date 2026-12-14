@@ -1,0 +1,32 @@
+{
+  "id": "V008-AD-01",
+  "title": "O avesso também é paisagem",
+  "status": "pre-registered-before-code",
+  "intent": "Uma ave de papel abre uma íris numa parede dobrada. A cena exterior continua presente enquanto uma paisagem invertida aparece no verso; olhar de novo para a fonte e para a projeção torna visível que as duas imagens pertencem ao mesmo motivo, sem afirmar que sejam o mesmo objeto.",
+  "propositions": [
+    "A abertura depende do gesto da ave.",
+    "A projeção só aparece depois da íris começar a abrir.",
+    "A paisagem projetada é uma representação relacionada, não uma segunda paisagem física nem uma medição óptica.",
+    "A pausa final conserva a relação inteira no quadro."
+  ],
+  "metaphor": {
+    "sourceDomain": "casa dobrada de papel, ave articulada e câmera obscura artesanal",
+    "targetRelations": ["gesto abre condição", "abertura revela outra representação", "fonte e projeção permanecem relacionadas"],
+    "allowedInferences": ["a projeção depende da abertura", "o ponto de vista muda", "um mesmo motivo pode aparecer em duas representações"],
+    "forbiddenInferences": ["simulação física fiel de câmera obscura", "medição ou dado científico", "a projeção é um segundo objeto físico idêntico", "a metáfora descreve uma experiência humana universal"],
+    "unknown": ["compreensão por espectadores", "preferência", "conforto subjetivo", "novidade global"]
+  },
+  "visualDNA": {
+    "palette": {"paper": "#F3E9D7", "wall": "#D7C2A1", "ink": "#283331", "night": "#1D3437", "amber": "#D78147", "light": "#F4C984", "shadow": "#8C725B"},
+    "material": "formas vetoriais de papel recortado, contorno fino e sombras estáticas; sem textura raster",
+    "composition": "diorama horizontal de três profundidades, abertura circular ligeiramente deslocada do centro e projeção retangular invertida",
+    "motion": "curvas suaves motivadas por contato; parallax discreto; nenhum shake, estroboscópio ou rotação de câmera",
+    "typography": "Inter 4.1 oficial, duas linhas completas sem divisão de glifos, reveladas por máscara depois do gesto",
+    "negativeSpace": "preservar o espaço vazio entre ave, abertura e projeção como corredor causal"
+  },
+  "alternatives": [
+    {"id": "ALT-A", "structure": "diagrama fixo de fonte → abertura → projeção, sem personagem ou câmera", "disposition": "rival estrutural considerado; não testado", "risk": "mais literal, menor encarnação do gesto"},
+    {"id": "ALT-B", "structure": "poema tipográfico em que a dobra da linha produz um segundo alinhamento", "disposition": "rival estrutural considerado; não testado", "risk": "a relação física de abertura e consequência ficaria implícita"}
+  ],
+  "guardrails": ["code-only", "sem imagem/vídeo externo", "sem dados empíricos", "sem alegação de percepção ou gaze", "sem cortes escondidos"]
+}

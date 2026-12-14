@@ -1,0 +1,118 @@
+# INACTIVE PROPOSAL — review by the Orchestrator is required before activation.
+name: V008 Living Shot diagnostic preview (proposal)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v008-living-shot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+      REMOTION_TELEMETRY_DISABLED: '1'
+      V008_OUTPUT_DIR: outputs
+    steps:
+      - name: Check out the exact reviewed commit without stored credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up pinned Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+
+      - name: Resolve and record Ubuntu archive FFmpeg candidate
+        timeout-minutes: 5
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update
+          version="$(apt-cache policy ffmpeg | awk '/Candidate:/ {print $2; exit}')"
+          test -n "$version" && test "$version" != '(none)'
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$version"
+          dpkg-query -W ffmpeg
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Install exact locked dependencies without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Verify and stage the pinned official font; ensure the Remotion browser
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: |
+          npm run font:stage
+          ./node_modules/.bin/remotion browser ensure
+
+      - name: Validate design, tests, types and cross-process state order
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: |
+          npm run design:validate
+          npm test
+          npm run test:python
+          npm run typecheck
+          npm run state:verify
+
+      - name: Render variants and selected study galleries serially
+        working-directory: 12-visual-lab/infrastructure/V008
+        timeout-minutes: 10
+        run: |
+          mkdir -p outputs/repeat-a outputs/repeat-b outputs/rest
+          timeout --kill-after=15s 108s npm run render
+          timeout --kill-after=15s 108s npm run render:v1
+          timeout --kill-after=15s 108s npm run render:v2
+          timeout --kill-after=15s 108s npm run render:gallery
+          timeout --kill-after=15s 108s npm run render:choreo
+
+      - name: Re-render critical source frames twice and compare PNG bytes
+        working-directory: 12-visual-lab/infrastructure/V008
+        timeout-minutes: 5
+        run: |
+          frames='0,89,90,179,180,239,240,329,330,419,420,479,480,539,540,599'
+          ./node_modules/.bin/remotion render src/index.tsx V008LivingShot outputs/repeat-a --frames="$frames" --sequence --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          ./node_modules/.bin/remotion render src/index.tsx V008LivingShot outputs/repeat-b --frames="$frames" --sequence --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          ./node_modules/.bin/remotion render src/index.tsx V008LivingShot outputs/rest --frames='540-599' --sequence --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          python scripts/validate_samples.py
+
+      - name: Make contact sheets and validate full decode and metadata
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: |
+          python scripts/make-contact-sheets.py
+          python scripts/validate_output.py
+
+      - name: Guard regular files, exact allowlist and byte budget
+        id: guard
+        working-directory: 12-visual-lab/infrastructure/V008
+        run: python scripts/guard-artifacts.py
+
+      - name: Upload only after every validation and regular-file gate passes
+        if: ${{ success() && steps.validate.outputs.valid == 'true' && steps.guard.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: v008-living-shot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            12-visual-lab/infrastructure/V008/outputs/v008-v0-living-shot.mp4
+            12-visual-lab/infrastructure/V008/outputs/v008-v1-fixed-camera.mp4
+            12-visual-lab/infrastructure/V008/outputs/v008-v2-reduced-secondary.mp4
+            12-visual-lab/infrastructure/V008/outputs/v008-camera-gallery.mp4
+            12-visual-lab/infrastructure/V008/outputs/v008-choreo-gallery.mp4
+            12-visual-lab/infrastructure/V008/outputs/v008-living-contact.jpg
+            12-visual-lab/infrastructure/V008/outputs/v008-lab002-contact.jpg
+            12-visual-lab/infrastructure/V008/outputs/v008-lab006-contact.jpg
+            12-visual-lab/infrastructure/V008/outputs/validation.json
+            12-visual-lab/infrastructure/V008/outputs/state-hash.json
+            12-visual-lab/infrastructure/V008/outputs/repeated-stills.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

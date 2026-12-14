@@ -1,0 +1,37 @@
+{
+  "name": "el-banana-v008-living-shots",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "description": "Disposable deterministic camera and choreography laboratory for V008",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "test:python": "python scripts/test_artifact_gate.py",
+    "typecheck": "tsc --noEmit",
+    "design:validate": "node scripts/validate-design.mjs",
+    "font:stage": "python scripts/stage-font.py",
+    "state:hash": "node --experimental-strip-types scripts/state-hash.mjs",
+    "state:verify": "node scripts/verify-state-orders.mjs",
+    "output:validate": "python scripts/validate_output.py",
+    "artifact:guard": "python scripts/guard-artifacts.py",
+    "render": "remotion render src/index.tsx V008LivingShot outputs/v008-v0-living-shot.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:v1": "remotion render src/index.tsx V008LivingShotV1 outputs/v008-v1-fixed-camera.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:v2": "remotion render src/index.tsx V008LivingShotV2 outputs/v008-v2-reduced-secondary.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:gallery": "remotion render src/index.tsx V008StudiesGallery outputs/v008-camera-gallery.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1 --is-production=false",
+    "render:choreo": "remotion render src/index.tsx V008ChoreoGallery outputs/v008-choreo-gallery.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1 --is-production=false"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}

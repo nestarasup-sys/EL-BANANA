@@ -2,8 +2,8 @@ node_modules/
 outputs/
 artifacts/
 scratch/
-fonts/
 font-cache/
+public/fonts/
 *.mp4
 *.mkv
 *.png
