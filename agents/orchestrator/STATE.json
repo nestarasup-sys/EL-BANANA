@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "47e41635f8ea067924b787308294c124d3cb6e9a",
+  "observedMainShaBeforeWrite": "c3b9976c14991b22755682555be87b872fcf48dc",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -94,11 +94,12 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "retry_published_pending_verification",
+      "status": "in_progress",
       "previousRun": 49296205179,
       "previousConclusion": "failure_obsolete_test_asserts_workflow_absent",
       "workflow": ".github/workflows/lab-v006-preview.yml",
-      "localRenderStatus": "reported_success_5_videos"
+      "localRenderStatus": "reported_success_5_videos",
+      "run": 49332799411
     },
     {
       "id": "V007-REMOTE",
@@ -111,9 +112,10 @@
     },
     {
       "id": "V008-REMOTE",
-      "status": "workflow_published_pending_verification",
+      "status": "in_progress",
       "workflow": ".github/workflows/lab-v008-preview.yml",
-      "localRenderStatus": "reported_success_5_videos"
+      "localRenderStatus": "reported_success_5_videos",
+      "run": 49332799385
     }
   ],
   "constraints": {
@@ -124,8 +126,9 @@
   },
   "next": "verify V006/V008 CI; audit R011/V009; release R012/V010 if eligible; maintain R&D until gates",
   "lastValidation": {
-    "run": 49296205452,
-    "conclusion": "success"
+    "run": 49332799261,
+    "status": "in_progress",
+    "conclusion": null
   },
   "agentEnvironments": {
     "orchestrator": "ChatGPT Web",
