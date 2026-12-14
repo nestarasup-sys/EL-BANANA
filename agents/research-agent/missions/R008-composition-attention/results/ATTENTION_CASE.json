@@ -1,0 +1,1573 @@
+{
+  "specVersion": "0.3-candidate-R008",
+  "status": "proposed",
+  "renderStatus": "not_rendered",
+  "schemaApproved": false,
+  "caseId": "AT-R008-01",
+  "title": "Comparar antes de decidir",
+  "fps": 30,
+  "durationInFrames": 600,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "colorSpace": "sRGB",
+    "safeRect": [
+      96,
+      54,
+      1728,
+      972
+    ]
+  },
+  "seed": 709,
+  "seedPolicy": "reserved, no random draws in case",
+  "statePolicy": "pure frame and immutable manifest/variant; IEEE754 double data calculations, epsilon1e-9",
+  "shot": {
+    "shotId": "shot-attention",
+    "startFrame": 0,
+    "durationInFrames": 600,
+    "type": "living",
+    "shotCountPolicy": "auto",
+    "familyDominant": "motion-graphics",
+    "familiesSecondary": [
+      "animation-2d",
+      "kinetic-typography"
+    ],
+    "visualDNA": {
+      "style": "editorial diagram, restrained procedural motion",
+      "composition": "header top, aligned comparison cards middle, symbolic marker lower rail, summary bottom",
+      "palette": [
+        "#14212B",
+        "#253743",
+        "#F7F4E9",
+        "#F1C75B",
+        "#77C9D0",
+        "#6E8C97"
+      ],
+      "camera": "fixed to preserve common scale",
+      "density": "motion contrast through quiet comparison and final hold",
+      "energy": "orientation, movement, comparison, decision, confirmation, repose"
+    }
+  },
+  "data": {
+    "datasetId": "fictional-routes",
+    "synthetic": true,
+    "source": "author-created illustration; not travel observations",
+    "criterion": "minimize time only; other criteria unspecified",
+    "records": [
+      {
+        "recordId": "route-A",
+        "route": "A",
+        "value": 8,
+        "unit": "min",
+        "synthetic": true
+      },
+      {
+        "recordId": "route-B",
+        "route": "B",
+        "value": 5,
+        "unit": "min",
+        "synthetic": true
+      }
+    ],
+    "expectedChoice": "route-B",
+    "scalePxPerMin": 48,
+    "syntheticLabelLayerId": "header"
+  },
+  "fontAssets": [
+    {
+      "fontId": "font-inter",
+      "family": "Inter",
+      "version": "4.1",
+      "license": "OFL-1.1",
+      "source": "https://github.com/rsms/inter/tree/v4.1",
+      "status": "candidate_reference_only",
+      "sha256": null,
+      "glyphRunStatus": "pending",
+      "fallbackPolicy": "reject_unapproved"
+    }
+  ],
+  "audio": {
+    "status": "absent",
+    "reason": "visual-only; no implied narration or beat anchors"
+  },
+  "compositionSpec": {
+    "safeRect": [
+      96,
+      54,
+      1728,
+      972
+    ],
+    "groups": [
+      {
+        "groupId": "compare-time",
+        "members": [
+          "panel-A",
+          "panel-B",
+          "axis"
+        ],
+        "meaning": "common unit and scale"
+      }
+    ],
+    "paintPolicy": "ascending z, isolated chart card alpha, no blend effects",
+    "intentionalOverlaps": [
+      [
+        "rail",
+        "token"
+      ],
+      [
+        "target",
+        "token"
+      ],
+      [
+        "decor-1",
+        "panel-A"
+      ],
+      [
+        "decor-2",
+        "panel-B"
+      ],
+      [
+        "decor-3",
+        "panel-B"
+      ]
+    ],
+    "paletteRoles": {
+      "background": "#14212B",
+      "panel": "#253743",
+      "text": "#F7F4E9",
+      "A": "#F1C75B",
+      "B": "#77C9D0",
+      "decor": "#6E8C97"
+    }
+  },
+  "beats": [
+    {
+      "beatId": "b1",
+      "startFrame": 0,
+      "endFrame": 90,
+      "mode": "single",
+      "focusLayerId": "header",
+      "targetLayerIds": [
+        "header"
+      ],
+      "requiredSupportIds": [],
+      "intent": "Identificar que são duas rotas fictícias.",
+      "handoff": "O marcador indica o início da avaliação.",
+      "relationId": null,
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "header"
+        ],
+        "supporting": [],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    },
+    {
+      "beatId": "b2",
+      "startFrame": 90,
+      "endFrame": 180,
+      "mode": "single",
+      "focusLayerId": "token",
+      "targetLayerIds": [
+        "token"
+      ],
+      "requiredSupportIds": [
+        "header"
+      ],
+      "intent": "Acompanhar o marcador até o ponto de análise.",
+      "handoff": "Os dois cartões ficam completos antes da comparação.",
+      "relationId": null,
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "token"
+        ],
+        "supporting": [
+          "header"
+        ],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    },
+    {
+      "beatId": "b3",
+      "startFrame": 180,
+      "endFrame": 330,
+      "mode": "relational",
+      "focusLayerId": "panel-A",
+      "targetLayerIds": [
+        "panel-A",
+        "panel-B"
+      ],
+      "requiredSupportIds": [
+        "axis",
+        "header"
+      ],
+      "intent": "Comparar simultaneamente as duas medidas de tempo com escala comum.",
+      "handoff": "A menor duração é 5 min, rota B.",
+      "relationId": "compare-time",
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "panel-A",
+          "panel-B"
+        ],
+        "supporting": [
+          "axis",
+          "header"
+        ],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    },
+    {
+      "beatId": "b4",
+      "startFrame": 330,
+      "endFrame": 390,
+      "mode": "single",
+      "focusLayerId": "decision",
+      "targetLayerIds": [
+        "decision"
+      ],
+      "requiredSupportIds": [
+        "panel-A",
+        "panel-B",
+        "axis"
+      ],
+      "intent": "Nomear a escolha condicional pelo tempo.",
+      "handoff": "O marcador segue para a escolha B.",
+      "relationId": null,
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "decision"
+        ],
+        "supporting": [
+          "panel-A",
+          "panel-B",
+          "axis"
+        ],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    },
+    {
+      "beatId": "b5",
+      "startFrame": 390,
+      "endFrame": 480,
+      "mode": "single",
+      "focusLayerId": "token",
+      "targetLayerIds": [
+        "token"
+      ],
+      "requiredSupportIds": [
+        "decision",
+        "target"
+      ],
+      "intent": "Acompanhar confirmação gráfica da escolha.",
+      "handoff": "Chegada, estado permanece.",
+      "relationId": null,
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "token"
+        ],
+        "supporting": [
+          "decision",
+          "target"
+        ],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    },
+    {
+      "beatId": "b6",
+      "startFrame": 480,
+      "endFrame": 600,
+      "mode": "single",
+      "focusLayerId": "summary",
+      "targetLayerIds": [
+        "summary"
+      ],
+      "requiredSupportIds": [
+        "decision",
+        "panel-A",
+        "panel-B",
+        "axis"
+      ],
+      "intent": "Concluir: comparar pelo mesmo critério.",
+      "handoff": "Repouso integral, sem novo dado.",
+      "relationId": null,
+      "roiPolicy": {
+        "method": "projectedAABB",
+        "paddingPx": 12,
+        "status": "planned_not_verified"
+      },
+      "priorityMap": {
+        "required": [
+          "summary"
+        ],
+        "supporting": [
+          "decision",
+          "panel-A",
+          "panel-B",
+          "axis"
+        ],
+        "ambient": [
+          "decor-1",
+          "decor-2",
+          "decor-3"
+        ],
+        "other": "context"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "layerId": "bg",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "screen",
+      "zIndex": 0,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "rect",
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "fill": "#14212B"
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "rail",
+      "objectId": "o-rail",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 1,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "line",
+        "bounds": [
+          220,
+          778,
+          1320,
+          4
+        ],
+        "from": [
+          220,
+          780
+        ],
+        "to": [
+          1540,
+          780
+        ],
+        "stroke": "#6E8C97",
+        "strokeWidth": 4
+      },
+      "base": {
+        "alpha": 0.55
+      }
+    },
+    {
+      "layerId": "decor-1",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 2,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "decor-outline-rect",
+        "localBounds": [
+          0,
+          0,
+          120,
+          50
+        ],
+        "stroke": "#6E8C97",
+        "strokeWidth": 2,
+        "fill": "none",
+        "meaning": "decor only; envelope includes stroke by construction; no data"
+      },
+      "base": {
+        "position": [
+          110,
+          360
+        ],
+        "alpha": 0.65
+      }
+    },
+    {
+      "layerId": "decor-2",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 3,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "decor-outline-rect",
+        "localBounds": [
+          0,
+          0,
+          120,
+          50
+        ],
+        "stroke": "#6E8C97",
+        "strokeWidth": 2,
+        "fill": "none",
+        "meaning": "decor only; envelope includes stroke by construction; no data"
+      },
+      "base": {
+        "position": [
+          1660,
+          540
+        ],
+        "alpha": 0.65
+      }
+    },
+    {
+      "layerId": "decor-3",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "ambient",
+      "space": "world",
+      "zIndex": 4,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "decor-outline-rect",
+        "localBounds": [
+          0,
+          0,
+          120,
+          50
+        ],
+        "stroke": "#6E8C97",
+        "strokeWidth": 2,
+        "fill": "none",
+        "meaning": "decor only; envelope includes stroke by construction; no data"
+      },
+      "base": {
+        "position": [
+          110,
+          600
+        ],
+        "alpha": 0.65
+      }
+    },
+    {
+      "layerId": "panel-A",
+      "objectId": "o-route-A",
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 5,
+      "startFrame": 150,
+      "endFrame": 600,
+      "geometry": {
+        "type": "chart-card",
+        "bounds": [
+          300,
+          340,
+          1320,
+          130
+        ],
+        "fill": "#253743",
+        "cornerRadius": 16,
+        "recordId": "route-A",
+        "bar": {
+          "bounds": [
+            680,
+            382,
+            384,
+            40
+          ],
+          "fill": "#F1C75B",
+          "baselineX": 680,
+          "pixelsPerUnit": 48,
+          "domain": [
+            0,
+            10
+          ]
+        },
+        "labels": [
+          {
+            "type": "text",
+            "rawText": "Rota A",
+            "canonicalText": "Rota A",
+            "fontRef": "font-inter",
+            "fontSizePx": 48,
+            "baseline": [
+              350,
+              422
+            ],
+            "align": "left",
+            "fill": "#F7F4E9",
+            "plannedInkEnvelope": [
+              330,
+              365,
+              300,
+              85
+            ],
+            "reveal": 1
+          },
+          {
+            "type": "text",
+            "rawText": "8 min",
+            "canonicalText": "8 min",
+            "fontRef": "font-inter",
+            "fontSizePx": 48,
+            "baseline": [
+              1260,
+              422
+            ],
+            "align": "left",
+            "fill": "#F7F4E9",
+            "plannedInkEnvelope": [
+              1240,
+              365,
+              300,
+              85
+            ],
+            "reveal": 1
+          }
+        ],
+        "compositing": "isolated group source-over; opaque card at alpha1"
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "panel-B",
+      "objectId": "o-route-B",
+      "family": "motion-graphics",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 6,
+      "startFrame": 150,
+      "endFrame": 600,
+      "geometry": {
+        "type": "chart-card",
+        "bounds": [
+          300,
+          520,
+          1320,
+          130
+        ],
+        "fill": "#253743",
+        "cornerRadius": 16,
+        "recordId": "route-B",
+        "bar": {
+          "bounds": [
+            680,
+            562,
+            240,
+            40
+          ],
+          "fill": "#77C9D0",
+          "baselineX": 680,
+          "pixelsPerUnit": 48,
+          "domain": [
+            0,
+            10
+          ]
+        },
+        "labels": [
+          {
+            "type": "text",
+            "rawText": "Rota B",
+            "canonicalText": "Rota B",
+            "fontRef": "font-inter",
+            "fontSizePx": 48,
+            "baseline": [
+              350,
+              602
+            ],
+            "align": "left",
+            "fill": "#F7F4E9",
+            "plannedInkEnvelope": [
+              330,
+              545,
+              300,
+              85
+            ],
+            "reveal": 1
+          },
+          {
+            "type": "text",
+            "rawText": "5 min",
+            "canonicalText": "5 min",
+            "fontRef": "font-inter",
+            "fontSizePx": 48,
+            "baseline": [
+              1260,
+              602
+            ],
+            "align": "left",
+            "fill": "#F7F4E9",
+            "plannedInkEnvelope": [
+              1240,
+              545,
+              300,
+              85
+            ],
+            "reveal": 1
+          }
+        ],
+        "compositing": "isolated group source-over; opaque card at alpha1"
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "axis",
+      "objectId": "o-axis",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 7,
+      "startFrame": 150,
+      "endFrame": 600,
+      "geometry": {
+        "type": "axis",
+        "bounds": [
+          650,
+          660,
+          570,
+          62
+        ],
+        "line": {
+          "from": [
+            680,
+            675
+          ],
+          "to": [
+            1160,
+            675
+          ],
+          "stroke": "#F7F4E9",
+          "strokeWidth": 2
+        },
+        "ticks": [
+          {
+            "value": 0,
+            "x": 680,
+            "label": {
+              "type": "text",
+              "rawText": "0",
+              "canonicalText": "0",
+              "fontRef": "font-inter",
+              "fontSizePx": 28,
+              "baseline": [
+                680,
+                710
+              ],
+              "align": "center",
+              "fill": "#F7F4E9",
+              "plannedInkEnvelope": [
+                660,
+                680,
+                60,
+                40
+              ],
+              "reveal": 1
+            }
+          },
+          {
+            "value": 5,
+            "x": 920,
+            "label": {
+              "type": "text",
+              "rawText": "5",
+              "canonicalText": "5",
+              "fontRef": "font-inter",
+              "fontSizePx": 28,
+              "baseline": [
+                920,
+                710
+              ],
+              "align": "center",
+              "fill": "#F7F4E9",
+              "plannedInkEnvelope": [
+                900,
+                680,
+                60,
+                40
+              ],
+              "reveal": 1
+            }
+          },
+          {
+            "value": 10,
+            "x": 1160,
+            "label": {
+              "type": "text",
+              "rawText": "10",
+              "canonicalText": "10",
+              "fontRef": "font-inter",
+              "fontSizePx": 28,
+              "baseline": [
+                1160,
+                710
+              ],
+              "align": "center",
+              "fill": "#F7F4E9",
+              "plannedInkEnvelope": [
+                1140,
+                680,
+                60,
+                40
+              ],
+              "reveal": 1
+            }
+          }
+        ],
+        "unit": "min",
+        "domain": [
+          0,
+          10
+        ],
+        "rangePx": [
+          680,
+          1160
+        ],
+        "meaning": "shared zero baseline and scale"
+      },
+      "base": {
+        "alpha": 0
+      }
+    },
+    {
+      "layerId": "target",
+      "objectId": "o-choice-target",
+      "family": "motion-graphics",
+      "role": "secondary",
+      "space": "world",
+      "zIndex": 8,
+      "startFrame": 330,
+      "endFrame": 600,
+      "geometry": {
+        "type": "ring",
+        "bounds": [
+          1460,
+          740,
+          80,
+          80
+        ],
+        "center": [
+          1500,
+          780
+        ],
+        "radius": 38,
+        "stroke": "#77C9D0",
+        "strokeWidth": 4,
+        "fill": "none",
+        "meaning": "choice B cue, decorative ring not data mark"
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "token",
+      "objectId": "o-marker",
+      "family": "animation-2d",
+      "role": "primary",
+      "space": "world",
+      "zIndex": 9,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "rounded-square",
+        "localBounds": [
+          -28,
+          -28,
+          56,
+          56
+        ],
+        "cornerRadius": 12,
+        "fill": "#F7F4E9",
+        "meaning": "persistent symbolic decision marker, not actual vehicle or time"
+      },
+      "base": {
+        "position": [
+          250,
+          780
+        ],
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "header",
+      "objectId": "o-header",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 10,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "rawText": "EXEMPLO FICTÍCIO · DUAS ROTAS",
+        "canonicalText": "EXEMPLO FICTÍCIO · DUAS ROTAS",
+        "fontRef": "font-inter",
+        "fontSizePx": 56,
+        "baseline": [
+          960,
+          145
+        ],
+        "align": "center",
+        "fill": "#F7F4E9",
+        "plannedInkEnvelope": [
+          160,
+          75,
+          1600,
+          100
+        ],
+        "reveal": 1
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "decision",
+      "objectId": "o-decision",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 11,
+      "startFrame": 330,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "rawText": "Só pelo tempo, escolha B.",
+        "canonicalText": "Só pelo tempo, escolha B.",
+        "fontRef": "font-inter",
+        "fontSizePx": 48,
+        "baseline": [
+          1760,
+          277
+        ],
+        "align": "right",
+        "fill": "#F7F4E9",
+        "plannedInkEnvelope": [
+          1040,
+          205,
+          720,
+          95
+        ],
+        "reveal": 1
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "summary",
+      "objectId": "o-summary",
+      "family": "kinetic-typography",
+      "role": "primary",
+      "space": "screen",
+      "zIndex": 12,
+      "startFrame": 480,
+      "endFrame": 600,
+      "geometry": {
+        "type": "text",
+        "rawText": "Compare pelo mesmo critério.",
+        "canonicalText": "Compare pelo mesmo critério.",
+        "fontRef": "font-inter",
+        "fontSizePx": 62,
+        "baseline": [
+          960,
+          950
+        ],
+        "align": "center",
+        "fill": "#F7F4E9",
+        "plannedInkEnvelope": [
+          160,
+          870,
+          1600,
+          110
+        ],
+        "reveal": 1
+      },
+      "base": {
+        "alpha": 1
+      }
+    },
+    {
+      "layerId": "cam",
+      "objectId": null,
+      "family": "motion-graphics",
+      "role": "camera",
+      "space": "world",
+      "zIndex": 13,
+      "startFrame": 0,
+      "endFrame": 600,
+      "geometry": {
+        "type": "camera-logical"
+      },
+      "base": {
+        "center": [
+          960,
+          540
+        ],
+        "zoom": 1,
+        "rotationDeg": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "eventId": "e-open",
+      "frame": 0,
+      "anchorFrame": 0,
+      "after": [],
+      "meaning": "header and marker"
+    },
+    {
+      "eventId": "e-decor-early",
+      "frame": 30,
+      "anchorFrame": 30,
+      "after": [
+        {
+          "eventId": "e-open",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "base decorative cue"
+    },
+    {
+      "eventId": "e-analyse",
+      "frame": 90,
+      "anchorFrame": 90,
+      "after": [
+        {
+          "eventId": "e-open",
+          "minOffsetFrames": 90
+        }
+      ],
+      "meaning": "marker moves toward analysis"
+    },
+    {
+      "eventId": "e-reveal",
+      "frame": 150,
+      "anchorFrame": 150,
+      "after": [
+        {
+          "eventId": "e-analyse",
+          "minOffsetFrames": 60
+        }
+      ],
+      "meaning": "chart groups reveal"
+    },
+    {
+      "eventId": "e-compare",
+      "frame": 180,
+      "derive": {
+        "eventId": "e-reveal",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-reveal",
+          "minOffsetFrames": 30
+        },
+        {
+          "eventId": "e-analyse",
+          "minOffsetFrames": 90
+        }
+      ],
+      "meaning": "both panels fully visible, comparison begins"
+    },
+    {
+      "eventId": "e-probe",
+      "frame": 210,
+      "derive": {
+        "eventId": "e-compare",
+        "offsetFrames": 30
+      },
+      "after": [
+        {
+          "eventId": "e-compare",
+          "minOffsetFrames": 30
+        }
+      ],
+      "meaning": "nominal negative concurrency cue (only V1 uses it)"
+    },
+    {
+      "eventId": "e-decide",
+      "frame": 330,
+      "derive": {
+        "eventId": "e-compare",
+        "offsetFrames": 150
+      },
+      "after": [
+        {
+          "eventId": "e-compare",
+          "minOffsetFrames": 150
+        }
+      ],
+      "meaning": "conditional decision B and target visible"
+    },
+    {
+      "eventId": "e-confirm",
+      "frame": 390,
+      "derive": {
+        "eventId": "e-decide",
+        "offsetFrames": 60
+      },
+      "after": [
+        {
+          "eventId": "e-decide",
+          "minOffsetFrames": 60
+        }
+      ],
+      "meaning": "marker confirms choice"
+    },
+    {
+      "eventId": "e-rest",
+      "frame": 480,
+      "derive": {
+        "eventId": "e-confirm",
+        "offsetFrames": 90
+      },
+      "after": [
+        {
+          "eventId": "e-confirm",
+          "minOffsetFrames": 90
+        }
+      ],
+      "meaning": "arrival and final summary, static state"
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "a-decor-1",
+      "layerId": "decor-1",
+      "property": "position",
+      "startFrame": 30,
+      "endFrame": 90,
+      "from": [
+        110,
+        360
+      ],
+      "to": [
+        220,
+        360
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-decor-early",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-decor-2",
+      "layerId": "decor-2",
+      "property": "position",
+      "startFrame": 90,
+      "endFrame": 150,
+      "from": [
+        1660,
+        540
+      ],
+      "to": [
+        1580,
+        540
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-analyse",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-decor-3",
+      "layerId": "decor-3",
+      "property": "position",
+      "startFrame": 180,
+      "endFrame": 240,
+      "from": [
+        110,
+        600
+      ],
+      "to": [
+        220,
+        600
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-compare",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-marker-in",
+      "layerId": "token",
+      "property": "position",
+      "startFrame": 90,
+      "endFrame": 180,
+      "from": [
+        250,
+        780
+      ],
+      "to": [
+        600,
+        780
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-analyse",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-in-panel-A",
+      "layerId": "panel-A",
+      "property": "alpha",
+      "startFrame": 150,
+      "endFrame": 180,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-reveal",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-in-panel-B",
+      "layerId": "panel-B",
+      "property": "alpha",
+      "startFrame": 150,
+      "endFrame": 180,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-reveal",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-in-axis",
+      "layerId": "axis",
+      "property": "alpha",
+      "startFrame": 150,
+      "endFrame": 180,
+      "from": 0,
+      "to": 1,
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-reveal",
+        "offsetFrames": 0
+      }
+    },
+    {
+      "actionId": "a-marker-out",
+      "layerId": "token",
+      "property": "position",
+      "startFrame": 390,
+      "endFrame": 480,
+      "from": [
+        600,
+        780
+      ],
+      "to": [
+        1500,
+        780
+      ],
+      "curve": "smoothstep",
+      "blend": "replace",
+      "post": "hold",
+      "trigger": {
+        "eventId": "e-confirm",
+        "offsetFrames": 0
+      }
+    }
+  ],
+  "readingWindows": [
+    {
+      "windowId": "w-header",
+      "layerIds": [
+        "header"
+      ],
+      "focusBeatId": "b1",
+      "requestedRange": [
+        0,
+        90
+      ],
+      "requirements": [
+        "lifetime",
+        "alpha=1",
+        "reveal=1",
+        "stable planned layout",
+        "nominal contrast",
+        "safe envelope",
+        "no unrelated higher opaque envelope intersection"
+      ],
+      "status": "planned_proxy_only"
+    },
+    {
+      "windowId": "w-compare",
+      "layerIds": [
+        "panel-A",
+        "panel-B",
+        "axis"
+      ],
+      "focusBeatId": "b3",
+      "requestedRange": [
+        180,
+        330
+      ],
+      "requirements": [
+        "lifetime",
+        "alpha=1",
+        "reveal=1",
+        "stable planned layout",
+        "nominal contrast",
+        "safe envelope",
+        "no unrelated higher opaque envelope intersection"
+      ],
+      "status": "planned_proxy_only"
+    },
+    {
+      "windowId": "w-decision",
+      "layerIds": [
+        "decision"
+      ],
+      "focusBeatId": "b4",
+      "requestedRange": [
+        330,
+        390
+      ],
+      "requirements": [
+        "lifetime",
+        "alpha=1",
+        "reveal=1",
+        "stable planned layout",
+        "nominal contrast",
+        "safe envelope",
+        "no unrelated higher opaque envelope intersection"
+      ],
+      "status": "planned_proxy_only"
+    },
+    {
+      "windowId": "w-summary",
+      "layerIds": [
+        "summary"
+      ],
+      "focusBeatId": "b6",
+      "requestedRange": [
+        480,
+        600
+      ],
+      "requirements": [
+        "lifetime",
+        "alpha=1",
+        "reveal=1",
+        "stable planned layout",
+        "nominal contrast",
+        "safe envelope",
+        "no unrelated higher opaque envelope intersection"
+      ],
+      "status": "planned_proxy_only"
+    }
+  ],
+  "proxyPolicy": {
+    "epsilon": 1e-9,
+    "alphaVisible": "alpha>0; actual raster unknown",
+    "fullAlpha": 1,
+    "roiPaddingPx": 12,
+    "nominalContrastText": 4.5,
+    "nominalContrastEssentialGraphic": 3,
+    "changeDefinition": "visible presence or position/alpha difference >epsilon from previous sample, excluding f0; no derivative at births; counted per layer not mark",
+    "concurrency": "active replace tracks vs changed layers separate",
+    "quietRelation": "no visible changed layer outside target/support of b3",
+    "overlap": "union of projected decor AABB intersections with target envelope or padded ROI, z lower not occlusion; unrelated higher opaque candidates separate",
+    "unknownPolicy": "null and status, not zero",
+    "thresholdsCaseOnly": true
+  },
+  "conflictRules": [
+    {
+      "conflictId": "c-competition",
+      "kind": "decor changes during relational beat",
+      "scope": "b3",
+      "participants": [
+        "decor-1",
+        "decor-2",
+        "decor-3"
+      ],
+      "actionPolicy": "sequence or reduce; no universal threshold",
+      "severity": "review"
+    },
+    {
+      "conflictId": "c-overlap",
+      "kind": "decor envelope intersection with target",
+      "scope": "b3",
+      "participants": [
+        "panel-A",
+        "panel-B",
+        "decor-1",
+        "decor-2",
+        "decor-3"
+      ],
+      "actionPolicy": "inspect z and actual pixels; below not occlusion",
+      "severity": "review"
+    },
+    {
+      "conflictId": "c-semantic",
+      "kind": "data or required target lost",
+      "scope": "all",
+      "actionPolicy": "reject",
+      "severity": "hard"
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "V0",
+      "description": "base: three decorative movements staggered across beats",
+      "removeLayerIds": [],
+      "removeActionIds": [],
+      "actionOverrides": [],
+      "confounds": "baseline staging choices"
+    },
+    {
+      "variantId": "V1",
+      "description": "negative competition: all three decorative movements coincide in comparison",
+      "removeLayerIds": [],
+      "removeActionIds": [],
+      "actionOverrides": [
+        {
+          "actionId": "a-decor-1",
+          "startFrame": 210,
+          "endFrame": 270,
+          "trigger": {
+            "eventId": "e-probe",
+            "offsetFrames": 0
+          }
+        },
+        {
+          "actionId": "a-decor-2",
+          "startFrame": 210,
+          "endFrame": 270,
+          "trigger": {
+            "eventId": "e-probe",
+            "offsetFrames": 0
+          }
+        },
+        {
+          "actionId": "a-decor-3",
+          "startFrame": 210,
+          "endFrame": 270,
+          "trigger": {
+            "eventId": "e-probe",
+            "offsetFrames": 0
+          }
+        }
+      ],
+      "confounds": "different prior decorative poses and onset timing; same duration/path/alpha per decorative track, no unsafe flashes"
+    },
+    {
+      "variantId": "V2",
+      "description": "remove decorative layers and three tracks",
+      "removeLayerIds": [
+        "decor-1",
+        "decor-2",
+        "decor-3"
+      ],
+      "removeActionIds": [
+        "a-decor-1",
+        "a-decor-2",
+        "a-decor-3"
+      ],
+      "actionOverrides": [],
+      "confounds": "reduces mass/texture as well as motion; no message change"
+    }
+  ],
+  "semanticConstraints": [
+    {
+      "id": "s-source",
+      "kind": "synthetic_label_persistent"
+    },
+    {
+      "id": "s-data",
+      "kind": "exact_route_values_and_units",
+      "expected": {
+        "A": 8,
+        "B": 5,
+        "unit": "min"
+      }
+    },
+    {
+      "id": "s-width",
+      "kind": "fixed_shared_zero_scale",
+      "expected": {
+        "A": 384,
+        "B": 240,
+        "baselineX": 680
+      }
+    },
+    {
+      "id": "s-compare",
+      "kind": "both_panels_and_axis_full",
+      "interval": [
+        180,
+        330
+      ]
+    },
+    {
+      "id": "s-decide",
+      "kind": "decision_after_compare",
+      "frame": 330,
+      "expected": "route-B"
+    },
+    {
+      "id": "s-arrive",
+      "kind": "token_center_at_target",
+      "frame": 480,
+      "expected": [
+        1500,
+        780
+      ]
+    },
+    {
+      "id": "s-rest",
+      "kind": "no_visible_state_change",
+      "interval": [
+        480,
+        600
+      ],
+      "compareWithinInterval": true
+    }
+  ],
+  "observation": {
+    "status": "not_measured",
+    "gaze": null,
+    "fixations": null,
+    "comprehension": null,
+    "comfort": null,
+    "preference": null,
+    "reason": "no render or human study"
+  },
+  "plannedChecks": {
+    "status": "planned_data_check_pending",
+    "visibilityStatus": "planned_not_verified",
+    "fontGate": "exact font hash, shaping and ink fit pending",
+    "pauseInterval": [
+      480,
+      600
+    ],
+    "criticalFrames": [
+      0,
+      29,
+      30,
+      89,
+      90,
+      149,
+      150,
+      178,
+      179,
+      180,
+      209,
+      210,
+      239,
+      240,
+      269,
+      270,
+      329,
+      330,
+      389,
+      390,
+      478,
+      479,
+      480,
+      599
+    ],
+    "evidenceIds": [
+      "EVD-R008-001",
+      "EVD-R008-005",
+      "EVD-R008-010",
+      "EVD-R008-011",
+      "EVD-R008-022",
+      "EVD-R008-026",
+      "EVD-R008-028",
+      "EVD-R008-029",
+      "EVD-R008-036",
+      "EVD-R008-037"
+    ]
+  }
+}
