@@ -54,3 +54,6 @@ See ATTENTION_MODELS. Validate schema shape (candidate only), finite/units, refs
 | E-FLASH | risky repeated flash | do not render; review design |
 | E-CACHE | frame order affects pure state | future seek test failure |
 Negatives are proposed validation fixtures; selected arithmetic/structural mutations actually checked separately in handoff. No official schema tests. Future versioning/adapter/migration, actual font/paint/color/precision, data provenance, multi-focus and observation schema review needed. R009/R010 planned, no start.
+
+## Resolução de variantes e limites dos checks
+Após remover layers decor opcionais, filtrar apenas referências opcionais de priorityMap.ambient, intentionalOverlaps e conflictRules participants; regras sem decor ficam N/A, não valor perceptual zero. Nunca filtrar targetLayerIds, requiredSupportIds, data/semantic groups ou readingWindows para fazer variante passar. Resolver overrides antes de validar event triggers e tracks. Caso usa envelopes conservadores e card opacity em alpha1, não alpha composited raster. E-FOCUS, E-RELATION, E-SUPPORT, E-EVENT, E-WRITER/from-to, E-OVERLAP, E-BOUNDS, E-OCCLUSION (detecção de interseção), E-DATA (aritmética) e par low-contrast foram checados em microcasos JS selecionados; não afirmar implementação de todos os negativos ou schema oficial.

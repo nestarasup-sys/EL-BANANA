@@ -1524,7 +1524,7 @@
     "reason": "no render or human study"
   },
   "plannedChecks": {
-    "status": "planned_data_check_pending",
+    "status": "checked_data_only",
     "visibilityStatus": "planned_not_verified",
     "fontGate": "exact font hash, shaping and ink fit pending",
     "pauseInterval": [
@@ -1568,6 +1568,117 @@
       "EVD-R008-029",
       "EVD-R008-036",
       "EVD-R008-037"
-    ]
+    ],
+    "dataReview": {
+      "sampledCommit": "972b14b053ca05ecbe37cf046334d75e8f0b9956",
+      "samplesPerVariant": 600,
+      "sameProcessSeekComparisonsPerVariant": 1200,
+      "contrastNominal": {
+        "textOnBackground": 14.874574284752116,
+        "textOnPanel": 11.177985905925212,
+        "barAOnPanel": 7.654837376230875,
+        "barBOnPanel": 6.476343709769768
+      },
+      "plannedFullFrames": {
+        "header": 600,
+        "panel-A": 421,
+        "panel-B": 421,
+        "axis": 421,
+        "decision": 270,
+        "summary": 120
+      },
+      "requestedWindowFrames": {
+        "w-header": 90,
+        "w-compare": 150,
+        "w-decision": 60,
+        "w-summary": 120
+      },
+      "relationalROIUnionPx2": 413952,
+      "maxOperandEnvelopeIntersectionPx2": 0,
+      "variants": [
+        {
+          "id": "V0",
+          "layers": 14,
+          "actions": 8,
+          "peakActiveWriters": 4,
+          "peakChangedLayers": 4,
+          "relationalPeakUnrelatedChangedLayers": 1,
+          "relationalCompetingFrames": 59,
+          "relationalCompetingLayerFrames": 59,
+          "relationalQuietFrames": 91,
+          "relationalDecorTrackOnsets": 1,
+          "relationalPeakDecorEnvelopeOverlapPx2": 6000,
+          "relationalPeakDecorPaddedROIOverlapPx2": 7800,
+          "peakModeledHigherOpaqueOverlapPx2": 0,
+          "minVisibleEnvelopeSafeMarginPx": 14,
+          "minFocalROISafeMarginPx": 9,
+          "minUnoccupiedSafeEnvelopeAreaPx2": 873316,
+          "changeLayerFramesByBeat": [
+            59,
+            235,
+            59,
+            2,
+            89,
+            1
+          ]
+        },
+        {
+          "id": "V1",
+          "layers": 14,
+          "actions": 8,
+          "peakActiveWriters": 4,
+          "peakChangedLayers": 4,
+          "relationalPeakUnrelatedChangedLayers": 3,
+          "relationalCompetingFrames": 59,
+          "relationalCompetingLayerFrames": 177,
+          "relationalQuietFrames": 91,
+          "relationalDecorTrackOnsets": 3,
+          "relationalPeakDecorEnvelopeOverlapPx2": 6000,
+          "relationalPeakDecorPaddedROIOverlapPx2": 7800,
+          "peakModeledHigherOpaqueOverlapPx2": 0,
+          "minVisibleEnvelopeSafeMarginPx": 14,
+          "minFocalROISafeMarginPx": 9,
+          "minUnoccupiedSafeEnvelopeAreaPx2": 873316,
+          "changeLayerFramesByBeat": [
+            0,
+            176,
+            177,
+            2,
+            89,
+            1
+          ]
+        },
+        {
+          "id": "V2",
+          "layers": 11,
+          "actions": 5,
+          "peakActiveWriters": 4,
+          "peakChangedLayers": 4,
+          "relationalPeakUnrelatedChangedLayers": 0,
+          "relationalCompetingFrames": 0,
+          "relationalCompetingLayerFrames": 0,
+          "relationalQuietFrames": 150,
+          "relationalDecorTrackOnsets": 0,
+          "relationalPeakDecorEnvelopeOverlapPx2": 0,
+          "relationalPeakDecorPaddedROIOverlapPx2": 0,
+          "peakModeledHigherOpaqueOverlapPx2": 0,
+          "minVisibleEnvelopeSafeMarginPx": 21,
+          "minFocalROISafeMarginPx": 9,
+          "minUnoccupiedSafeEnvelopeAreaPx2": 885316,
+          "changeLayerFramesByBeat": [
+            0,
+            176,
+            0,
+            2,
+            89,
+            1
+          ]
+        }
+      ],
+      "maxMarkerStepPxPerFrame": 15.167900999902031,
+      "negativeMicrochecks": 12,
+      "failedChecks": 0,
+      "limits": "analytical JS sampling from remote manifest; same process only; no official schema, actual ink, raster occlusion, display contrast, gaze, comprehension, comfort or preference; opaque blockers conservatively modeled as fully opaque card/token AABBs, no pixel proof; pause equality relative to f480, summary birth at f480 counted as change from f479"
+    }
   }
 }

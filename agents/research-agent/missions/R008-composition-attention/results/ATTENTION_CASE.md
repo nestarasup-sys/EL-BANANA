@@ -24,3 +24,24 @@ W_geom for full alpha and planned layout/bounds/nominal contrast/no unrelated hi
 V0 decor staggered; only d3 changes in b3. V1 negative all three decorative tracks moved to [210,270), trigger e-probe, same 60f/path/opacity/endpoints, same data, messages, frame count, target/reading windows. Changed prior poses and timing are confounds; not actual gaze. V2 removes all three decorative layers and tracks, quiet b3; changes texture/mass as well as motion. In all variants same core actions and values. Base and negative decor move 59 nonzero-step samples each track, same duration. Expected b3 visible decor changed layer-frames 59/177/0; distinct changing frames59/59/0; quiet91/91/150; peak decor changes1/3/0. Thus peak/count and quiet capture different dimensions. V1 is safe negative competition design, not proven worse. 
 ## Checks
 Re-read remote JSON, validate references, beats, events, intervals, from/to, action overlap, data/units/baseline, windows, nominal contrast, safe bounds, ROI union and overlap (lower decor vs higher blockers), visible changes and final pause (summary appears f480; f481..599 identical, f480 first held sample). Sample 600f ×3 variants with deterministic state; compare reverse/permuted access within same process; selected negatives in data checks. No render, actual visibility, font fit, gaze, comfort, comprehension or preference measured. Handoff records results.
+
+## Resultados de análise documental (não perceptuais)
+Manifesto recuperado do commit 972b14b053ca05ecbe37cf046334d75e8f0b9956. 1800 amostras e 3600 comparações same-process (reverse + permuted frame order). Sem erros nos checks feitos; 12 microchecagens negativas selecionadas. 
+| Proxy | V0 | V1 | V2 |
+|---|---:|---:|---:|
+| actions / layers (incl camera) | 8 / 14 | 8 / 14 | 5 / 11 |
+| peak active writers / changing layers no shot | 4 / 4 | 4 / 4 | 4 / 4 |
+| b3 peak unrelated changed layers | 1 | 3 | 0 |
+| b3 competing layer-frames | 59 | 177 | 0 |
+| b3 frames with competition | 59 | 59 | 0 |
+| b3 quiet frames | 91 | 91 | 150 |
+| b3 decorative track onsets | 1 | 3 | 0 |
+| b3 max decor overlap with unpadded targets (px²) | 6000 | 6000 | 0 |
+| b3 max decor overlap with padded ROI union (px²) | 7800 | 7800 | 0 |
+| modeled unrelated higher opaque overlap max on targets (px²) | 0 | 0 | 0 |
+| min visible non-bg envelope safe margin (px) | 14 | 14 | 21 |
+| min focal ROI safe margin (px) | 9 | 9 | 9 |
+| min unoccupied safe envelope area (px²) | 873316 | 873316 | 885316 |
+A/B target envelopes disjoint, b3 ROI union413952px². Decor overlap up to7800/413952≈1.88% do ROI por área, não percentual de obstrução ou atenção; decor z inferior. Não há maior oclusor opaco não relacionado nos envelopes modelados (cards/token); isso não prova pixel visibility. Max marker step15.167901px/f nas três variantes, não limite de conforto. F134 x422.050686, f434 x1042.416050. Nominal CR text/bg14.874574:1, text/panel11.177986:1, barA/panel7.654837:1, barB/panel6.476344:1, cores sólidas em alpha1. Não medir texto em fade como legível. 
+W_geom counts header600, A421, B421, axis421, decision270, summary120; janelas solicitadas90/150/60/120 em todas. A/B/axis first full f179, relation starts f180. W_quiet apenas proxy de mudanças, não atenção. Across shot, b1..b6 changed layer-frames V0=[59,235,59,2,89,1], V1=[0,176,177,2,89,1], V2=[0,176,0,2,89,1]; mudança de presença summary f480 é onset de conteúdo final, estado held desde essa amostra até599; não alegar delta0 na fronteira 479→480. 
+Interpretation: V1 triples competing layer-frames in b3 while duration with any competition and full exposure remain equal; peak global and max geometric overlap are identical V0/V1. A global single score would miss scheduling; compare by beat and feature. V2 also changes composition, not isolated motion. No human result or preferred variant.
