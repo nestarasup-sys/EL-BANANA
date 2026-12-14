@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "mission": "V005",
+  "status": "production-contract-draft",
+  "reviewStatus": "orchestrator-aesthetic-review-pending",
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "durationInFrames": 450,
+  "timebase": "global-composition-frames; movement ranges are local to their shot",
+  "shots": [
+    {
+      "id": "S01-city",
+      "from": 0,
+      "toExclusive": 90,
+      "durationInFrames": 90,
+      "purpose": "Establish the city's slow breath and open the sentence.",
+      "text": ["Quando a cidade"],
+      "dominantFamily": "kinetic typography",
+      "visualDNA": "one centered full-run mask on night ground; a flat mint rule resolves after the title",
+      "movement": "left-to-right run mask from local frame 8 to 53, followed by a quiet hold",
+      "focus": "the phrase as one continuous line",
+      "readingWindow": { "from": 54, "toExclusive": 90, "frames": 36 },
+      "seed": 709,
+      "handoff": "The line returns as a smaller echo while the next clause takes focus."
+    },
+    {
+      "id": "S02-eyes",
+      "from": 90,
+      "toExclusive": 180,
+      "durationInFrames": 90,
+      "purpose": "Turn the sentence from public motion toward attention.",
+      "text": ["Quando a cidade", "fecha os olhos,"],
+      "dominantFamily": "kinetic typography",
+      "visualDNA": "deep-green eclipse ring, a dim source-line echo, and one mint underline drawn after the phrase",
+      "movement": "full-run mask from local frame 5 to 36; underline from 38 to 57; no camera movement",
+      "focus": "the new clause; the first clause stays as a low-contrast continuity echo",
+      "readingWindow": { "from": 126, "toExclusive": 180, "frames": 54 },
+      "seed": 709,
+      "handoff": "The eclipse gives way to a living curved guide; prior words remain as two quiet lines."
+    },
+    {
+      "id": "S03-living-light",
+      "from": 180,
+      "toExclusive": 360,
+      "durationInFrames": 180,
+      "livingShot": true,
+      "purpose": "Let the image breathe while the poem completes its thought.",
+      "text": ["Quando a cidade", "fecha os olhos,", "a luz aprende", "a falar devagar."],
+      "dominantFamily": "kinetic typography",
+      "supportingFamilies": ["2D vector motion"],
+      "visualDNA": "left-aligned old lines above two mask-staggered word lines; a single luminous point follows a low cubic path",
+      "movement": "word masks settle by local frame 40; the marker traverses one continuous curve across 180 frames",
+      "focusBeats": [
+        { "from": 0, "toExclusive": 56, "focus": "a luz aprende" },
+        { "from": 56, "toExclusive": 180, "focus": "a falar devagar." }
+      ],
+      "readingWindow": { "from": 220, "toExclusive": 360, "frames": 140 },
+      "seed": 709,
+      "handoff": "The moving point settles into the static underline of the final poem block."
+    },
+    {
+      "id": "S04-poem-hold",
+      "from": 360,
+      "toExclusive": 450,
+      "durationInFrames": 90,
+      "purpose": "Return the complete sentence as a calm, shareable end card.",
+      "text": ["Quando a cidade", "fecha os olhos,", "a luz aprende", "a falar devagar."],
+      "dominantFamily": "kinetic typography",
+      "visualDNA": "four-line left editorial block with ample margins and a static rule; no animation",
+      "movement": "static for all 90 frames",
+      "focus": "the entire poem, with mint reserved for the closing clause",
+      "readingWindow": { "from": 360, "toExclusive": 450, "frames": 90 },
+      "seed": 709,
+      "handoff": "End on an unchanged held frame."
+    }
+  ]
+}
