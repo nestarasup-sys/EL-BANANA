@@ -6,6 +6,7 @@ import { staticFile, useDelayRender } from "remotion";
 export const FontGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { delayRender, continueRender, cancelRender } = useDelayRender();
   const [handle] = useState(() => delayRender("Loading pinned V005 fonts"));
+  const [ready, setReady] = useState(false);
   useEffect(() => {
     Promise.all([
       loadFont({ family: "Inter V005", url: staticFile("fonts/InterVariable.ttf"), weight: "100 900", style: "normal" }),
@@ -21,8 +22,9 @@ export const FontGate: React.FC<{ children: React.ReactNode }> = ({ children }) 
       if (!interLoaded || !sourceLoaded || !document.fonts.check('600 48px "Inter V005"', "AÇÃO CIÊNCIA VOCÊ") || !document.fonts.check('400 48px "Source Sans V005"', "AÇÃO CIÊNCIA VOCÊ")) {
         throw new Error("Pinned V005 faces did not load for the Portuguese sample; rendering fallback is prohibited");
       }
-      continueRender(handle);
+      setReady(true);
     }).catch((error: unknown) => cancelRender(error instanceof Error ? error : new Error(String(error))));
   }, [cancelRender, continueRender, delayRender, handle]);
-  return <>{children}</>;
+  useEffect(() => { if (ready) continueRender(handle); }, [ready, continueRender, handle]);
+  return ready ? <>{children}</> : null;
 };

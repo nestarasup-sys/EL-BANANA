@@ -1,14 +1,12 @@
-# Handoff atual — 2026-12-13
-Main observada antes deste commit: 92428100f35fb4a42188694cd0a026f018f2341c. Reconciliar GitHub vivo antes de agir.
+# Handoff atual — 2026-12-14
+Main observada antes desta atualização: 81f964884bffb505c11c18c6dd2de70200a9c191. Reconciliar GitHub vivo antes de agir.
 ## Estratégia
-Uso pessoal ADR-0007; visual code-only, 2D/tipografia/motion sem quotas; Living Shots e ritmo variável, 60s alvo MVP, 25 planos apenas caso explícito. Remotion 4.0.549 candidato, não engine definitiva. G1/G2 abertos, G3–G5 futuros.
+Uso pessoal ADR-0007; visual code-only, três famílias sem quotas, Living Shots/ritmo variável, 60s alvo MVP. Remotion 4.0.549 candidato prioritário; engine não definida. G1/G2 abertos.
 ## Research
-R001–R006 aceitas documentalmente com ressalvas: 239 evidências, 160 técnicas. R007 liberada Issue #28, branch research/R007-motion-graphics, [missão](../research-agent/missions/R007-motion-graphics/MISSION.md). R008–R012 planejadas. PR26 integrada, 1620 amostras analíticas R006, sem render. Na próxima entrega, localizar PR e auditar antes de R008.
+R001–R007 aceitas documentalmente com ressalvas; 278 evidências, 212 técnicas. PR31 merged, 39 evidências/52 técnicas R007, 1800 amostras analíticas independentes, sem render. R008 liberada Issue33, research/R008-composition-attention, [missão](../research-agent/missions/R008-composition-attention/MISSION.md). R009–R012 planejadas.
 ## Visual Lab
-V001 aceita com ressalvas; V002/V003/V004 accepted_partial. PR29 integrada; [REVIEW V004](../visual-lab-agent/missions/V004-motion-primitives/REVIEW.md): 19+7 testes reportados, 360 estados, seis microestudos, composição Remotion 12s sem render pelo agente. Corrigir chegada/contato/repouso via patch V005. V005 liberada Issue #30, branch lab/V005-kinetic-typography, [missão](../visual-lab-agent/missions/V005-kinetic-typography/MISSION.md), tipografia R005, 20 estudos, PoC 15s. V006–V010 planejadas. Agente externo não iniciado automaticamente.
+V001 aceita com ressalvas; V002–V005 accepted_partial. PR32 merged: 29+3 testes reportados, 450 estados e 2400 LAB001, 17 implementados/2 guarded/1 negativo, sem fonte/render/typecheck do agente. Patch V004 parcial, falhas pré-reação/repouso; font gate corrigido para montar filhos após carga. V006 liberada Issue34, lab/V006-animation-2d, [missão](../visual-lab-agent/missions/V006-animation-2d/MISSION.md), rigging 2D, LAB003, 18s/540f. V007–V010 planejadas.
 ## Orquestrador
-- B01 remoto [run 49150815473](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49150815473) success; artifact 16692015191 b01-reviewed-preview, 2615176 bytes, expira 2026-12-20; conteúdo não inspecionado. Run inicial falhou preflight. Prova anterior CairoSVG separada.
-- V004 workflow .github/workflows/lab-v004-preview.yml publicado no commit 92428100f35fb4a42188694cd0a026f018f2341c; [run 49156857767](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49156857767) observado in_progress/pendente; conferir status/artefato, não presumir êxito. Diagnóstico, não aceite artístico. FFmpeg Ubuntu, checkout SHA, npm ci, browser oficial, testes/typecheck, validação reforçada e upload fail-closed. Corrigir causa específica se falhar.
-- Sucessão PR27 revisada, conflito resolvido por integração com dois pais.
-## Pendências
-E02/E06, áudio, 1080p, comparação engines, B02–B04, fontes e shaping reais, pixels cross-process/cross-run, QA e contratos v0.3. Inter 4.1 e Source Sans 3.052R candidatas. Não reiniciar pesquisa aceita. Próxima ação: conferir run V004 e auditar R007/V005 quando submetidas; atualizar snapshot.
+B01 remoto run 49150815473 success/artifact 16692015191; conteúdo não inspecionado. V004 run 49156857767 failure: instalação e 19 Node +7 Python passaram, tsc TS2352 em motion.test.ts:57. Corrigida tuple literal sem remover teste; workflow editado para retry. V005 workflow diagnóstico publicado: Inter4.1 e Source Sans3.052R oficiais, digest upstream ausente, tamanho conferido via API e hashes a medir em execução; lock efêmero, fonte não publicada, provenance JSON e allowlist reforçada. Confirmar novos runs/artifacts; não alegar render antes de success e conteúdo. Nenhuma engine final, benchmark, áudio, 1080p ou QA artístico aprovados.
+## Próxima ação
+Enviar prompts R008/V006. Conferir runs V004/V005, corrigir causas precisas se falhar. Auditar entregas por PR e atualizar snapshot. Não reiniciar pesquisa aceita. Nenhum agente iniciado automaticamente.

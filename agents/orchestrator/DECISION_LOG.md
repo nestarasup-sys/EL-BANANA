@@ -15,3 +15,6 @@ Não é um novo ADR nem substitui os registros oficiais. Adicionar entradas data
 
 ## 2026-12-13 — atualização
 R006 aceita PR26, R007 liberada Issue28. B01 remoto run49150815473 success/artifact16692015191, mídia não inspecionada. V004 PR29 parcial, workflow diagnóstico remoto autorizado, correções V005 Issue30. PR27 revisada, conflito reconciliado com dois pais; snapshot atualizado. G1/G2 abertos.
+
+## 2026-12-14
+R007 PR31 aceita documentalmente, R008 Issue33 liberada. V005 PR32 parcial, V006 Issue34 liberada. V004 CI TS2352 identificado por logs, corrigido teste e retry publicado. V005 workflow diagnóstico autorizado com bootstrap de fontes oficiais (digest upstream ausente, tamanho e hash observado, sem binários), gate e guard reforçados. G1/G2 abertos.

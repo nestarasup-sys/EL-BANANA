@@ -1,4 +1,4 @@
-# Reviewed diagnostic V004 preview; not artistic approval.
+# Reviewed diagnostic V004 preview; retry after TS2352 fix; not artistic approval.
 name: V004 reviewed Remotion preview
 
 on:

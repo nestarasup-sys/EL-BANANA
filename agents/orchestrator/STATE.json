@@ -1,8 +1,8 @@
 {
   "formatVersion": "1.1",
-  "observedDate": "2026-12-13",
+  "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "92428100f35fb4a42188694cd0a026f018f2341c",
+  "observedMainShaBeforeWrite": "81f964884bffb505c11c18c6dd2de70200a9c191",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -23,23 +23,23 @@
       "R003",
       "R004",
       "R005",
-      "R006"
+      "R006",
+      "R007"
     ],
     "active": {
-      "id": "R007",
+      "id": "R008",
       "status": "ready",
-      "issue": 28,
-      "branch": "research/R007-motion-graphics"
+      "issue": 33,
+      "branch": "research/R008-composition-attention"
     },
     "future": [
-      "R008",
       "R009",
       "R010",
       "R011",
       "R012"
     ],
-    "evidenceRecords": 239,
-    "cataloguedTechniques": 160
+    "evidenceRecords": 278,
+    "cataloguedTechniques": 212
   },
   "visualLab": {
     "acceptedWithReservations": [
@@ -48,16 +48,16 @@
     "acceptedPartial": [
       "V002",
       "V003",
-      "V004"
+      "V004",
+      "V005"
     ],
     "active": {
-      "id": "V005",
+      "id": "V006",
       "status": "ready",
-      "issue": 30,
-      "branch": "lab/V005-kinetic-typography"
+      "issue": 34,
+      "branch": "lab/V006-animation-2d"
     },
     "future": [
-      "V006",
       "V007",
       "V008",
       "V009",
@@ -70,22 +70,20 @@
       "status": "run_success_artifact_metadata_verified",
       "run": 49150815473,
       "artifactId": 16692015191,
-      "artifactBytes": 2615176,
       "contentInspected": false
     },
     {
       "id": "V004-REMOTE",
-      "workflow": ".github/workflows/lab-v004-preview.yml",
-      "run": 49156857767,
-      "status": "in_progress",
-      "conclusion": null,
-      "owner": "orchestrator"
+      "previousRun": 49156857767,
+      "previousConclusion": "failure_typecheck_TS2352",
+      "status": "retry_published_pending_verification",
+      "workflow": ".github/workflows/lab-v004-preview.yml"
     },
     {
-      "id": "SUCCESSION",
-      "status": "reviewed_reconciled_in_this_commit",
-      "sourcePR": 27,
-      "sourceHead": "d662249896bcad9fc8b92d592e4e68d58a7520b6"
+      "id": "V005-REMOTE",
+      "status": "diagnostic_workflow_published_pending_verification",
+      "workflow": ".github/workflows/lab-v005-preview.yml",
+      "fontPolicy": "official asset bootstrap observed hashes; no binary upload"
     }
   ],
   "constraints": {
@@ -94,5 +92,5 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "Check live V004 run; audit R007/V005 when submitted; update handoff after every material event."
+  "next": "verify live V004/V005 runs and audit R008/V006 upon submission; maintain handoff"
 }

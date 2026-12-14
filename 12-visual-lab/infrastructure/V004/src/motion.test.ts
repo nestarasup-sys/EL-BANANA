@@ -54,7 +54,7 @@ test("cubic geometry, approximate arc length, and arc-length sampling are finite
   const stationaryEnd = [{ x: 0, y: 0 }, { x: 100, y: 0 }, { x: 100, y: 0 }, { x: 100, y: 0 }] as const;
   assert.ok(Number.isFinite(sampleCubicByLength(stationaryEnd, 0.99, 8).x));
   assert.throws(() => approximateArcLength(line, 0), RangeError);
-  assert.throws(() => cubicPoint([{ x: Number.NaN, y: 0 }, ...line.slice(1)] as typeof line, 0.5), RangeError);
+  assert.throws(() => cubicPoint([{ x: Number.NaN, y: 0 }, line[1], line[2], line[3]], 0.5), RangeError);
 });
 
 test("morph requires equal non-empty topology and serializes finite SVG paths", () => {
