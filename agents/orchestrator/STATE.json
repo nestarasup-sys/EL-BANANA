@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "81f964884bffb505c11c18c6dd2de70200a9c191",
+  "observedMainShaBeforeWrite": "f498e24afb5250739f2186ab620af4ab6df2986d",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -76,14 +76,16 @@
       "id": "V004-REMOTE",
       "previousRun": 49156857767,
       "previousConclusion": "failure_typecheck_TS2352",
-      "status": "retry_published_pending_verification",
-      "workflow": ".github/workflows/lab-v004-preview.yml"
+      "status": "in_progress",
+      "workflow": ".github/workflows/lab-v004-preview.yml",
+      "run": 49265204844
     },
     {
       "id": "V005-REMOTE",
-      "status": "diagnostic_workflow_published_pending_verification",
+      "status": "in_progress",
       "workflow": ".github/workflows/lab-v005-preview.yml",
-      "fontPolicy": "official asset bootstrap observed hashes; no binary upload"
+      "fontPolicy": "official asset bootstrap observed hashes; no binary upload",
+      "run": 49265204738
     }
   ],
   "constraints": {
@@ -92,5 +94,9 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "verify live V004/V005 runs and audit R008/V006 upon submission; maintain handoff"
+  "next": "verify live V004/V005 runs and audit R008/V006 upon submission; maintain handoff",
+  "lastValidation": {
+    "run": 49265204892,
+    "conclusion": "success"
+  }
 }
