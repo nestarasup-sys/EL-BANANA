@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "mission": "V006",
+  "status": "preproduction-contract-validated",
+  "reviewStatus": "orchestrator-aesthetic-review-pending",
+  "concept": "Uma mão-máquina empresta um lugar à semente de luz e depois se recolhe.",
+  "message": "Cuidado também é saber soltar.",
+  "medium": "SVG procedural autoral, sem imagens externas, sem texto e sem áudio",
+  "canvas": { "width": 640, "height": 360, "fps": 30, "durationInFrames": 540 },
+  "palette": {
+    "night": "#102229",
+    "deep": "#17353A",
+    "machine": "#3A7D7A",
+    "joint": "#A8C8B7",
+    "seed": "#F4C95D",
+    "light": "#FFF1B8",
+    "ground": "#31515A"
+  },
+  "shapeLanguage": {
+    "machine": "braço assimétrico de cápsulas com juntas circulares; termina em pinça simples, sem anatomia humana",
+    "object": "uma única semente oval de contorno fechado e identidade persistente",
+    "destination": "nicho superior aberto, bordas sem tangências com a pinça",
+    "background": "duas curvas orbitais estáticas e poucos pontos regulares, subordinados ao gesto"
+  },
+  "motionVocabulary": [
+    "breve cue do sensor antes do alcance",
+    "trajetória por poses com paradas intencionais nos waypoints",
+    "pinça fecha somente após contato numérico válido",
+    "owner muda de world para wrist e volta a world preservando a âncora",
+    "a semente arredonda após ser solta; a pinça recua antes do halo de confirmação",
+    "todas as camadas chegam a estado constante em f420"
+  ],
+  "camera": {
+    "primary": "pan e zoom discretos durante a transferência, compensados antes do repouso",
+    "rival": "câmera fixa",
+    "constraints": "um único transform global sobre mundo; não altera validação de contato em world-space"
+  },
+  "invariants": [
+    "IDs machine, seed, source, destination e halo persistem em todos os beats.",
+    "o objeto não teleporta no handoff f150 nem no release f330.",
+    "o destino permanece neutro antes da chegada.",
+    "sem rotação ou squash de segmentos rígidos.",
+    "pausa final [420,540) sem escritor ativo."
+  ],
+  "preproductionChecks": {
+    "timelineContiguous": true,
+    "contactsReachableByDeclaredRig": true,
+    "objectOwnershipPartitioned": true,
+    "visualDNAUniqueForShot": true,
+    "aestheticReview": "pending"
+  }
+}

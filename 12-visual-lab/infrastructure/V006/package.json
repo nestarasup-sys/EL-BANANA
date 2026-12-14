@@ -1,0 +1,31 @@
+{
+  "name": "el-banana-v006-animation-2d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "description": "Disposable Remotion proof of concept for procedural 2D rigging and morph studies",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/geometry.test.ts src/studies.test.ts src/scene.test.ts src/b01-joints.test.ts",
+    "typecheck": "tsc --noEmit",
+    "state-hash": "node --experimental-strip-types scripts/state-hash.mjs",
+    "render": "remotion render src/index.tsx V006SeedFindsPlace outputs/v006-v0-ik.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:control": "remotion render src/index.tsx V006SeedFindsPlaceV1 outputs/v006-v1-fk-control.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:path": "remotion render src/index.tsx V006SeedFindsPlaceV2 outputs/v006-v2-low-waypoint.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:camera": "remotion render src/index.tsx V006SeedFindsPlaceV3 outputs/v006-v3-fixed-camera.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:gallery": "remotion render src/index.tsx V006Lab003Gallery outputs/v006-lab003-gallery.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency=1",
+    "render:all": "npm run render && npm run render:control && npm run render:path && npm run render:camera && npm run render:gallery"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}

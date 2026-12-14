@@ -3,8 +3,17 @@ outputs/
 artifacts/
 scratch/
 fonts/
+__pycache__/
+*.py[cod]
 *.mp4
 *.mkv
 *.png
 .env
 .env.*
+node_modules/
+outputs/
+artifacts/
+scratch/
+__pycache__/
+*.mp4
+*.png

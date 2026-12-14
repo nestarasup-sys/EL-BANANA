@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "mission": "V006",
+  "runDate": "2026-12-14",
+  "branch": "lab/V006-animation-2d",
+  "issue": 34,
+  "environment": {
+    "node": "24.22.3",
+    "npm": "12.2.2",
+    "python": "3.12.10",
+    "remotion": "4.0.549",
+    "react": "18.3.1",
+    "typescript": "5.7.3",
+    "ffmpeg": "8.1.2 Windows build",
+    "chrome": "Remotion Headless Shell 158.0.8127.2 (local V006 node_modules)"
+  },
+  "renderSettings": {
+    "codec": "h264",
+    "crf": 20,
+    "pixelFormat": "yuv420p",
+    "concurrency": 1,
+    "audio": false
+  },
+  "outputDirectory": "12-visual-lab/infrastructure/V006/outputs/ (local, Git-ignored)",
+  "renders": [
+    {
+      "id": "V0",
+      "composition": "V006SeedFindsPlace",
+      "file": "outputs/v006-v0-ik.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": "30/1",
+      "frames": 540,
+      "durationSeconds": 18.0,
+      "bytes": 243420,
+      "sha256": "62a15155673cfa2d0090bc1af440aa21646137a5e8181c11b43110fb4b85e37a",
+      "fullDecodeExit": 0,
+      "role": "analytic IK plus pan/zoom"
+    },
+    {
+      "id": "V1",
+      "composition": "V006SeedFindsPlaceV1",
+      "file": "outputs/v006-v1-fk-control.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": "30/1",
+      "frames": 540,
+      "durationSeconds": 18.0,
+      "bytes": 184620,
+      "sha256": "7f6cad374e2729fc6676c8022a157d61e52f6ae399cc5e306a9cd05eaf276827",
+      "fullDecodeExit": 0,
+      "role": "direct FK interpolation; no per-frame IK solve"
+    },
+    {
+      "id": "V2",
+      "composition": "V006SeedFindsPlaceV2",
+      "file": "outputs/v006-v2-low-waypoint.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": "30/1",
+      "frames": 540,
+      "durationSeconds": 18.0,
+      "bytes": 241213,
+      "sha256": "92e87537adf50112e4fd280ebb50c27756389d7b65d2f6e080cfc6c1989940cb",
+      "fullDecodeExit": 0,
+      "role": "high waypoint 22 px lower"
+    },
+    {
+      "id": "V3",
+      "composition": "V006SeedFindsPlaceV3",
+      "file": "outputs/v006-v3-fixed-camera.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": "30/1",
+      "frames": 540,
+      "durationSeconds": 18.0,
+      "bytes": 181648,
+      "sha256": "a47a04e3a852951b08c102ba0ff377cec2b8510d2b71d513d5d7910140810d2a",
+      "fullDecodeExit": 0,
+      "role": "same analytic IK path with fixed camera"
+    },
+    {
+      "id": "LAB003Gallery",
+      "composition": "V006Lab003Gallery",
+      "file": "outputs/v006-lab003-gallery.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": "30/1",
+      "frames": 150,
+      "durationSeconds": 5.0,
+      "bytes": 125096,
+      "sha256": "1d2cb46c6050c9a83bc01f3d4a479ce701e51a3a0d39794bf96362b2f06834cc",
+      "fullDecodeExit": 0,
+      "role": "five-by-four gallery of M01–M20"
+    }
+  ],
+  "reviewAssets": {
+    "contactSheet": {
+      "file": "outputs/contact-sheet.png",
+      "width": 1280,
+      "height": 540,
+      "sha256": "b16777fabdcef2b35b457fdc099d8da40272e4d84dbf7d27588a9f5eeb442d09"
+    },
+    "mainFrames": [
+      { "frame": 0, "file": "outputs/frames/frame-0000.png", "width": 640, "height": 360, "sha256": "cb476c217c91d1debe5e32e72266a909cdd44e42be172d2f741dc8a7df0b1b6c" },
+      { "frame": 270, "file": "outputs/frames/frame-0270.png", "width": 640, "height": 360, "sha256": "bd24931b31ea2f9ece4df6b83d3e413f4f83f3bfc51f78c2931f625029f50f48" },
+      { "frame": 539, "file": "outputs/frames/frame-0539.png", "width": 640, "height": 360, "sha256": "9bf630532d3e28372c5f3e62a45a73816500ae212e5f96a2c98de9ac805fb88a" }
+    ],
+    "lab003Frame75": {
+      "file": "outputs/lab003-gallery-frame-0075.png",
+      "sha256": "2e3bb25ca55f41937c94b7bab7ba8c99a62ce82f973c69e6cb120ba3b515502a"
+    }
+  },
+  "stateHashes": {
+    "manifestFile": "outputs/state-hash.json",
+    "manifestSha256": "518ba649f758cd699fb02539bad5d5b58872d1cfe45f872d409b06d459a31fc7",
+    "variants": {
+      "V0": "6f4008a3dc1e78eedd8e9c4b23b451e094d4d39f842eb7a21a8e96a53c0e7663",
+      "V1": "c09021cb18596b5c8bda8edff9576c82d9e923f3fc4decac2b61a7007b56ba9e",
+      "V2": "e1683b68917c8838378b92adb4699799d6742d5335faa3df1fa655caa69ef272",
+      "V3": "e5456f93bbefc397f00d2067c4c92aef8013038c5fcb15a4de8ad5f5b4a3eab0"
+    },
+    "lab003StudyCount": 20,
+    "framesPerStudy": 150,
+    "b01JointsSha256": "f0b4ef69773e6d24154ac1c76183800067a3d44e6dc1086a97bd170f9933af20"
+  },
+  "determinism": {
+    "logicalState": "passed: sequential, shuffled access, and fresh Node process",
+    "fullDecodeFrameCount": 540,
+    "decodedPixelSequenceSha256": "015539f313a79f9b01934d079e2d32993e5cb1d5aab84b55088cf67b5d50ae44",
+    "decodedPixelHashFormat": "FFmpeg framemd5; MD5 per decoded frame",
+    "independentStillRenders": [
+      { "frame": 0, "aSha256": "47e28ba8bcbbe3032eaa90e11aa9d1a07ed58b05365e73e07fb1f2de463f7809", "bSha256": "47e28ba8bcbbe3032eaa90e11aa9d1a07ed58b05365e73e07fb1f2de463f7809", "equal": true },
+      { "frame": 270, "aSha256": "b30cafcee52226668d60226f26a8788cff39a35f7172e13b2d3228868d8e65af", "bSha256": "b30cafcee52226668d60226f26a8788cff39a35f7172e13b2d3228868d8e65af", "equal": true },
+      { "frame": 539, "aSha256": "2b3648aa8ebd43e0cc9b42f6143d6b070c1e4cdc5d2b47a4d7fa18ffffa74711", "bSha256": "2b3648aa8ebd43e0cc9b42f6143d6b070c1e4cdc5d2b47a4d7fa18ffffa74711", "equal": true }
+    ],
+    "limit": "pixel repeatability is proven for three independently rendered PNG frames, not two complete encoded MP4 files"
+  },
+  "validation": {
+    "reportFile": "outputs/validation.json",
+    "reportSha256": "c5c46948f796c2e72238d2960011589540f22b5b9887f31047fb65548aca99a1",
+    "valid": true,
+    "v0Width": 640,
+    "v0Height": 360,
+    "v0Fps": "30/1",
+    "v0Frames": 540,
+    "v0DurationSeconds": 18.0,
+    "v0AudioStreams": 0,
+    "v0FullDecodeExit": 0,
+    "videoBudgetBytes": 25000000,
+    "artifactBudgetBytes": 50000000,
+    "artifactSetBytes": 2436272,
+    "errors": []
+  },
+  "artifactPublication": {
+    "uploaded": false,
+    "workflowActivated": false,
+    "reason": "local preview outputs remain Git-ignored; CI proposal awaits Orchestrator review and exact FFmpeg package pin"
+  }
+}
