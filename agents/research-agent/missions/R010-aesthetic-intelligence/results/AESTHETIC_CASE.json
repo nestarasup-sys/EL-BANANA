@@ -1,0 +1,138 @@
+{
+  "missionId": "R010",
+  "caseId": "R010-CASE-01",
+  "title": "A pausa no compasso da chuva",
+  "status": "conceptual",
+  "brief": {
+    "context": "Peça fictícia de 30 segundos sobre escoamento urbano, um pátio escolar permeável e limites de uma intervenção local.",
+    "audienceAssumption": "Público geral; esta suposição serve apenas para propor timing e não foi testada.",
+    "durationFrames": 900,
+    "fps": 30,
+    "durationSeconds": 30,
+    "assets": "Formas, texto e linhas vetoriais originais descritos no manifesto; nenhum arquivo de mídia externo.",
+    "visualMetaphor": "A chuva como partitura de pulsos; o terreno conduz e atrasa o compasso da água."
+  },
+  "propositions": [
+    {"id": "P1", "text": "Chuva intensa cai sobre telhados e pavimento impermeável.", "modality": "asserted", "witnessIds": ["rain-field", "roof", "hard-ground"]},
+    {"id": "P2", "text": "O escoamento percorre a descida em direção à travessia escolar, onde há risco de acúmulo.", "modality": "risk-not-certainty", "witnessIds": ["runoff-ribbon", "crossing", "ponding-marker"]},
+    {"id": "P3", "text": "Um pátio permeável intercepta parte do escoamento.", "modality": "partial-interception", "witnessIds": ["courtyard", "infiltration-dots"]},
+    {"id": "P4", "text": "A água armazenada sai mais lentamente em direção ao córrego, enquanto o fluxo residual continua.", "modality": "comparative-rate", "witnessIds": ["cistern", "slow-outlet", "creek", "residual-ribbon"]},
+    {"id": "P5", "text": "A intervenção pode amortecer parte do fluxo; não garante ausência de alagamento em todas as tempestades.", "modality": "bounded-claim", "witnessIds": ["buffer-bracket", "limit-caption", "overflow-path"]}
+  ],
+  "invariants": {
+    "propositionIds": ["P1", "P2", "P3", "P4", "P5"],
+    "durationFrames": 900,
+    "fps": 30,
+    "entityIds": ["rain-field", "roof", "hard-ground", "runoff-ribbon", "crossing", "ponding-marker", "courtyard", "infiltration-dots", "cistern", "slow-outlet", "creek", "residual-ribbon", "buffer-bracket", "limit-caption", "overflow-path"],
+    "semanticRules": ["P3 is partial, never total capture", "P4 shows slower release and continuing residual flow", "P5 stays qualified; no numerical capacity or universal flood-prevention claim", "Object identity persists through every camera or layout handoff"]
+  },
+  "visualDNA": {
+    "paletteRoles": {"deepInk": "base terrain and text", "rainSilver": "precipitation", "warmOchre": "impervious path and risk", "mineralTeal": "permeable ground and stored water", "chalk": "labels and separation"},
+    "shapeGrammar": "One continuous watershed line; square-cut impermeable surfaces; porous stipple for absorption; double-line channel for stored water; open bracket for a bounded claim.",
+    "typeRoles": {"display": "short kinetic verbs at proposition changes", "caption": "plain sentence labels for risk and limitation", "numeric": "none; no unsupported measurements"},
+    "motionRoles": {"2D": "individual raindrop and infiltration-dot paths", "kineticType": "verbs arrive with their corresponding causal event", "motionGraphics": "flow ribbons, contour lines, and a restrained focus halo"},
+    "cameraRule": "Keep a single canonical world coordinate for persistent entities; apply camera transform exactly once."
+  },
+  "tasteCardsConsulted": [
+    {"id": "TST-001", "use": "Palette names denote material and semantic role, not emotion."},
+    {"id": "TST-007", "use": "Keep the strongest accent for the named risk or intervention event."},
+    {"id": "TST-009", "use": "Hold propositions stable across directions while changing composition structure."},
+    {"id": "TST-014", "use": "Assign camera, flow and type motion a narrative verb."},
+    {"id": "TST-015", "use": "Make the final hold punctuation for the qualification."},
+    {"id": "TST-017", "use": "Reveal the qualification as a semantic unit."},
+    {"id": "TST-021", "use": "Move the camera when movement changes access or emphasis."},
+    {"id": "TST-022", "use": "Use a fixed camera as deliberate punctuation in direction C."},
+    {"id": "TST-023", "use": "Name world and screen coordinate roles to support continuity."},
+    {"id": "TST-028", "use": "Let material and structural contrast follow a semantic boundary."},
+    {"id": "TST-029", "use": "Represent risk and limits without fabricated precision."}
+  ],
+  "directions": [
+    {
+      "id": "A",
+      "name": "Partitura topográfica",
+      "structuralSignature": "Um plano vivo, contínuo e em transformação espacial; a rota de água é a linha musical que conduz o olhar.",
+      "primary": true,
+      "shots": [{"id": "A-LS-01", "startFrame": 0, "endFrame": 900, "type": "living-shot", "continuous": true}],
+      "beats": [
+        {"start": 0, "end": 90, "propositions": ["P1"], "primary": "rain-field pulses over roof", "secondary": "hard-ground emerges beneath the first runoff", "focus": "rain-field → roof", "camera": "overhead wide; establish a slow push", "families": ["2D", "motion-graphics"]},
+        {"start": 90, "end": 180, "propositions": ["P1", "P2"], "primary": "runoff-ribbon finds the descending gutter", "secondary": "a small crossing marker appears downstream", "focus": "runoff-ribbon", "camera": "continuous push follows the channel", "families": ["2D", "kinetic-type", "motion-graphics"]},
+        {"start": 180, "end": 300, "propositions": ["P2"], "primary": "flow reaches the school crossing", "secondary": "ponding marker expands but remains labeled risk", "focus": "crossing → ponding-marker", "camera": "ease into a lower oblique view", "families": ["2D", "kinetic-type"]},
+        {"start": 300, "end": 420, "propositions": ["P3"], "primary": "courtyard opens and intercepts part of the ribbon", "secondary": "residual branch remains visible past the courtyard", "focus": "courtyard → infiltration-dots", "camera": "pan left without cutting; hold text window at 336–390", "families": ["2D", "kinetic-type", "motion-graphics"]},
+        {"start": 420, "end": 540, "propositions": ["P3", "P4"], "primary": "infiltration dots settle into the cistern", "secondary": "residual-ribbon keeps moving toward the creek", "focus": "cistern → residual-ribbon", "camera": "track the continuous watershed line", "families": ["2D", "motion-graphics"]},
+        {"start": 540, "end": 660, "propositions": ["P4"], "primary": "slow-outlet releases stored water at a visibly spaced pulse", "secondary": "faster residual flow remains alongside it", "focus": "slow-outlet / residual-ribbon", "camera": "push to a paired-channel view", "families": ["2D", "kinetic-type", "motion-graphics"]},
+        {"start": 660, "end": 780, "propositions": ["P5"], "primary": "open buffer-bracket encloses only the selected branch", "secondary": "overflow-path remains outside the bracket", "focus": "buffer-bracket → overflow-path", "camera": "slow pullback reveals the bounded intervention", "families": ["kinetic-type", "motion-graphics"]},
+        {"start": 780, "end": 900, "propositions": ["P4", "P5"], "primary": "limit-caption holds: ‘amortece parte; não garante ausência de alagamento’", "secondary": "two water rates continue with no new event", "focus": "limit-caption, then whole watershed", "camera": "settle into a steady wide hold; motivated rest", "families": ["kinetic-type", "motion-graphics"]}
+      ],
+      "attentionPlan": "Primary causality moves downstream. Secondary activity stays legible at reduced density; each focus handoff is named in the beat. Frame 780–900 rests because the qualification must remain visible while both flow paths continue.",
+      "objectContinuity": "All persistent entities retain their IDs and canonical world coordinates through the continuous camera move."
+    },
+    {
+      "id": "B",
+      "name": "Relevo de papel recortado",
+      "structuralSignature": "Três cortes entre placas topográficas empilhadas; cada shot reorganizes depth and reveals a cause-effect relation.",
+      "primary": false,
+      "shots": [{"id": "B-S01", "startFrame": 0, "endFrame": 180, "type": "relief-establishing"}, {"id": "B-S02", "startFrame": 180, "endFrame": 540, "type": "crossing-to-courtyard"}, {"id": "B-S03", "startFrame": 540, "endFrame": 900, "type": "paired-release-and-limit"}],
+      "beats": [
+        {"start": 0, "end": 90, "propositions": ["P1"], "primary": "raindrop cutouts strike a folded roof", "secondary": "layered impermeable plate darkens", "focus": "roof relief", "camera": "locked oblique plate", "families": ["2D", "motion-graphics"]},
+        {"start": 90, "end": 180, "propositions": ["P1", "P2"], "primary": "a paper channel carries runoff downhill", "secondary": "crossing notch waits at the plate edge", "focus": "channel", "camera": "short lateral move; cut at 180", "families": ["2D", "kinetic-type"]},
+        {"start": 180, "end": 300, "propositions": ["P2"], "primary": "crossing notch receives the fast ribbon", "secondary": "risk ring opens at curb", "focus": "crossing notch", "camera": "new closer relief plate", "families": ["2D", "kinetic-type"]},
+        {"start": 300, "end": 420, "propositions": ["P3"], "primary": "porous paper courtyard removes only part of the ribbon", "secondary": "a narrow branch continues", "focus": "porous cutout", "camera": "dolly across layered edge; no cut", "families": ["2D", "motion-graphics"]},
+        {"start": 420, "end": 540, "propositions": ["P3", "P4"], "primary": "cutaway reveals a cistern cavity", "secondary": "residual ribbon passes the cavity", "focus": "cistern cross-section", "camera": "descend within same shot; cut at 540", "families": ["2D", "kinetic-type"]},
+        {"start": 540, "end": 660, "propositions": ["P4"], "primary": "spaced paper tabs mark slower outlet pulses", "secondary": "a separate fast strip keeps flowing", "focus": "paired outlets", "camera": "third plate, two-layer view", "families": ["2D", "motion-graphics"]},
+        {"start": 660, "end": 780, "propositions": ["P5"], "primary": "a bracket cutout buffers one path", "secondary": "overflow contour remains exposed", "focus": "bracket and overflow", "camera": "pull back across stacked layers", "families": ["kinetic-type", "motion-graphics"]},
+        {"start": 780, "end": 900, "propositions": ["P4", "P5"], "primary": "qualification printed on the top paper layer", "secondary": "both outlet strips persist in a quiet loop", "focus": "qualification → full relief", "camera": "hold the three-layer composition", "families": ["kinetic-type"]}
+      ],
+      "attentionPlan": "The two edits divide setup, intervention, and limits. Within each shot, one material cutaway explains one causal step; persistent IDs bridge the editorial cuts.",
+      "objectContinuity": "Entity IDs persist across cuts; the relief layer may change while proposition, route ordering, and flow identity do not."
+    },
+    {
+      "id": "C",
+      "name": "Livro-caixa do fluxo",
+      "structuralSignature": "Um único quadro editorial em continuidade; colunas temporais e linhas de causa tornam a composição uma partitura tabular.",
+      "primary": false,
+      "shots": [{"id": "C-LS-01", "startFrame": 0, "endFrame": 900, "type": "living-shot", "continuous": true}],
+      "beats": [
+        {"start": 0, "end": 90, "propositions": ["P1"], "primary": "rain row fills with descending marks", "secondary": "roof and hard-ground headers appear", "focus": "P1 row", "camera": "fixed frontal page; columns draw in", "families": ["2D", "motion-graphics"]},
+        {"start": 90, "end": 180, "propositions": ["P1", "P2"], "primary": "a line connects rainfall to downstream route", "secondary": "crossing column receives a risk glyph", "focus": "route line", "camera": "fixed; focus halo shifts right", "families": ["kinetic-type", "motion-graphics"]},
+        {"start": 180, "end": 300, "propositions": ["P2"], "primary": "crossing row expands to show possible ponding", "secondary": "caption marks risk, not certainty", "focus": "crossing row", "camera": "fixed; row height expands", "families": ["kinetic-type"]},
+        {"start": 300, "end": 420, "propositions": ["P3"], "primary": "courtyard column intercepts a portion of the flow line", "secondary": "remaining segment stays on the same row", "focus": "courtyard column", "camera": "fixed; line redraws with explicit branch", "families": ["2D", "kinetic-type", "motion-graphics"]},
+        {"start": 420, "end": 540, "propositions": ["P3", "P4"], "primary": "stored portion moves into a lower cistern row", "secondary": "residual branch stays active", "focus": "cistern row", "camera": "fixed; vertical relation reveals storage", "families": ["2D", "motion-graphics"]},
+        {"start": 540, "end": 660, "propositions": ["P4"], "primary": "slow release uses sparse marks", "secondary": "residual line uses denser continuing marks", "focus": "paired rate notation", "camera": "fixed; no camera move", "families": ["motion-graphics", "kinetic-type"]},
+        {"start": 660, "end": 780, "propositions": ["P5"], "primary": "bracket encloses only the buffered row segment", "secondary": "overflow row stays unbracketed", "focus": "bracket boundary", "camera": "fixed; columns compress to expose extent", "families": ["kinetic-type", "motion-graphics"]},
+        {"start": 780, "end": 900, "propositions": ["P4", "P5"], "primary": "qualification occupies the final header band", "secondary": "two rates continue in a restrained loop", "focus": "qualification → whole ledger", "camera": "fixed hold; no further layout event", "families": ["kinetic-type"]}
+      ],
+      "attentionPlan": "A stable grid supplies the spatial hierarchy; row expansion, line branching, and selective emphasis carry the action. The final hold preserves the qualification and comparative rates.",
+      "objectContinuity": "The flow line keeps one ID as it branches; table cells represent relations and never imply quantitative values."
+    }
+  ],
+  "patches": [
+    {
+      "id": "PATCH-01",
+      "target": "A-LS-01, beat [300,420), caption reading window [336,390)",
+      "before": {"frame": 354, "simultaneousOnsets": ["runoff accent", "caption", "decorative sweep", "accent glyph"], "count": 4},
+      "after": {"frame": 354, "simultaneousOnsets": ["runoff accent", "caption"], "count": 2, "removedAsMotion": "decorative sweep held in prior state while retaining its entity ID", "delayedEvent": {"id": "accent glyph", "frame": 402}},
+      "preserved": {"propositionIds": ["P1", "P2", "P3", "P4", "P5"], "durationFrames": 900, "entityIds": "all", "captionWindow": [336, 390]},
+      "analyticalRetest": {"onsetsAtFrame354Before": 4, "onsetsAtFrame354After": 2, "messageCoverageUnchanged": true, "durationUnchanged": true},
+      "interpretationLimit": "Onset count is metadata only; it does not measure attention, readability, or preference."
+    },
+    {
+      "id": "PATCH-02",
+      "target": "A-LS-01, persistent runoff-ribbon at a camera-space handoff boundary",
+      "coordinateModel": "screenX = worldX - cameraTranslationX; normalized units",
+      "before": {"leftBoundary": {"worldX": 0.62, "cameraTranslationX": 0.08, "screenX": 0.54}, "rightBoundaryWithDoubleApplication": {"worldX": 0.54, "cameraTranslationX": 0.08, "screenX": 0.46}, "absoluteJump": 0.08},
+      "after": {"leftBoundary": {"worldX": 0.62, "cameraTranslationX": 0.08, "screenX": 0.54}, "rightBoundaryCanonicalWorldCoordinate": {"worldX": 0.62, "cameraTranslationX": 0.08, "screenX": 0.54}, "absoluteJump": 0.0},
+      "preserved": {"propositionIds": ["P1", "P2", "P3", "P4", "P5"], "durationFrames": 900, "entityId": "runoff-ribbon", "stateAndIdentity": true},
+      "analyticalRetest": {"jumpBefore": 0.08, "jumpAfter": 0.0, "cameraAppliedOnce": true},
+      "interpretationLimit": "Algebraic continuity check only; no rendered pixels or motion were inspected."
+    }
+  ],
+  "analyticChecks": {
+    "sameDurationAndFps": true,
+    "samePropositionIds": true,
+    "beatsAreContiguousHalfOpenIntervals": true,
+    "livingShotMinimumFrames": 240,
+    "allDirectionsHaveCameraAndAttentionPlans": true,
+    "claimsAreBoundedAndNonNumeric": true
+  },
+  "limitations": ["Fictional editorial case; no hydrological evidence or performance claim.", "No render, human review, comprehension, preference, accessibility, or efficacy result.", "Directions deliberately vary several structural dimensions; they are not an isolated causal experiment.", "Candidate visual DNA and contracts do not amend production schema or ADRs."]
+}
