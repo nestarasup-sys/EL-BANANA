@@ -25,3 +25,5 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 2026-12-14: R007 aceita documentalmente, R008 liberada; V005 parcial, V006 liberada. G1/G2 abertos; orquestrador corrige CI V004/V005.
 
 2026-12-14: R008 aceita, R009 liberada; V006 parcial, V007 liberada. V004/V005 render remoto success; G2 aberto.
+
+2026-12-14: R009 aceita, R010 liberada; V007 parcial, V008 liberada. G1/G2 abertos. V006 retry e V007 remoto.

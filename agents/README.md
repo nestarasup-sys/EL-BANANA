@@ -1,7 +1,6 @@
 # Central de agentes — EL-BANANA
-Proprietário delegou planejamento, missões e revisão ao orquestrador geral. 
-- [Research Agent](research-agent/README.md) — [fila](research-agent/MISSION_QUEUE.md), R001–R008 aceitas documentalmente, [R009 liberada](research-agent/missions/R009-visual-metaphors/MISSION.md).
-- [Visual Lab Agent](visual-lab-agent/README.md) — [fila](visual-lab-agent/MISSION_QUEUE.md), V001 com ressalvas, V002–V006 parciais, [V007 liberada](visual-lab-agent/missions/V007-motion-graphics/MISSION.md).
+- [Research Agent](research-agent/README.md) — [fila](research-agent/MISSION_QUEUE.md), R001–R009 aceitas documentalmente, [R010 liberada](research-agent/missions/R010-aesthetic-intelligence/MISSION.md).
+- [Visual Lab Agent](visual-lab-agent/README.md) — [fila](visual-lab-agent/MISSION_QUEUE.md), V001 com ressalvas, V002–V007 parciais, [V008 liberada](visual-lab-agent/missions/V008-living-shots/MISSION.md).
 - [Coordenação](COORDINATION.md)
 - [Orquestrador Geral — sucessão](orchestrator/README.md)
-Uma missão ativa por agente. PR → auditoria → decisão/gate; sem autoaprovação, engine definitiva ou execução automática.
+Uma missão por agente; PR→auditoria→decisão. Sem autoaprovação, engine definitiva ou execução automática.

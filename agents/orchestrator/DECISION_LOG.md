@@ -21,3 +21,6 @@ R007 PR31 aceita documentalmente, R008 Issue33 liberada. V005 PR32 parcial, V006
 
 ## 2026-12-14 — R008/V006
 R008 PR35 documental, R009 Issue37 ready. V006 PR36 parcial com 5 renders locais reportados, V007 Issue38 ready. V004/V005 remotos success/logs/artifacts confirmados, fontes V005 hashes fixados. V006 remoto workflow revisado publicado; arte não inspecionada. G1/G2 abertos.
+
+## 2026-12-14 — R009/V007
+R009 PR39 aceita documentalmente, R010 Issue41 ready. V007 PR40 parcial com quatro vídeos locais reportados, V008 Issue42 ready. V006 run49281062971 falhou em pin apt; corrigido candidato oficial registrado no retry V006/V007. Workflow V007 ativado com allowlist e relatório de 13 stills. Sem crítica direta da mídia. G1/G2 abertos.

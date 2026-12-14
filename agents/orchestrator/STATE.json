@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "8bdde8bca71a2b937ff2aea0b1186c9eed64576c",
+  "observedMainShaBeforeWrite": "3579147974e2842b29486971d8604676894f32cc",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -25,21 +25,21 @@
       "R005",
       "R006",
       "R007",
-      "R008"
+      "R008",
+      "R009"
     ],
     "active": {
-      "id": "R009",
+      "id": "R010",
       "status": "ready",
-      "issue": 37,
-      "branch": "research/R009-visual-metaphors"
+      "issue": 41,
+      "branch": "research/R010-aesthetic-intelligence"
     },
     "future": [
-      "R010",
       "R011",
       "R012"
     ],
-    "evidenceRecords": 316,
-    "cataloguedTechniques": 260
+    "evidenceRecords": 347,
+    "cataloguedTechniques": 300
   },
   "visualLab": {
     "acceptedWithReservations": [
@@ -50,16 +50,16 @@
       "V003",
       "V004",
       "V005",
-      "V006"
+      "V006",
+      "V007"
     ],
     "active": {
-      "id": "V007",
+      "id": "V008",
       "status": "ready",
-      "issue": 38,
-      "branch": "lab/V007-motion-graphics"
+      "issue": 42,
+      "branch": "lab/V008-living-shots"
     },
     "future": [
-      "V008",
       "V009",
       "V010"
     ]
@@ -91,10 +91,17 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "in_progress",
+      "status": "retry_published_pending_verification",
+      "previousRun": 49281062971,
+      "previousConclusion": "failure_apt_pin_unavailable",
       "workflow": ".github/workflows/lab-v006-preview.yml",
-      "localRenderStatus": "reported_success_5_videos",
-      "run": 49281062971
+      "localRenderStatus": "reported_success_5_videos"
+    },
+    {
+      "id": "V007-REMOTE",
+      "status": "workflow_published_pending_verification",
+      "workflow": ".github/workflows/lab-v007-preview.yml",
+      "localRenderStatus": "reported_success_4_videos"
     }
   ],
   "constraints": {
@@ -103,7 +110,7 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "verify V006 remote run; audit R009/V007 upon submission; maintain handoff",
+  "next": "verify V006/V007 remote runs; audit R010/V008; update handoff",
   "lastValidation": {
     "run": 49281063060,
     "conclusion": "success"

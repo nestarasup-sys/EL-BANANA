@@ -29,3 +29,5 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 [R007 QA](../agents/research-agent/missions/R007-motion-graphics/results/QA_AND_LAB_PROTOCOLS.md) e [V005 revisão](../agents/visual-lab-agent/missions/V005-kinetic-typography/REVIEW.md). V006 liberada; V004 CI falhou TS2352 antes de render. Não promover arte sem preview.
 
 [R008 QA](../agents/research-agent/missions/R008-composition-attention/results/QA_AND_LAB_PROTOCOLS.md), [V006 revisão](../agents/visual-lab-agent/missions/V006-animation-2d/REVIEW.md). V007 liberada. V004/V005 previews remotos confirmados, avaliação visual pendente.
+
+[R009 QA](../agents/research-agent/missions/R009-visual-metaphors/results/QA_AND_LAB_PROTOCOLS.md), [V007 revisão](../agents/visual-lab-agent/missions/V007-motion-graphics/REVIEW.md). V008 liberada para LAB-002/006/007. V006 remoto falhou no pin apt, retry com candidato oficial registrado.

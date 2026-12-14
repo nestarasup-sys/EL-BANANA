@@ -1,0 +1,11 @@
+{
+  "missionId": "V008",
+  "issue": 42,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V008-living-shots",
+  "experimentalInstallAllowed": "official pinned dependencies in isolated V008 workspace",
+  "activeWorkflowChangesAllowed": false,
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false
+}

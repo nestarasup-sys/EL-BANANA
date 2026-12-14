@@ -6,10 +6,10 @@ Pesquisador técnico/artístico subordinado ao orquestrador. Transforme dúvidas
 2. [Regras do agente](AGENTS.md)
 3. [Método](RESEARCH_PROTOCOL.md)
 4. [Fila](MISSION_QUEUE.md)
-5. [Missão ativa R009](missions/R009-visual-metaphors/MISSION.md), anexos e templates.
+5. [Missão ativa R010](missions/R010-aesthetic-intelligence/MISSION.md), anexos e templates.
 6. [Visão v0.2](../../00-vision/dynamic-direction.md) e [revisão R001](missions/R001-rendering-engine/REVIEW.md).
 
 ## Ativação
 Atualize main, leia a missão ativa e execute integralmente. Use fontes primárias, evidências e contraprovas; entregue nos caminhos definidos e abra PR para revisão. Não inicie missão futura, engine definitiva ou benchmark sem autorização. Não aprove seu trabalho; lacunas legítimas devem ser declaradas.
 
-R001–R008 foram aceitas como pesquisas documentais com ressalvas. R009 está pronta; nenhum agente foi acionado automaticamente por esta documentação.
+R001–R009 foram aceitas como pesquisas documentais com ressalvas. R010 está pronta; nenhum agente foi acionado automaticamente por esta documentação.

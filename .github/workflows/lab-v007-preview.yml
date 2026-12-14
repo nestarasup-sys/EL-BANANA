@@ -1,0 +1,115 @@
+# Reviewed V007 diagnostic preview; local evidence reported, artistic review pending.
+name: V007 reviewed motion graphics preview
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lab-v007-preview.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v007-remotion-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+      REMOTION_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Check out the exact reviewed commit without stored credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up pinned Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+
+      - name: Provision distribution FFmpeg and record exact installed version
+        timeout-minutes: 5
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update
+          version="$(apt-cache policy ffmpeg | awk '/Candidate:/ {print $2; exit}')"
+          test -n "$version" && test "$version" != '(none)'
+          sudo apt-get -y --no-install-recommends install "ffmpeg=$version"
+          dpkg-query -W ffmpeg
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Install exact locked dependencies without lifecycle scripts
+        working-directory: 12-visual-lab/infrastructure/V007
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install the pinned Remotion browser in the ephemeral runner
+        working-directory: 12-visual-lab/infrastructure/V007
+        run: ./node_modules/.bin/remotion browser ensure
+
+      - name: Validate contracts, tests, typecheck and cross-process frame state
+        working-directory: 12-visual-lab/infrastructure/V007
+        run: |
+          mkdir -p outputs/repeat-a outputs/repeat-b
+          python3 scripts/validate_design.py
+          npm test
+          python3 -m unittest scripts.test_validate_output -v
+          npm run typecheck
+          node --experimental-strip-types scripts/state-hash.mjs > outputs/state-hash-a.json
+          node --experimental-strip-types scripts/state-hash.mjs > outputs/state-hash-b.json
+          cmp outputs/state-hash-a.json outputs/state-hash-b.json
+          mv outputs/state-hash-a.json outputs/state-hash.json
+          rm outputs/state-hash-b.json
+
+      - name: Render the three variants serially with a nine-minute total cap
+        working-directory: 12-visual-lab/infrastructure/V007
+        timeout-minutes: 10
+        run: |
+          timeout --kill-after=20s 3m npm run render
+          timeout --kill-after=20s 3m npm run render:v1
+          timeout --kill-after=20s 3m npm run render:v2
+
+      - name: Render repeated critical stills and compare decoded PNG hashes
+        working-directory: 12-visual-lab/infrastructure/V007
+        timeout-minutes: 5
+        run: |
+          ./node_modules/.bin/remotion render src/index.tsx V007SignalTakesForm outputs/repeat-a --frames=0,89,90,150,209,210,300,359,360,449,450,451,599 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          ./node_modules/.bin/remotion render src/index.tsx V007SignalTakesForm outputs/repeat-b --frames=0,89,90,150,209,210,300,359,360,449,450,451,599 --image-sequence-pattern='frame-[frame].[ext]' --image-format=png --concurrency=1
+          python3 scripts/validate_samples.py
+
+      - name: Build the three-variant contact sheet and validate video metadata, decode and budgets
+        id: validate
+        working-directory: 12-visual-lab/infrastructure/V007
+        run: |
+          python3 scripts/contact_sheet.py outputs
+          python3 scripts/validate_output.py
+
+      - name: Guard exact uploaded files and complete byte budget
+        id: guard
+        working-directory: 12-visual-lab/infrastructure/V007
+        run: python3 scripts/guard_preview_artifact.py
+
+      - name: Upload only allowlisted outputs after every gate passes
+        if: ${{ success() && steps.validate.outputs.valid == 'true' && steps.guard.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: v007-motion-graphics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            12-visual-lab/infrastructure/V007/outputs/v007-v0-signal-form.mp4
+            12-visual-lab/infrastructure/V007/outputs/v007-v1-low-concurrency.mp4
+            12-visual-lab/infrastructure/V007/outputs/v007-v2-contours.mp4
+            12-visual-lab/infrastructure/V007/outputs/v007-contact-sheet.jpg
+            12-visual-lab/infrastructure/V007/outputs/validation.json
+            12-visual-lab/infrastructure/V007/outputs/state-hash.json
+            12-visual-lab/infrastructure/V007/outputs/repeated-stills.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

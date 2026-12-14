@@ -1,7 +1,7 @@
 # Coordenação de agentes
-Orquestrador geral emite missões, audita, integra e resolve bloqueios. Proprietário define visão e autorizações estratégicas.
-| Frente | Missão corrente | Área de escrita |
+Orquestrador emite missões, audita, integra e resolve bloqueios. Proprietário define visão/autorizações.
+| Frente | Missão corrente | Escrita |
 |---|---|---|
-| Research Agent | R009 liberada | agents/research-agent/missions/R009-visual-metaphors/ |
-| Visual Lab Agent | V007 liberada | agents/visual-lab-agent/missions/V007-motion-graphics/ e 12-visual-lab/infrastructure/V007/ |
-Trabalho paralelo autorizado, uma missão por agente. Branch a partir de main. Handoffs por PR e evidência; não editar missão/branch alheia ou autoaprovar. R001–R008 aceitas documentalmente, V001 aceita com ressalvas e V002–V006 parciais. V004/V005 renders remotos confirmados; V006 local reportado, remote sob orquestrador. ADR-0007 uso pessoal; sem burocracia comercial, custos ou segredos. Remotion candidato experimental, G1/G2 abertos. Agentes não alteram CI ativo. [Sucessão](orchestrator/README.md). Nenhum agente iniciado automaticamente.
+| Research Agent | R010 liberada | agents/research-agent/missions/R010-aesthetic-intelligence/ |
+| Visual Lab Agent | V008 liberada | agents/visual-lab-agent/missions/V008-living-shots/ e 12-visual-lab/infrastructure/V008/ |
+Uma missão por agente, paralelo, branches separadas. R001–R009 aceitas documentalmente; V001 com ressalvas, V002–V007 parciais. V004/V005 remotos confirmados, V006/V007 locais reportados e reprodução remota sob orquestrador. Uso pessoal ADR-0007, sem custos/segredos, sem autoaprovação ou alteração de CI ativo por agentes. Remotion candidato, G1/G2 abertos. [Sucessão](orchestrator/README.md).

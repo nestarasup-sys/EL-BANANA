@@ -1,0 +1,10 @@
+{
+  "missionId": "R010",
+  "issue": 41,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "research/R010-aesthetic-intelligence",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false
+}

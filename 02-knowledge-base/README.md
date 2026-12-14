@@ -35,3 +35,6 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 
 - [R008 — Composição, atenção e 48 técnicas](attention-composition-R008.md), aceite documental.
 - [V006 — Rig 2D](../agents/visual-lab-agent/missions/V006-animation-2d/REVIEW.md), aceite parcial com render local reportado.
+
+- [R009 — Metáforas e storytelling, 40 técnicas](narrative-metaphor-R009.md), aceite documental.
+- [V007 — Motion graphics generativo](../agents/visual-lab-agent/missions/V007-motion-graphics/REVIEW.md), aceite parcial, render local reportado.

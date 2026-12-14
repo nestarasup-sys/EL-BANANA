@@ -1,5 +1,5 @@
 # Fila de missões — Visual Lab Agent
-Uma missão ativa por agente. Research Agent R009 segue independente. Não executar missões futuras sem liberação.
+Uma missão ativa por agente. Research Agent R010 segue independente. Não executar missões futuras sem liberação.
 
 | ID | Escopo | Dependência | Estado |
 |---|---|---|---|
@@ -9,9 +9,9 @@ Uma missão ativa por agente. Research Agent R009 segue independente. Não execu
 | V004 | [Primitivas de movimento e PoC Remotion](missions/V004-motion-primitives/MISSION.md) | R002 + V003 parcial | accepted_partial |
 | V005 | [Tipografia cinética e correções V004](missions/V005-kinetic-typography/MISSION.md) | R005 + V004 parcial; LAB-001 | accepted_partial |
 | V006 | [Animação 2D procedural e rigging](missions/V006-animation-2d/MISSION.md) | R006 + V004/V005 parciais; LAB-003 | accepted_partial |
-| V007 | [Motion graphics generativo](missions/V007-motion-graphics/MISSION.md) | R007/R008 + V004–V006 experimentais; LAB-004 | ready |
-| V008 | Primeiro Living Shot | R004/R008 + V004; LAB-002/006/007 | planned |
+| V007 | [Motion graphics generativo](missions/V007-motion-graphics/MISSION.md) | R007/R008 + V004–V006 experimentais; LAB-004 | accepted_partial |
+| V008 | [Living Shots, câmera e coreografia](missions/V008-living-shots/MISSION.md) | R004/R008/R009 + V004–V007; LAB-002/006/007 | ready |
 | V009 | Montagem de ritmo variável | R003/R008 + V008; LAB-005/008 | planned |
 | V010 | Integração das três famílias | R005/R006/R007/R009/R010 + estudos anteriores; LAB-009/010 | planned |
 
-Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. V002 parcial; prova independente do orquestrador renderizada. V003 parcial; retry remoto sob responsabilidade do orquestrador; V004 parcial; V005 parcial; V006 parcial com render local reportado; V007 liberada. V004/V005 remotos success; V006 remoto sob orquestrador.
+Sequência proposta, sujeita a revisão de dependências. IDs V são missões operacionais; LAB são estudos; E são experimentos de viabilidade. Não confundir seus estados. V002 parcial; prova independente do orquestrador renderizada. V003 parcial; retry remoto sob responsabilidade do orquestrador; V004 parcial; V005 parcial; V006 parcial com render local reportado; V007 parcial com render local reportado; V008 liberada. V004/V005 remotos success; V006 retry e V007 remoto sob orquestrador.

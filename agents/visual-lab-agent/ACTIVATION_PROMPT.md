@@ -1,2 +1,2 @@
-# Prompt V007
-Atualize main. Leia agents/visual-lab-agent/missions/V007-motion-graphics/, R007/R008 e reviews V004–V006. Implemente geradores, partículas/campos/ondas/redes/dados, 20 estudos LAB-004, extensão B03 e PoC 20s/600f. Aproveite workspace isolado funcional para testes/typecheck/render. CI inativo revisável. Branch lab/V007-motion-graphics; oito entregáveis; PR Refs #38. Não iniciar V008.
+# Prompt V008
+Atualize main. Leia agents/visual-lab-agent/missions/V008-living-shots/, R004/R008/R009 e reviews V004–V007. Implemente câmera/coreografia/foco, LAB-002/006 e LAB-007 autoral 20s/600f, variantes, correções de componentes reutilizados, testes/typecheck/render/crítica real. Aproveite ambiente funcional, CI inativo. Branch lab/V008-living-shots; oito entregáveis; PR Refs #42. Não iniciar V009.

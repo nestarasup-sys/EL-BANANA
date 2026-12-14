@@ -1,14 +1,16 @@
 {
   "missionId": "V007",
   "issue": 38,
-  "status": "submitted",
-  "reviewStatus": "pending-orchestrator-review",
-  "deliveryBranch": "lab/V007-motion-graphics",
-  "issue": 38,
+  "status": "accepted_partial",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "approvedBy": "orquestrador geral",
+  "reviewFile": "REVIEW.md",
   "pullRequest": 40,
-  "pullRequestUrl": "https://github.com/nestarasup-sys/EL-BANANA/pull/40",
-  "experimentalInstallAllowed": "official pinned dependencies in isolated V007 workspace",
-  "activeWorkflowChangesAllowed": false,
+  "reviewedHead": "073bddebe2d156c8e404467510a55791739da3d8",
+  "localRenderStatus": "reported_success_4_videos",
+  "remoteRenderStatus": "pending",
+  "remoteRenderOwner": "orchestrator",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false
 }
