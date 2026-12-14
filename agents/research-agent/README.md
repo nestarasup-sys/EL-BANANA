@@ -15,4 +15,4 @@ Atualize main, leia a missão ativa e execute integralmente. Use fontes primári
 R001–R009 foram aceitas como pesquisas documentais com ressalvas. R010 está pronta; nenhum agente foi acionado automaticamente por esta documentação.
 
 ## Transição para Codex
-R001–R010 foram atribuídas ao Research Agent no ChatGPT Web. Por decisão do proprietário, a partir da R011 o Research Agent será executado em projeto Codex separado do Visual Lab, usando clone independente do mesmo repositório. [Preparação e ativação](CODEX_TRANSITION.md). R010 permanece inalterada; R011 ainda não liberada.
+R001–R009 concluídas no ChatGPT Web. R010 inicialmente atribuída no Web; o proprietário informou travamento e antecipou a migração para o Codex. O Research Agent Codex assume a R010 já liberada, em clone independente do Lab. [Preparação e retomada](CODEX_TRANSITION.md). Escopo R010 permanece documental e inalterado; R011 ainda não liberada.
