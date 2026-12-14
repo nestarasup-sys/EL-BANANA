@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "3579147974e2842b29486971d8604676894f32cc",
+  "observedMainShaBeforeWrite": "445f6b54a0d9aa71f51252c790f49b0c27608771",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -91,17 +91,19 @@
     },
     {
       "id": "V006-REMOTE",
-      "status": "retry_published_pending_verification",
+      "status": "in_progress",
       "previousRun": 49281062971,
       "previousConclusion": "failure_apt_pin_unavailable",
       "workflow": ".github/workflows/lab-v006-preview.yml",
-      "localRenderStatus": "reported_success_5_videos"
+      "localRenderStatus": "reported_success_5_videos",
+      "run": 49296205179
     },
     {
       "id": "V007-REMOTE",
-      "status": "workflow_published_pending_verification",
+      "status": "in_progress",
       "workflow": ".github/workflows/lab-v007-preview.yml",
-      "localRenderStatus": "reported_success_4_videos"
+      "localRenderStatus": "reported_success_4_videos",
+      "run": 49296205372
     }
   ],
   "constraints": {
@@ -112,7 +114,7 @@
   },
   "next": "verify V006/V007 remote runs; audit R010/V008; update handoff",
   "lastValidation": {
-    "run": 49281063060,
+    "run": 49296205452,
     "conclusion": "success"
   }
 }

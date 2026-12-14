@@ -1,5 +1,5 @@
 # Handoff atual — 2026-12-14
-Main observada antes desta atualização: 3579147974e2842b29486971d8604676894f32cc. Reconciliar GitHub vivo antes de agir.
+Main observada antes desta atualização: 445f6b54a0d9aa71f51252c790f49b0c27608771. Reconciliar GitHub vivo antes de agir.
 ## Estratégia
 Uso pessoal ADR-0007, visual code-only, três famílias sem quotas, ritmo variável/Living Shots, 60s alvo MVP. Remotion 4.0.549 viável em PoCs, engine definitiva pendente. G1/G2 abertos.
 ## Research
@@ -10,3 +10,8 @@ V001 com ressalvas, V002–V007 accepted_partial. V006 cinco renders locais repo
 B01 49150815473 success/artifact16692015191. V004 49265204844 success/artifact16739614874, 360f. V005 49265204738 success/artifact16739782129, 450f, hashes fontes fixados. Logs/metadata verificados, conteúdo não inspecionado. V006 49281062971 failure antes de render no grep do pin Ubuntu. Retry V006 e workflow V007 publicados: resolver apt candidato oficial e registrar versão instalada; não comparar pixels bit a bit entre ambientes distintos. Confirmar runs/artifacts. 
 ## Próximos passos
 Enviar prompts R010/V008; confirmar CI V006/V007 e revisar entregas quando submetidas. Atualizar handoff. Nenhum agente automático. Pendente crítica artística direta, integração, áudio, 1080p, comparação engines, benchmarks, contratos candidatos.
+
+## Execuções verificadas após publicação
+- [V006 retry](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205179) in_progress.
+- [V007 remoto](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205372) in_progress.
+- [R&D validation](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49296205452) success. Issues37/38 fechadas, filas R010/V008 ready verificadas.
