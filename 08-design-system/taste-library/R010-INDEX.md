@@ -1,0 +1,2 @@
+# Visual Taste Library — base candidata
+[30 fichas R010](../../agents/research-agent/missions/R010-aesthetic-intelligence/results/TASTE_LIBRARY.csv) e [contratos](../../agents/research-agent/missions/R010-aesthetic-intelligence/results/VISUAL_DNA_AND_CRITIQUE_SPEC.md). [Auditoria](../../agents/research-agent/missions/R010-aesthetic-intelligence/REVIEW.md). Usar princípios condicionais para ideação/revisão; não replicar composições nem atribuir preferência ao proprietário. Nenhuma aprovação estética empírica.

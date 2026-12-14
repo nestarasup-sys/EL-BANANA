@@ -1,0 +1,2 @@
+# Entregáveis V009
+Em results/: EXECUTIVE_SUMMARY.md; EDITING_AND_TIMELINE_LIBRARY.md; LAB005_008_STUDIES.md; IMPLEMENTATION_AND_TEST_REPORT.md; FILM_AND_STORYBOARD.md; RENDER_MANIFEST.json; QA_AND_CI_PLAN.md; HANDOFF.md. Oito entregáveis; código, design, storyboard, testes, package/lock, workflow inativo e patches aditivos. Filme1800f e controles360f; hashes e evidências reais. Sem mídia/fontes/node_modules/segredos no Git.

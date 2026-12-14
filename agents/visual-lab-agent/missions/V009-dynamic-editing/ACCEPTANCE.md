@@ -1,0 +1,2 @@
+# Aceite V009
+Oito entregáveis, biblioteca frame-indexed, negativos de duração/overlap/causalidade/continuidade. LAB005 20 estudos e LAB008 controles pertinentes, lacunas explícitas; alternativas equivalentes. Filme autoral 1800f/30fps/640x360 com burst e living >=8s, Visual DNA, proposições, foco, pausa e justificativa de cortes. Testes/typecheck/seek, mídia real se viável, decode/hashes, crítica playback e patch com invariantes; CI inativo fail-closed. Sem áudio/engine/benchmark/custos/CI ativo/R011/V010. PR Refs #46, escopo restrito. Aceite parcial se evidência limitada.

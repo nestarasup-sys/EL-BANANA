@@ -1,0 +1,15 @@
+node_modules/
+outputs/
+artifacts/
+scratch/
+fonts/
+font-cache/
+*.mp4
+*.mkv
+*.png
+*.jpg
+*.ttf
+*.otf
+*.woff2
+.env
+.env.*

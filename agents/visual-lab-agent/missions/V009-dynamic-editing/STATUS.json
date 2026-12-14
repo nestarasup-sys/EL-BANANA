@@ -1,0 +1,12 @@
+{
+  "missionId": "V009",
+  "issue": 46,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V009-dynamic-editing",
+  "executor": "Codex",
+  "experimentalInstallAllowed": "official pinned dependencies in isolated V009 workspace",
+  "activeWorkflowChangesAllowed": false,
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false
+}

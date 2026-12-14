@@ -1,0 +1,12 @@
+{
+  "missionId": "R011",
+  "issue": 45,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "research/R011-agent-orchestration",
+  "executor": "Codex",
+  "mockExecutionAllowed": "local deterministic Python stdlib only, no APIs or external subprocesses",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false
+}

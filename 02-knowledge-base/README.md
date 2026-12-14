@@ -38,3 +38,6 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 
 - [R009 — Metáforas e storytelling, 40 técnicas](narrative-metaphor-R009.md), aceite documental.
 - [V007 — Motion graphics generativo](../agents/visual-lab-agent/missions/V007-motion-graphics/REVIEW.md), aceite parcial, render local reportado.
+
+- [R010 — Inteligência estética, 30 fichas](aesthetic-intelligence-R010.md), aceite documental.
+- [V008 — Living Shot e coreografia](../agents/visual-lab-agent/missions/V008-living-shots/REVIEW.md), aceite parcial; render local reportado.

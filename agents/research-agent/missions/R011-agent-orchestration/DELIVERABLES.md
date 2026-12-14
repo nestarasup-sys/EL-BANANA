@@ -1,0 +1,2 @@
+# Entregáveis R011
+Em results/: EXECUTIVE_SUMMARY.md; TECHNICAL_REPORT.md; EVIDENCE.csv; AGENT_ARCHITECTURE.md; SKILL_AND_RESPONSIBILITY_MAP.md; PIPELINE_CONTRACTS.md; ORCHESTRATION_CASE.md; ORCHESTRATION_CASE.json; MOCK_TEST_REPORT.md; QA_SECURITY_AND_G3_PLAN.md; HANDOFF.md. Além dos onze, mock_pipeline/ com Python stdlib, testes, README/comandos e resultado verificável. Nenhum schema/runtime oficial alterado.

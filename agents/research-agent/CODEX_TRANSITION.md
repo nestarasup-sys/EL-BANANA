@@ -10,3 +10,6 @@ O Codex é o executor responsável; não iniciar segunda entrega no Web. Verific
 Após auditoria e liberação formal da R011, seguir instruções específicas, branch/issue/escopo/testes permitidos. Separar equipe atual de P&D da futura arquitetura interna de produção. Ensaios locais com mocks somente quando autorizados. Não chamar outros agentes ou APIs pagas automaticamente.
 ## Observação
 Proprietário informa preparação local; orquestrador não inspecionou filesystem ou chat Codex. GitHub é fonte do estado publicado.
+
+## Atualização após R010
+PR44 integrada, aceite documental com ressalvas. R011 liberada Issue45, branch research/R011-agent-orchestration, [missão](missions/R011-agent-orchestration/MISSION.md). Não repetir R010. Mock local stdlib autorizado exclusivamente conforme R011; R012 futura.

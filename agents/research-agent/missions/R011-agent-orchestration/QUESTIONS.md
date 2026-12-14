@@ -1,0 +1,2 @@
+# Questões R011
+Qual arquitetura mínima produz vídeo autoral end-to-end sem engessar estilo? O que é skill, agente, módulo, ferramenta ou contrato? Como usar repertório e contexto versionado, preservar semântica/duração/Visual DNA, alternar cortes e Living Shots? Como coordenar ownership, checkpoints, falhas, revisão, retries, invalidation e stops sem autoaprovação? Como testar mocks sem alegar IA real? O que depende de R012/G3?

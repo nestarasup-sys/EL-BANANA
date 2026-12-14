@@ -31,3 +31,5 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 [R008 QA](../agents/research-agent/missions/R008-composition-attention/results/QA_AND_LAB_PROTOCOLS.md), [V006 revisão](../agents/visual-lab-agent/missions/V006-animation-2d/REVIEW.md). V007 liberada. V004/V005 previews remotos confirmados, avaliação visual pendente.
 
 [R009 QA](../agents/research-agent/missions/R009-visual-metaphors/results/QA_AND_LAB_PROTOCOLS.md), [V007 revisão](../agents/visual-lab-agent/missions/V007-motion-graphics/REVIEW.md). V008 liberada para LAB-002/006/007. V006 remoto falhou no pin apt, retry com candidato oficial registrado.
+
+[R010 Taste Library](../08-design-system/taste-library/R010-INDEX.md), [V008 revisão](../agents/visual-lab-agent/missions/V008-living-shots/REVIEW.md), V009 liberada. V007 remoto success; V006 retry e V008 preview sob orquestrador.

@@ -1,13 +1,16 @@
 {
   "missionId": "V008",
   "issue": 42,
-  "status": "submitted",
-  "reviewStatus": "pending",
-  "deliveryBranch": "lab/V008-living-shots",
-  "experimentalInstallAllowed": "official pinned dependencies in isolated V008 workspace",
-  "activeWorkflowChangesAllowed": false,
+  "status": "accepted_partial",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "approvedBy": "orquestrador geral",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 43,
+  "reviewedHead": "f97913369336b0a5c6468054fd5d74c19997e82b",
+  "localRenderStatus": "reported_success_5_videos",
+  "remoteRenderStatus": "pending",
+  "remoteRenderOwner": "orchestrator",
   "productionImplementationAllowed": false,
-  "fullBenchmarkAllowed": false,
-  "pullRequest": "https://github.com/nestarasup-sys/EL-BANANA/pull/43",
-  "deliveryNote": "Remotion 4.0.549 installed in the isolated V008 workspace; typecheck, deterministic state checks, tests and five local renders passed. PR #43 remains pending independent review."
+  "fullBenchmarkAllowed": false
 }
