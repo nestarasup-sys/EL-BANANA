@@ -6,7 +6,6 @@
   "deliveryBranch": "lab/V006-animation-2d",
   "pullRequest": 36,
   "pullRequestUrl": "https://github.com/nestarasup-sys/EL-BANANA/pull/36",
-  "headCommit": "f1e83affb29ab76b249a0023a41662ae5c67422d",
   "renderStatus": "local_pass_no_remote_artifacts",
   "workflowProposalStatus": "inactive_pending_orchestrator_review_and_ffmpeg_pin",
   "experimentalInstallAllowed": "official exact dependencies in suitable disposable environment",

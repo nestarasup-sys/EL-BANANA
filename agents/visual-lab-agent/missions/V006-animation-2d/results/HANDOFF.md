@@ -2,7 +2,7 @@
 
 **Estado:** submetido para avaliação do Orquestrador; não autoaprovado.
 
-**Issue:** [#34](https://github.com/nestarasup-sys/EL-BANANA/issues/34) · **Branch:** `lab/V006-animation-2d` · **PR draft:** [#36](https://github.com/nestarasup-sys/EL-BANANA/pull/36) · **Head submetido:** `f1e83affb29ab76b249a0023a41662ae5c67422d`.
+**Issue:** [#34](https://github.com/nestarasup-sys/EL-BANANA/issues/34) · **Branch:** `lab/V006-animation-2d` · **PR draft:** [#36](https://github.com/nestarasup-sys/EL-BANANA/pull/36).
 
 ## Rig, geometria e estudos
 
