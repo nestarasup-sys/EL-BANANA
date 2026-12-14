@@ -1,11 +1,14 @@
 {
   "missionId": "R008",
   "issue": 33,
-  "status": "submitted",
-  "reviewStatus": "pending",
-  "deliveryBranch": "research/R008-composition-attention",
+  "status": "accepted",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "approvedBy": "orquestrador geral",
+  "reviewFile": "REVIEW.md",
+  "pullRequest": 35,
+  "reviewedHead": "29ff7bcf20028f468b7ef2f640101b9c9966ec14",
   "productionImplementationAllowed": false,
   "fullBenchmarkAllowed": false,
-  "smokeTestsAllowed": false,
-  "approvedBy": null
+  "smokeTestsAllowed": false
 }

@@ -32,3 +32,6 @@ V004 aceita parcialmente: [revisão](../agents/visual-lab-agent/missions/V004-mo
 
 - [R007 — Motion graphics e 52 técnicas](motion-graphics-R007.md), documental com ressalvas.
 - [V005 — Tipografia e patch V004](../agents/visual-lab-agent/missions/V005-kinetic-typography/REVIEW.md), aceite parcial sem render.
+
+- [R008 — Composição, atenção e 48 técnicas](attention-composition-R008.md), aceite documental.
+- [V006 — Rig 2D](../agents/visual-lab-agent/missions/V006-animation-2d/REVIEW.md), aceite parcial com render local reportado.

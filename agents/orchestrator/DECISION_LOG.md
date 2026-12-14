@@ -18,3 +18,6 @@ R006 aceita PR26, R007 liberada Issue28. B01 remoto run49150815473 success/artif
 
 ## 2026-12-14
 R007 PR31 aceita documentalmente, R008 Issue33 liberada. V005 PR32 parcial, V006 Issue34 liberada. V004 CI TS2352 identificado por logs, corrigido teste e retry publicado. V005 workflow diagnóstico autorizado com bootstrap de fontes oficiais (digest upstream ausente, tamanho e hash observado, sem binários), gate e guard reforçados. G1/G2 abertos.
+
+## 2026-12-14 — R008/V006
+R008 PR35 documental, R009 Issue37 ready. V006 PR36 parcial com 5 renders locais reportados, V007 Issue38 ready. V004/V005 remotos success/logs/artifacts confirmados, fontes V005 hashes fixados. V006 remoto workflow revisado publicado; arte não inspecionada. G1/G2 abertos.

@@ -1,5 +1,5 @@
 # Fila de missões
-R001 aprovada como pesquisa documental com ressalvas; [revisão](missions/R001-rendering-engine/REVIEW.md). R002 aprovada documentalmente com ressalvas; R003 aprovada documentalmente com ressalvas; R004 aprovada documentalmente com ressalvas; R005 aprovada documentalmente com ressalvas; R006 aprovada documentalmente com ressalvas; R007 aprovada documentalmente com ressalvas; R008 liberada; nenhuma posterior liberada.
+R001 aprovada como pesquisa documental com ressalvas; [revisão](missions/R001-rendering-engine/REVIEW.md). R002 aprovada documentalmente com ressalvas; R003 aprovada documentalmente com ressalvas; R004 aprovada documentalmente com ressalvas; R005 aprovada documentalmente com ressalvas; R006 aprovada documentalmente com ressalvas; R007 aprovada documentalmente com ressalvas; R008 aprovada documentalmente com ressalvas; R009 liberada; nenhuma posterior liberada.
 | ID | Missão | Estado |
 |---|---|---|
 | R001 | [Engines e renderização](missions/R001-rendering-engine/MISSION.md) | accepted |
@@ -9,8 +9,8 @@ R001 aprovada como pesquisa documental com ressalvas; [revisão](missions/R001-r
 | R005 | [Tipografia cinética avançada](missions/R005-kinetic-typography/MISSION.md) | accepted |
 | R006 | [Animação 2D avançada](missions/R006-animation-2d/MISSION.md) | accepted |
 | R007 | [Motion graphics e design generativo](missions/R007-motion-graphics/MISSION.md) | accepted |
-| R008 | [Composição, percepção e atenção visual](missions/R008-composition-attention/MISSION.md) | ready |
-| R009 | [Metáforas visuais e storytelling](planned/R009.md) | planned |
+| R008 | [Composição, percepção e atenção visual](missions/R008-composition-attention/MISSION.md) | accepted |
+| R009 | [Metáforas visuais e storytelling](missions/R009-visual-metaphors/MISSION.md) | ready |
 | R010 | [Inteligência estética e crítica visual](planned/R010.md) | planned |
 | R011 | [Arquitetura e orquestração de agentes](planned/R011.md) | planned |
 | R012 | [Controle de qualidade audiovisual](planned/R012.md) | planned |

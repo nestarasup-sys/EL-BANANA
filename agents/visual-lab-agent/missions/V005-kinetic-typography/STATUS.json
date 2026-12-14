@@ -11,5 +11,10 @@
   "renderStatus": "not_run_by_agent",
   "remoteRenderOwner": "orchestrator",
   "productionImplementationAllowed": false,
-  "fullBenchmarkAllowed": false
+  "fullBenchmarkAllowed": false,
+  "remoteRenderStatus": "success_metadata_logs_verified",
+  "remoteRun": 49265204738,
+  "artifactId": 16739782129,
+  "decodedFrames": 450,
+  "contentInspected": false
 }

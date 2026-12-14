@@ -2,7 +2,7 @@
   "formatVersion": "1.1",
   "observedDate": "2026-12-14",
   "repository": "nestarasup-sys/EL-BANANA",
-  "observedMainShaBeforeWrite": "f498e24afb5250739f2186ab620af4ab6df2986d",
+  "observedMainShaBeforeWrite": "a8e97a0da8f7f8038780596e0bd8c220f14d7dc3",
   "sourceOfTruth": "owner orders + main + live GitHub; snapshot non-authoritative",
   "purpose": "personal",
   "directionVersion": "0.2",
@@ -24,22 +24,22 @@
       "R004",
       "R005",
       "R006",
-      "R007"
+      "R007",
+      "R008"
     ],
     "active": {
-      "id": "R008",
+      "id": "R009",
       "status": "ready",
-      "issue": 33,
-      "branch": "research/R008-composition-attention"
+      "issue": 37,
+      "branch": "research/R009-visual-metaphors"
     },
     "future": [
-      "R009",
       "R010",
       "R011",
       "R012"
     ],
-    "evidenceRecords": 278,
-    "cataloguedTechniques": 212
+    "evidenceRecords": 316,
+    "cataloguedTechniques": 260
   },
   "visualLab": {
     "acceptedWithReservations": [
@@ -49,16 +49,16 @@
       "V002",
       "V003",
       "V004",
-      "V005"
+      "V005",
+      "V006"
     ],
     "active": {
-      "id": "V006",
+      "id": "V007",
       "status": "ready",
-      "issue": 34,
-      "branch": "lab/V006-animation-2d"
+      "issue": 38,
+      "branch": "lab/V007-motion-graphics"
     },
     "future": [
-      "V007",
       "V008",
       "V009",
       "V010"
@@ -74,18 +74,26 @@
     },
     {
       "id": "V004-REMOTE",
-      "previousRun": 49156857767,
-      "previousConclusion": "failure_typecheck_TS2352",
-      "status": "in_progress",
-      "workflow": ".github/workflows/lab-v004-preview.yml",
-      "run": 49265204844
+      "status": "success_logs_artifact_verified",
+      "run": 49265204844,
+      "artifactId": 16739614874,
+      "decodedFrames": 360,
+      "contentInspected": false
     },
     {
       "id": "V005-REMOTE",
-      "status": "in_progress",
-      "workflow": ".github/workflows/lab-v005-preview.yml",
-      "fontPolicy": "official asset bootstrap observed hashes; no binary upload",
-      "run": 49265204738
+      "status": "success_logs_artifact_verified",
+      "run": 49265204738,
+      "artifactId": 16739782129,
+      "decodedFrames": 450,
+      "contentInspected": false,
+      "fontPolicy": "observed hashes pinned in fonts.lock.json"
+    },
+    {
+      "id": "V006-REMOTE",
+      "status": "workflow_published_pending_verification",
+      "workflow": ".github/workflows/lab-v006-preview.yml",
+      "localRenderStatus": "reported_success_5_videos"
     }
   ],
   "constraints": {
@@ -94,7 +102,7 @@
     "paidServicesAllowedWithoutOwner": false,
     "autoAgentsConfigured": false
   },
-  "next": "verify live V004/V005 runs and audit R008/V006 upon submission; maintain handoff",
+  "next": "verify V006 remote run; audit R009/V007 upon submission; maintain handoff",
   "lastValidation": {
     "run": 49265204892,
     "conclusion": "success"

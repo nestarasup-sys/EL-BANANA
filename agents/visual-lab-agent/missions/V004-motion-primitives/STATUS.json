@@ -12,5 +12,10 @@
   "remoteRenderOwner": "orchestrator",
   "semanticCorrections": "V005 patch",
   "productionImplementationAllowed": false,
-  "fullBenchmarkAllowed": false
+  "fullBenchmarkAllowed": false,
+  "remoteRenderStatus": "success_metadata_logs_verified",
+  "remoteRun": 49265204844,
+  "artifactId": 16739614874,
+  "decodedFrames": 360,
+  "contentInspected": false
 }

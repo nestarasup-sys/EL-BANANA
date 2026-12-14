@@ -1,16 +1,16 @@
 {
   "missionId": "V006",
   "issue": 34,
-  "status": "submitted",
-  "reviewStatus": "pending",
-  "deliveryBranch": "lab/V006-animation-2d",
+  "status": "accepted_partial",
+  "reviewStatus": "accepted_with_limitations",
+  "reviewDate": "2026-12-14",
+  "reviewFile": "REVIEW.md",
+  "approvedBy": "orquestrador geral",
   "pullRequest": 36,
-  "pullRequestUrl": "https://github.com/nestarasup-sys/EL-BANANA/pull/36",
-  "renderStatus": "local_pass_no_remote_artifacts",
-  "workflowProposalStatus": "inactive_pending_orchestrator_review_and_ffmpeg_pin",
-  "experimentalInstallAllowed": "official exact dependencies in suitable disposable environment",
-  "activeWorkflowChangesAllowed": false,
-  "fullBenchmarkAllowed": false,
+  "reviewedHead": "97faf0f2c9765ee44be724829256fc554f05260a",
+  "localRenderStatus": "reported_success_5_videos",
+  "remoteRenderOwner": "orchestrator",
+  "remoteRenderStatus": "pending",
   "productionImplementationAllowed": false,
-  "v007Started": false
+  "fullBenchmarkAllowed": false
 }

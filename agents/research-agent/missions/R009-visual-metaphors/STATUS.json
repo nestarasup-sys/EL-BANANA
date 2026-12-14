@@ -1,0 +1,10 @@
+{
+  "missionId": "R009",
+  "issue": 37,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "research/R009-visual-metaphors",
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false,
+  "smokeTestsAllowed": false
+}

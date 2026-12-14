@@ -1,2 +1,2 @@
-# Prompt V006
-Atualize main. Leia agents/visual-lab-agent/missions/V006-animation-2d/, R006 e REVIEW V004/V005. Implemente rigging/FK/IK, contatos, morph, 20 estudos LAB-003, B01-JOINTS separado e PoC 18s/540f. Teste e render quando autorizado; se bloqueado, código e workflow inativo. Orquestrador conduz CI remoto. Sem custos/engine definitiva/R008. Branch lab/V006-animation-2d, oito entregáveis, PR Refs #34. Não iniciar V007.
+# Prompt V007
+Atualize main. Leia agents/visual-lab-agent/missions/V007-motion-graphics/, R007/R008 e reviews V004–V006. Implemente geradores, partículas/campos/ondas/redes/dados, 20 estudos LAB-004, extensão B03 e PoC 20s/600f. Aproveite workspace isolado funcional para testes/typecheck/render. CI inativo revisável. Branch lab/V007-motion-graphics; oito entregáveis; PR Refs #38. Não iniciar V008.

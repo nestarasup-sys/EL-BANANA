@@ -1,17 +1,12 @@
 # Handoff atual — 2026-12-14
-Main observada antes desta atualização: f498e24afb5250739f2186ab620af4ab6df2986d. Reconciliar GitHub vivo antes de agir.
+Main observada antes da atualização: a8e97a0da8f7f8038780596e0bd8c220f14d7dc3. Consultar GitHub vivo antes de agir.
 ## Estratégia
-Uso pessoal ADR-0007; visual code-only, três famílias sem quotas, Living Shots/ritmo variável, 60s alvo MVP. Remotion 4.0.549 candidato prioritário; engine não definida. G1/G2 abertos.
+Uso pessoal ADR-0007; code-only, 2D/tipografia/motion sem quotas; Living Shots e ritmo variável; 60s alvo MVP. Remotion 4.0.549 comprovou render de PoCs remotos; engine definitiva não escolhida. G1/G2 abertos.
 ## Research
-R001–R007 aceitas documentalmente com ressalvas; 278 evidências, 212 técnicas. PR31 merged, 39 evidências/52 técnicas R007, 1800 amostras analíticas independentes, sem render. R008 liberada Issue33, research/R008-composition-attention, [missão](../research-agent/missions/R008-composition-attention/MISSION.md). R009–R012 planejadas.
+R001–R008 aceitas documentalmente, 316 evidências, 260 técnicas. PR35 integrada, 38 evidências/48 técnicas, 1800 amostras analíticas independentes, proxies ≠ gaze. R009 liberada Issue37, research/R009-visual-metaphors, [missão](../research-agent/missions/R009-visual-metaphors/MISSION.md). R010–R012 futuras.
 ## Visual Lab
-V001 aceita com ressalvas; V002–V005 accepted_partial. PR32 merged: 29+3 testes reportados, 450 estados e 2400 LAB001, 17 implementados/2 guarded/1 negativo, sem fonte/render/typecheck do agente. Patch V004 parcial, falhas pré-reação/repouso; font gate corrigido para montar filhos após carga. V006 liberada Issue34, lab/V006-animation-2d, [missão](../visual-lab-agent/missions/V006-animation-2d/MISSION.md), rigging 2D, LAB003, 18s/540f. V007–V010 planejadas.
-## Orquestrador
-B01 remoto run 49150815473 success/artifact 16692015191; conteúdo não inspecionado. V004 run 49156857767 failure: instalação e 19 Node +7 Python passaram, tsc TS2352 em motion.test.ts:57. Corrigida tuple literal sem remover teste; workflow editado para retry. V005 workflow diagnóstico publicado: Inter4.1 e Source Sans3.052R oficiais, digest upstream ausente, tamanho conferido via API e hashes a medir em execução; lock efêmero, fonte não publicada, provenance JSON e allowlist reforçada. Confirmar novos runs/artifacts; não alegar render antes de success e conteúdo. Nenhuma engine final, benchmark, áudio, 1080p ou QA artístico aprovados.
-## Próxima ação
-Enviar prompts R008/V006. Conferir runs V004/V005, corrigir causas precisas se falhar. Auditar entregas por PR e atualizar snapshot. Não reiniciar pesquisa aceita. Nenhum agente iniciado automaticamente.
-
-## Execuções confirmadas após publicação
-- [V004 retry](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49265204844): in_progress.
-- [V005 preview](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49265204738): in_progress.
-- [R&D validation](https://github.com/nestarasup-sys/EL-BANANA/actions/runs/49265204892): success. Issues 28 e 30 encerradas; filas R008 e V006 ready verificadas. Não equivale a render.
+V001 com ressalvas, V002–V006 accepted_partial. PR36 integrada, rig 2D, 20 LAB003, 24 Node+2 Python/typecheck e 5 vídeos locais reportados (não inspecionados); V0 18s/540f, 3 stills repetidos reportados. Ressalvas contorno/apoio, guia fixo vs trajetória, grasp tautológico, confounds V1. V007 liberada Issue38, lab/V007-motion-graphics, [missão](../visual-lab-agent/missions/V007-motion-graphics/MISSION.md): R007/R008, 20 LAB004, PoC 20s/600f. V008–V010 futuras.
+## Render remoto
+B01 run49150815473 success/artifact16692015191. V004 run49265204844 success/artifact16739614874, 360f. V005 run49265204738 success/artifact16739782129, 450f. Logs/metadata confirmados, conteúdo não inspecionado. [Registro](../../12-visual-lab/REMOTE-RENDER-2026-12-14.md). Fontes oficiais V005 hashes observados fixados, não upstream digest. V006 workflow .github/workflows/lab-v006-preview.yml publicado para V0 + 3 stills repetidos; verificar run, artifact, nenhum sucesso presumido. FFmpeg 6.1.1-3ubuntu5 observado nos dois anteriores; pin no V006. 
+## Próximos passos
+Enviar prompts R009/V007; conferir V006 remoto e auditar próximas PRs, atualizar snapshot. Sem agentes automáticos. Pendências QA artístico, shaping/eixos, comparação engine/1080p/áudio/benchmark, integração e contratos candidatos.

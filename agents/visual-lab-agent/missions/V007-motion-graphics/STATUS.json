@@ -1,0 +1,11 @@
+{
+  "missionId": "V007",
+  "issue": 38,
+  "status": "ready",
+  "reviewStatus": "pending",
+  "deliveryBranch": "lab/V007-motion-graphics",
+  "experimentalInstallAllowed": "official pinned dependencies in isolated V007 workspace",
+  "activeWorkflowChangesAllowed": false,
+  "productionImplementationAllowed": false,
+  "fullBenchmarkAllowed": false
+}

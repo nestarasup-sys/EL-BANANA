@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policy": "official immutable release source; compare computed SHA-256 with a reviewed value before render",
+  "policy": "official release bytes observed in successful V005 run 49265204738; pin SHA-256 on future acquisition; upstream digests unavailable",
   "fonts": [
     {
       "id": "inter-4.1-variable",
@@ -12,11 +12,12 @@
       "licenseSource": "https://github.com/rsms/inter/blob/v4.1/LICENSE.txt",
       "archiveAsset": "Inter-4.1.zip",
       "archivePath": "font-cache/Inter-4.1.zip",
-      "archiveSha256": null,
+      "archiveSha256": "9883fdd4a49d4fb66bd8177ba6625ef9a64aa45899767dde3d36aa425756b11e",
       "fontFile": "public/fonts/InterVariable.ttf",
-      "fontSha256": null,
+      "fontSha256": "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
       "axes": null,
-      "axisInspection": "pending actual font-table inspection in approved ephemeral runner"
+      "axisInspection": "pending actual font-table inspection in approved ephemeral runner",
+      "observedRun": 49265204738
     },
     {
       "id": "source-sans-3.052r-variable",
@@ -28,11 +29,12 @@
       "licenseSource": "https://github.com/adobe-fonts/source-sans/blob/3.052R/LICENSE.md",
       "archiveAsset": "WOFF2-source-sans-3.052R.zip",
       "archivePath": "font-cache/WOFF2-source-sans-3.052R.zip",
-      "archiveSha256": null,
+      "archiveSha256": "d7f6724027fe5ca0bab44d6121284f1fa8f66dec5f2864aa969aed347041ac95",
       "fontFile": "public/fonts/SourceSans3VF-Upright.ttf.woff2",
-      "fontSha256": null,
+      "fontSha256": "5f16566f7a40d39b339ad26be151fa5a1ab1f0c2574c7a2e619765584a1acbd8",
       "axes": null,
-      "axisInspection": "pending actual font-table inspection in approved ephemeral runner"
+      "axisInspection": "pending actual font-table inspection in approved ephemeral runner",
+      "observedRun": 49265204738
     }
   ]
 }
