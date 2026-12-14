@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "mission": "V008",
+  "branch": "lab/V008-living-shots",
+  "baseCommit": "12bee5da3e86e02be0ac249fc9652950ea9bafcf",
+  "composition": {
+    "id": "V008LivingShot",
+    "title": "O avesso também é paisagem",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "frames": 600,
+    "durationSeconds": 20,
+    "shotCount": 1,
+    "continuous": true,
+    "silent": true,
+    "finalRestFrames": [540, 600]
+  },
+  "toolchain": {
+    "os": "Windows local disposable workspace",
+    "node": "24.22.3",
+    "npm": "12.2.2",
+    "python": "3.12.10",
+    "remotion": "4.0.549",
+    "react": "18.3.1",
+    "typescript": "5.7.3",
+    "headlessBrowser": "Remotion headless shell 158.0.8127.2",
+    "ffmpeg": "8.1.2 Gyan full build",
+    "lockfileSha256": "063cf76cfd4b3e535be04977ee27abe0639806db3be12071afb9fa2f3f87179"
+  },
+  "font": {
+    "name": "Inter 4.1",
+    "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip",
+    "license": "SIL Open Font License 1.1",
+    "archiveBytes": 33707794,
+    "archiveSha256": "9883fdd4a49d4fb66bd8177ba6625ef9a64aa45899767dde3d36aa425756b11e",
+    "fontBytes": 879708,
+    "fontSha256": "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
+    "committed": false
+  },
+  "stateDeterminism": {
+    "algorithm": "sha256-frame-indexed-json-state-v1",
+    "checks": ["sequence", "reverse", "random", "freshProcess"],
+    "variants": {
+      "V0": "0a954144acca7772def7af9e6dd4bb35a2526a03978c533099a771fe656e019f",
+      "V1": "55ccafdda331657619330c6857124b8cef5acc39da9baa5cd24cce98cb58a865",
+      "V2": "415ef112a8d1675f0066f30e26900330e29db44d8ec43b63eb567c997f7ab7aa"
+    }
+  },
+  "renders": [
+    {"file":"v008-v0-living-shot.mp4","variant":"V0","bytes":1948429,"sha256":"ad05e370f52fbf3a6258beb8df255fca867d8ec122b9eca6456aa797dd1f2480","decodedPixelSequenceSha256":"e72939c2e5222bd1516f690bbc8d3b7d0946294a92314884728444d4ab7315bf","frames":600,"durationSeconds":20,"fps":30,"width":640,"height":360,"silent":true,"decodedRestUniquePixelHashes":8},
+    {"file":"v008-v1-fixed-camera.mp4","variant":"V1","bytes":240299,"sha256":"f798d015804ca586b856dbce459165eda7c193f77bc38b9272c32ab40bb3a996","decodedPixelSequenceSha256":"def8cb65aa4d9b4b14ee2f145b6bc1ff451568cea4150351e50ea9819b5648f1","frames":600,"durationSeconds":20,"fps":30,"width":640,"height":360,"silent":true,"decodedRestUniquePixelHashes":9},
+    {"file":"v008-v2-reduced-secondary.mp4","variant":"V2","bytes":1936452,"sha256":"f11221f811177349d62af91ef16b5bf491e461af9e528a441fdfffc3c8759c44","decodedPixelSequenceSha256":"35c1a6a60f114232dd0c1be50faecbd76f3efbd39a8388a8be7d56044caf894f","frames":600,"durationSeconds":20,"fps":30,"width":640,"height":360,"silent":true,"decodedRestUniquePixelHashes":8},
+    {"file":"v008-camera-gallery.mp4","study":"LAB-002 C01-C20","bytes":844299,"sha256":"7e8da12ece5fc4ac90457e548c1810a657b28b51d013d49d3527935f99dd4e87","decodedPixelSequenceSha256":"6a971889c0ac4f72ca96a59229eb7b584cf4a4c79a337bc4e06965c91b45f138","frames":600,"durationSeconds":20,"fps":30,"width":640,"height":360,"silent":true},
+    {"file":"v008-choreo-gallery.mp4","study":"LAB-006 C0-C12,K02,K10,K16 selected","bytes":359907,"sha256":"b8140c236ec2516d9b3f6b135cce9caed1c8d46cce87f2c8c2de566444a5006f","decodedPixelSequenceSha256":"9e080dcc57d7f84f2c599043db7e6b2f5b7693b961f24429dfcf25ee53e00c46","frames":480,"durationSeconds":16,"fps":30,"width":640,"height":360,"silent":true}
+  ],
+  "contactSheets": [
+    {"file":"v008-living-contact.jpg","dimensions":[1280,720],"sha256":"79e7fa53be8347f408c66300d6292f3c10a477ef6a3dcbcdd1038b318e252e21"},
+    {"file":"v008-lab002-contact.jpg","dimensions":[1280,900],"sha256":"7924f8ab1c68f86c777b61445df68127c17409f17691f5866aaa7e19837eecbe"},
+    {"file":"v008-lab006-contact.jpg","dimensions":[1280,720],"sha256":"f838b5c6b43f470c15628e1f8ade2126afcea78d9775fea39870d07fcab7e8ee"}
+  ],
+  "sourceRasterRest": {
+    "range": [540, 600],
+    "frames": 60,
+    "allByteIdentical": true,
+    "uniqueSha256": 1,
+    "sha256": "29827e0b12cb638827f49eac4f116afef3326b4d100fd5fda96aeaa3356858b2",
+    "criticalStillsRenderedTwiceByteEqual": true
+  },
+  "validation": {
+    "videoBytesTotal": 5329386,
+    "allowlistedArtifactBytes": 5883326,
+    "perVideoLimitBytes": 25000000,
+    "totalArtifactLimitBytes": 50000000,
+    "allFullDecodesPassed": true,
+    "contactSheetAndVideoValidation": "outputs/validation.json",
+    "validationReportSha256": "465673e92b4be6b64fec77b9a30fe34531113f9a75aa1527cd38ccff23429a00",
+    "stateReport": "outputs/state-hash.json",
+    "stateReportSha256": "b5ac5847e8aca46c4a319082c596ce38ac7fb5c1d5de3fcd801775a6fb240375",
+    "repeatedStillReport": "outputs/repeated-stills.json",
+    "repeatedStillReportSha256": "f64d5098680ffeaa6bdca4124454ec3a1f72c51a60992718cc5758a7af5989f8"
+  },
+  "artifactStorage": "outputs/ is ignored locally; binaries are not committed; remote workflow is proposed but inactive"
+}

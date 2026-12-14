@@ -1,0 +1,40 @@
+{
+  "id": "V008-LS-01",
+  "title": "O avesso também é paisagem",
+  "fps": 30,
+  "durationInFrames": 600,
+  "width": 640,
+  "height": 360,
+  "continuousShot": true,
+  "shotRange": [0, 600],
+  "seed": 808,
+  "visualDNARef": "V008-AD-01",
+  "beats": [
+    {"id":"B01-contexto","range":[0,90],"focus":["bird","folded-room","iris"],"primary":"A ave repousa diante da íris fechada.","secondary":"Uma cortina de papel ondula uma vez; poeira atravessa lentamente o feixe ainda apagado.","camera":"aproximação quase imperceptível ao conjunto ave/íris.","rest":"estabelecimento legível, sem antecipar a projeção."},
+    {"id":"B02-aproximacao","range":[90,180],"focus":["bird","iris-latch"],"primary":"A ave inclina o corpo e estende a asa articulada até o trinco.","secondary":"A cortina reduz a oscilação ao encontrar a borda da dobra.","camera":"tracking curto para a direita, mantendo espaço à frente do gesto.","rest":"pequena preparação antes do contato."},
+    {"id":"B03-contato","range":[180,240],"focus":["wing-tip","iris-latch"],"primary":"A ponta da asa toca a lingueta e a íris começa a girar.","secondary":"A pupila circular muda de forma pela rotação do próprio mecanismo.","camera":"detalhe moderado, sem rotação; contato usa a mesma geometria desenhada.","rest":"o gesto termina no frame 239; o evento abre no frame 240."},
+    {"id":"B04-revelacao","range":[240,330],"focus":["iris","projection"],"primary":"Uma paisagem invertida se revela no interior da parede.","secondary":"A luz âmbar cresce apenas dentro do plano projetado; poeira atravessa o corredor.","camera":"handoff para a projeção sem perder a borda da íris.","rest":"revelação completa antes do evento projection-ready em 330."},
+    {"id":"B05-relacao","range":[330,420],"focus":["source-landscape","projected-landscape"],"primary":"A câmera abre o quadro para mostrar fonte e projeção ao mesmo tempo.","secondary":"Uma linha de correspondência liga dois pontos-âncora; as duas representações têm objectIds distintos e motifId comum.","camera":"pullback para união das duas ROIs; HUD não existe neste estudo.","rest":"beat relacional mantém ambos os alvos visíveis."},
+    {"id":"B06-nomear","range":[420,480],"focus":["caption","projection"],"primary":"A frase 'O AVESSO TAMBÉM / É PAISAGEM.' aparece por duas máscaras de linha.","secondary":"A ave começa a recolher a asa; a íris permanece aberta.","camera":"quadro estabiliza com safe area tipográfica.","rest":"texto inteiro está presente no frame 479."},
+    {"id":"B07-retorno","range":[480,540],"focus":["bird","iris","projection","caption"],"primary":"A ave volta à pose de repouso e o enquadramento recua ao diorama completo.","secondary":"A cortina termina sua última oscilação; a poeira desacelera sem desaparecer.","camera":"zoom de retorno motivado; todos os elementos importantes cabem no safe rect."},
+    {"id":"B08-repouso","range":[540,600],"focus":["bird","iris","projection","caption"],"primary":"Nenhum canal de imagem muda; a abertura, a relação e a frase permanecem juntas.","secondary":"Poeira, cortina, ave, projeção e câmera ficam estáticas.","camera":"parada em pose final; nenhum drift subpixel.","rest":"repouso visual validado f540–599; evento final em 600, fora do domínio renderizado."}
+  ],
+  "events": [
+    {"id":"E-open","frame":0,"after":[]},
+    {"id":"E-reach","frame":90,"after":["E-open"]},
+    {"id":"E-contact","frame":180,"after":["E-reach"]},
+    {"id":"E-iris-open","frame":240,"after":["E-contact"]},
+    {"id":"E-projection-ready","frame":330,"after":["E-iris-open"]},
+    {"id":"E-relation","frame":330,"after":["E-projection-ready"]},
+    {"id":"E-caption","frame":420,"after":["E-relation"]},
+    {"id":"E-caption-full","frame":480,"after":["E-caption"]},
+    {"id":"E-rest","frame":540,"after":["E-caption-full"]},
+    {"id":"E-end","frame":600,"after":["E-rest"]}
+  ],
+  "variants": [
+    {"id":"V0","camera":"motivated","ambientLevel":1,"meaning":"base"},
+    {"id":"V1","camera":"fixed","ambientLevel":1,"meaning":"camera rival; framing changes"},
+    {"id":"V2","camera":"motivated","ambientLevel":0,"meaning":"reduced secondary-motion rival; dust/c curtain detail changes"}
+  ],
+  "confounds": ["V1 fixed camera changes framing and detail scale together with camera motion.","V2 removes moving dust and curtain components, changing texture and secondary visual mass."]
+}
